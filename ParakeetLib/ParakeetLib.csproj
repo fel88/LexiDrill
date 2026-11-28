@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="TranscribeCppSharp" Version="0.4.3" />
+    <PackageReference Include="TranscribeCppSharp.Interop" Version="0.4.3" />
+    <PackageReference Include="TranscribeCppSharp.Native.win-x64" Version="0.4.1" />
+  </ItemGroup>
+
+</Project>

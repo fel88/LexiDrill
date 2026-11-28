@@ -1,0 +1,1364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vocabulary level="B2" source_lang="en" target_lang="ru" count="200">
+  <word id="1">
+    <en>abandon</en>
+    <translations>
+      <ru>покидать</ru>
+      <ru>оставлять</ru>
+    </translations>
+  </word>
+  <word id="2">
+    <en>abstract</en>
+    <translations>
+      <ru>абстрактный</ru>
+      <ru>отвлечённый</ru>
+    </translations>
+  </word>
+  <word id="3">
+    <en>abundant</en>
+    <translations>
+      <ru>обильный</ru>
+      <ru>изобилующий</ru>
+    </translations>
+  </word>
+  <word id="4">
+    <en>accelerate</en>
+    <translations>
+      <ru>ускорять(ся)</ru>
+    </translations>
+  </word>
+  <word id="5">
+    <en>accessible</en>
+    <translations>
+      <ru>доступный</ru>
+    </translations>
+  </word>
+  <word id="6">
+    <en>accommodate</en>
+    <translations>
+      <ru>размещать</ru>
+      <ru>приспосабливать</ru>
+    </translations>
+  </word>
+  <word id="7">
+    <en>accomplish</en>
+    <translations>
+      <ru>выполнять</ru>
+      <ru>достигать</ru>
+    </translations>
+  </word>
+  <word id="8">
+    <en>accumulate</en>
+    <translations>
+      <ru>накапливать(ся)</ru>
+    </translations>
+  </word>
+  <word id="9">
+    <en>accurate</en>
+    <translations>
+      <ru>точный</ru>
+      <ru>правильный</ru>
+    </translations>
+  </word>
+  <word id="10">
+    <en>acknowledge</en>
+    <translations>
+      <ru>признавать</ru>
+      <ru>подтверждать</ru>
+    </translations>
+  </word>
+  <word id="11">
+    <en>acquire</en>
+    <translations>
+      <ru>приобретать</ru>
+      <ru>получать</ru>
+    </translations>
+  </word>
+  <word id="12">
+    <en>adapt</en>
+    <translations>
+      <ru>адаптировать(ся)</ru>
+    </translations>
+  </word>
+  <word id="13">
+    <en>adequate</en>
+    <translations>
+      <ru>адекватный</ru>
+      <ru>достаточный</ru>
+    </translations>
+  </word>
+  <word id="14">
+    <en>adjust</en>
+    <translations>
+      <ru>регулировать</ru>
+      <ru>приспосабливать</ru>
+    </translations>
+  </word>
+  <word id="15">
+    <en>advocate</en>
+    <translations>
+      <ru>защищать</ru>
+      <ru>отстаивать</ru>
+      <ru>сторонник</ru>
+    </translations>
+  </word>
+  <word id="16">
+    <en>allocate</en>
+    <translations>
+      <ru>распределять</ru>
+      <ru>выделять</ru>
+    </translations>
+  </word>
+  <word id="17">
+    <en>alter</en>
+    <translations>
+      <ru>изменять(ся)</ru>
+      <ru>переделывать</ru>
+    </translations>
+  </word>
+  <word id="18">
+    <en>ambiguous</en>
+    <translations>
+      <ru>двусмысленный</ru>
+      <ru>неоднозначный</ru>
+    </translations>
+  </word>
+  <word id="19">
+    <en>amend</en>
+    <translations>
+      <ru>вносить поправки</ru>
+      <ru>исправлять</ru>
+    </translations>
+  </word>
+  <word id="20">
+    <en>anticipate</en>
+    <translations>
+      <ru>предвидеть</ru>
+      <ru>ожидать</ru>
+    </translations>
+  </word>
+  <word id="21">
+    <en>apparent</en>
+    <translations>
+      <ru>очевидный</ru>
+      <ru>явный</ru>
+    </translations>
+  </word>
+  <word id="22">
+    <en>appeal</en>
+    <translations>
+      <ru>привлекательность</ru>
+      <ru>обращаться</ru>
+      <ru>апеллировать</ru>
+    </translations>
+  </word>
+  <word id="23">
+    <en>appreciate</en>
+    <translations>
+      <ru>ценить</ru>
+      <ru>понимать</ru>
+    </translations>
+  </word>
+  <word id="24">
+    <en>approach</en>
+    <translations>
+      <ru>подход</ru>
+      <ru>приближаться</ru>
+    </translations>
+  </word>
+  <word id="25">
+    <en>appropriate</en>
+    <translations>
+      <ru>подходящий</ru>
+      <ru>уместный</ru>
+    </translations>
+  </word>
+  <word id="26">
+    <en>arbitrary</en>
+    <translations>
+      <ru>произвольный</ru>
+      <ru>случайный</ru>
+    </translations>
+  </word>
+  <word id="27">
+    <en>assert</en>
+    <translations>
+      <ru>утверждать</ru>
+      <ru>отстаивать</ru>
+    </translations>
+  </word>
+  <word id="28">
+    <en>assess</en>
+    <translations>
+      <ru>оценивать</ru>
+    </translations>
+  </word>
+  <word id="29">
+    <en>assign</en>
+    <translations>
+      <ru>назначать</ru>
+      <ru>поручать</ru>
+    </translations>
+  </word>
+  <word id="30">
+    <en>assume</en>
+    <translations>
+      <ru>предполагать</ru>
+      <ru>принимать на себя</ru>
+    </translations>
+  </word>
+  <word id="31">
+    <en>assure</en>
+    <translations>
+      <ru>уверять</ru>
+      <ru>гарантировать</ru>
+    </translations>
+  </word>
+  <word id="32">
+    <en>attach</en>
+    <translations>
+      <ru>прикреплять</ru>
+      <ru>прилагать</ru>
+    </translations>
+  </word>
+  <word id="33">
+    <en>attain</en>
+    <translations>
+      <ru>достигать</ru>
+      <ru>добиваться</ru>
+    </translations>
+  </word>
+  <word id="34">
+    <en>attribute</en>
+    <translations>
+      <ru>приписывать</ru>
+      <ru>свойство</ru>
+    </translations>
+  </word>
+  <word id="35">
+    <en>authentic</en>
+    <translations>
+      <ru>подлинный</ru>
+      <ru>аутентичный</ru>
+    </translations>
+  </word>
+  <word id="36">
+    <en>aware</en>
+    <translations>
+      <ru>осведомлённый</ru>
+      <ru>осознающий</ru>
+    </translations>
+  </word>
+  <word id="37">
+    <en>beneficial</en>
+    <translations>
+      <ru>полезный</ru>
+      <ru>выгодный</ru>
+    </translations>
+  </word>
+  <word id="38">
+    <en>bias</en>
+    <translations>
+      <ru>предвзятость</ru>
+      <ru>уклон</ru>
+    </translations>
+  </word>
+  <word id="39">
+    <en>boost</en>
+    <translations>
+      <ru>повышать</ru>
+      <ru>стимулировать</ru>
+      <ru>подъём</ru>
+    </translations>
+  </word>
+  <word id="40">
+    <en>capable</en>
+    <translations>
+      <ru>способный</ru>
+    </translations>
+  </word>
+  <word id="41">
+    <en>capacity</en>
+    <translations>
+      <ru>вместимость</ru>
+      <ru>способность</ru>
+    </translations>
+  </word>
+  <word id="42">
+    <en>cease</en>
+    <translations>
+      <ru>прекращать(ся)</ru>
+    </translations>
+  </word>
+  <word id="43">
+    <en>challenge</en>
+    <translations>
+      <ru>вызов</ru>
+      <ru>сложная задача</ru>
+      <ru>оспаривать</ru>
+    </translations>
+  </word>
+  <word id="44">
+    <en>clarify</en>
+    <translations>
+      <ru>прояснять</ru>
+      <ru>уточнять</ru>
+    </translations>
+  </word>
+  <word id="45">
+    <en>coherent</en>
+    <translations>
+      <ru>связный</ru>
+      <ru>последовательный</ru>
+    </translations>
+  </word>
+  <word id="46">
+    <en>coincide</en>
+    <translations>
+      <ru>совпадать</ru>
+    </translations>
+  </word>
+  <word id="47">
+    <en>collaborate</en>
+    <translations>
+      <ru>сотрудничать</ru>
+    </translations>
+  </word>
+  <word id="48">
+    <en>collapse</en>
+    <translations>
+      <ru>рушиться</ru>
+      <ru>крах</ru>
+      <ru>обвал</ru>
+    </translations>
+  </word>
+  <word id="49">
+    <en>commit</en>
+    <translations>
+      <ru>совершать</ru>
+      <ru>обязываться</ru>
+    </translations>
+  </word>
+  <word id="50">
+    <en>compatible</en>
+    <translations>
+      <ru>совместимый</ru>
+    </translations>
+  </word>
+  <word id="51">
+    <en>compensate</en>
+    <translations>
+      <ru>компенсировать</ru>
+      <ru>возмещать</ru>
+    </translations>
+  </word>
+  <word id="52">
+    <en>compile</en>
+    <translations>
+      <ru>составлять</ru>
+      <ru>собирать</ru>
+    </translations>
+  </word>
+  <word id="53">
+    <en>complement</en>
+    <translations>
+      <ru>дополнять</ru>
+      <ru>дополнение</ru>
+    </translations>
+  </word>
+  <word id="54">
+    <en>comprehensive</en>
+    <translations>
+      <ru>всесторонний</ru>
+      <ru>исчерпывающий</ru>
+    </translations>
+  </word>
+  <word id="55">
+    <en>comprise</en>
+    <translations>
+      <ru>включать в себя</ru>
+      <ru>охватывать</ru>
+    </translations>
+  </word>
+  <word id="56">
+    <en>conceal</en>
+    <translations>
+      <ru>скрывать</ru>
+      <ru>утаивать</ru>
+    </translations>
+  </word>
+  <word id="57">
+    <en>conceive</en>
+    <translations>
+      <ru>задумывать</ru>
+      <ru>представлять себе</ru>
+    </translations>
+  </word>
+  <word id="58">
+    <en>conclude</en>
+    <translations>
+      <ru>заключать</ru>
+      <ru>делать вывод</ru>
+    </translations>
+  </word>
+  <word id="59">
+    <en>conduct</en>
+    <translations>
+      <ru>проводить</ru>
+      <ru>вести</ru>
+      <ru>поведение</ru>
+    </translations>
+  </word>
+  <word id="60">
+    <en>confine</en>
+    <translations>
+      <ru>ограничивать</ru>
+    </translations>
+  </word>
+  <word id="61">
+    <en>confirm</en>
+    <translations>
+      <ru>подтверждать</ru>
+    </translations>
+  </word>
+  <word id="62">
+    <en>consequence</en>
+    <translations>
+      <ru>последствие</ru>
+    </translations>
+  </word>
+  <word id="63">
+    <en>considerable</en>
+    <translations>
+      <ru>значительный</ru>
+    </translations>
+  </word>
+  <word id="64">
+    <en>consistent</en>
+    <translations>
+      <ru>последовательный</ru>
+      <ru>устойчивый</ru>
+    </translations>
+  </word>
+  <word id="65">
+    <en>constitute</en>
+    <translations>
+      <ru>составлять</ru>
+      <ru>образовывать</ru>
+    </translations>
+  </word>
+  <word id="66">
+    <en>constrain</en>
+    <translations>
+      <ru>сдерживать</ru>
+      <ru>принуждать</ru>
+    </translations>
+  </word>
+  <word id="67">
+    <en>consume</en>
+    <translations>
+      <ru>потреблять</ru>
+      <ru>расходовать</ru>
+    </translations>
+  </word>
+  <word id="68">
+    <en>contemporary</en>
+    <translations>
+      <ru>современный</ru>
+      <ru>современник</ru>
+    </translations>
+  </word>
+  <word id="69">
+    <en>contradict</en>
+    <translations>
+      <ru>противоречить</ru>
+    </translations>
+  </word>
+  <word id="70">
+    <en>contribute</en>
+    <translations>
+      <ru>вносить вклад</ru>
+      <ru>способствовать</ru>
+    </translations>
+  </word>
+  <word id="71">
+    <en>controversial</en>
+    <translations>
+      <ru>спорный</ru>
+      <ru>вызывающий дискуссии</ru>
+    </translations>
+  </word>
+  <word id="72">
+    <en>conventional</en>
+    <translations>
+      <ru>обычный</ru>
+      <ru>традиционный</ru>
+    </translations>
+  </word>
+  <word id="73">
+    <en>convey</en>
+    <translations>
+      <ru>передавать</ru>
+      <ru>выражать</ru>
+    </translations>
+  </word>
+  <word id="74">
+    <en>convince</en>
+    <translations>
+      <ru>убеждать</ru>
+    </translations>
+  </word>
+  <word id="75">
+    <en>crucial</en>
+    <translations>
+      <ru>ключевой</ru>
+      <ru>решающий</ru>
+    </translations>
+  </word>
+  <word id="76">
+    <en>decline</en>
+    <translations>
+      <ru>снижаться</ru>
+      <ru>отклонять</ru>
+      <ru>спад</ru>
+    </translations>
+  </word>
+  <word id="77">
+    <en>dedicate</en>
+    <translations>
+      <ru>посвящать</ru>
+    </translations>
+  </word>
+  <word id="78">
+    <en>deficient</en>
+    <translations>
+      <ru>недостаточный</ru>
+      <ru>дефицитный</ru>
+    </translations>
+  </word>
+  <word id="79">
+    <en>define</en>
+    <translations>
+      <ru>определять</ru>
+    </translations>
+  </word>
+  <word id="80">
+    <en>demonstrate</en>
+    <translations>
+      <ru>демонстрировать</ru>
+      <ru>доказывать</ru>
+    </translations>
+  </word>
+  <word id="81">
+    <en>denote</en>
+    <translations>
+      <ru>обозначать</ru>
+      <ru>указывать</ru>
+    </translations>
+  </word>
+  <word id="82">
+    <en>deny</en>
+    <translations>
+      <ru>отрицать</ru>
+      <ru>отказывать</ru>
+    </translations>
+  </word>
+  <word id="83">
+    <en>derive</en>
+    <translations>
+      <ru>извлекать</ru>
+      <ru>происходить</ru>
+    </translations>
+  </word>
+  <word id="84">
+    <en>despite</en>
+    <translations>
+      <ru>несмотря на</ru>
+    </translations>
+  </word>
+  <word id="85">
+    <en>detect</en>
+    <translations>
+      <ru>обнаруживать</ru>
+      <ru>выявлять</ru>
+    </translations>
+  </word>
+  <word id="86">
+    <en>deteriorate</en>
+    <translations>
+      <ru>ухудшаться</ru>
+    </translations>
+  </word>
+  <word id="87">
+    <en>deviate</en>
+    <translations>
+      <ru>отклоняться</ru>
+    </translations>
+  </word>
+  <word id="88">
+    <en>devise</en>
+    <translations>
+      <ru>разрабатывать</ru>
+      <ru>придумывать</ru>
+    </translations>
+  </word>
+  <word id="89">
+    <en>diminish</en>
+    <translations>
+      <ru>уменьшать(ся)</ru>
+      <ru>ослабевать</ru>
+    </translations>
+  </word>
+  <word id="90">
+    <en>discrete</en>
+    <translations>
+      <ru>отдельный</ru>
+      <ru>дискретный</ru>
+    </translations>
+  </word>
+  <word id="91">
+    <en>displace</en>
+    <translations>
+      <ru>вытеснять</ru>
+      <ru>перемещать</ru>
+    </translations>
+  </word>
+  <word id="92">
+    <en>distinct</en>
+    <translations>
+      <ru>отчётливый</ru>
+      <ru>особый</ru>
+    </translations>
+  </word>
+  <word id="93">
+    <en>distort</en>
+    <translations>
+      <ru>искажать</ru>
+    </translations>
+  </word>
+  <word id="94">
+    <en>distribute</en>
+    <translations>
+      <ru>распределять</ru>
+      <ru>распространять</ru>
+    </translations>
+  </word>
+  <word id="95">
+    <en>diverse</en>
+    <translations>
+      <ru>разнообразный</ru>
+    </translations>
+  </word>
+  <word id="96">
+    <en>domestic</en>
+    <translations>
+      <ru>внутренний</ru>
+      <ru>домашний</ru>
+    </translations>
+  </word>
+  <word id="97">
+    <en>dominant</en>
+    <translations>
+      <ru>доминирующий</ru>
+      <ru>преобладающий</ru>
+    </translations>
+  </word>
+  <word id="98">
+    <en>drastic</en>
+    <translations>
+      <ru>радикальный</ru>
+      <ru>резкий</ru>
+    </translations>
+  </word>
+  <word id="99">
+    <en>elaborate</en>
+    <translations>
+      <ru>тщательно разработанный</ru>
+      <ru>уточнять</ru>
+    </translations>
+  </word>
+  <word id="100">
+    <en>eliminate</en>
+    <translations>
+      <ru>устранять</ru>
+      <ru>исключать</ru>
+    </translations>
+  </word>
+  <word id="101">
+    <en>emerge</en>
+    <translations>
+      <ru>появляться</ru>
+      <ru>возникать</ru>
+    </translations>
+  </word>
+  <word id="102">
+    <en>emphasize</en>
+    <translations>
+      <ru>подчёркивать</ru>
+      <ru>акцентировать</ru>
+    </translations>
+  </word>
+  <word id="103">
+    <en>enable</en>
+    <translations>
+      <ru>давать возможность</ru>
+    </translations>
+  </word>
+  <word id="104">
+    <en>encounter</en>
+    <translations>
+      <ru>сталкиваться</ru>
+      <ru>встреча</ru>
+    </translations>
+  </word>
+  <word id="105">
+    <en>enhance</en>
+    <translations>
+      <ru>улучшать</ru>
+      <ru>усиливать</ru>
+    </translations>
+  </word>
+  <word id="106">
+    <en>enormous</en>
+    <translations>
+      <ru>огромный</ru>
+    </translations>
+  </word>
+  <word id="107">
+    <en>ensure</en>
+    <translations>
+      <ru>обеспечивать</ru>
+      <ru>гарантировать</ru>
+    </translations>
+  </word>
+  <word id="108">
+    <en>entire</en>
+    <translations>
+      <ru>целый</ru>
+      <ru>весь</ru>
+    </translations>
+  </word>
+  <word id="109">
+    <en>equip</en>
+    <translations>
+      <ru>снаряжать</ru>
+      <ru>оборудовать</ru>
+    </translations>
+  </word>
+  <word id="110">
+    <en>equivalent</en>
+    <translations>
+      <ru>эквивалентный</ru>
+      <ru>эквивалент</ru>
+    </translations>
+  </word>
+  <word id="111">
+    <en>establish</en>
+    <translations>
+      <ru>устанавливать</ru>
+      <ru>учреждать</ru>
+    </translations>
+  </word>
+  <word id="112">
+    <en>estimate</en>
+    <translations>
+      <ru>оценивать</ru>
+      <ru>оценка</ru>
+    </translations>
+  </word>
+  <word id="113">
+    <en>evaluate</en>
+    <translations>
+      <ru>оценивать</ru>
+      <ru>определять качество</ru>
+    </translations>
+  </word>
+  <word id="114">
+    <en>evident</en>
+    <translations>
+      <ru>очевидный</ru>
+    </translations>
+  </word>
+  <word id="115">
+    <en>evolve</en>
+    <translations>
+      <ru>развиваться</ru>
+      <ru>эволюционировать</ru>
+    </translations>
+  </word>
+  <word id="116">
+    <en>exceed</en>
+    <translations>
+      <ru>превышать</ru>
+    </translations>
+  </word>
+  <word id="117">
+    <en>exclude</en>
+    <translations>
+      <ru>исключать</ru>
+    </translations>
+  </word>
+  <word id="118">
+    <en>exhibit</en>
+    <translations>
+      <ru>проявлять</ru>
+      <ru>выставлять</ru>
+      <ru>экспонат</ru>
+    </translations>
+  </word>
+  <word id="119">
+    <en>expand</en>
+    <translations>
+      <ru>расширять(ся)</ru>
+    </translations>
+  </word>
+  <word id="120">
+    <en>explicit</en>
+    <translations>
+      <ru>явный</ru>
+      <ru>чёткий</ru>
+    </translations>
+  </word>
+  <word id="121">
+    <en>exploit</en>
+    <translations>
+      <ru>эксплуатировать</ru>
+      <ru>использовать</ru>
+    </translations>
+  </word>
+  <word id="122">
+    <en>expose</en>
+    <translations>
+      <ru>подвергать воздействию</ru>
+      <ru>разоблачать</ru>
+    </translations>
+  </word>
+  <word id="123">
+    <en>extensive</en>
+    <translations>
+      <ru>обширный</ru>
+    </translations>
+  </word>
+  <word id="124">
+    <en>facilitate</en>
+    <translations>
+      <ru>облегчать</ru>
+      <ru>способствовать</ru>
+    </translations>
+  </word>
+  <word id="125">
+    <en>feasible</en>
+    <translations>
+      <ru>осуществимый</ru>
+      <ru>выполнимый</ru>
+    </translations>
+  </word>
+  <word id="126">
+    <en>flexible</en>
+    <translations>
+      <ru>гибкий</ru>
+    </translations>
+  </word>
+  <word id="127">
+    <en>fluctuate</en>
+    <translations>
+      <ru>колебаться</ru>
+      <ru>меняться</ru>
+    </translations>
+  </word>
+  <word id="128">
+    <en>foster</en>
+    <translations>
+      <ru>способствовать развитию</ru>
+      <ru>поощрять</ru>
+    </translations>
+  </word>
+  <word id="129">
+    <en>fundamental</en>
+    <translations>
+      <ru>фундаментальный</ru>
+      <ru>основной</ru>
+    </translations>
+  </word>
+  <word id="130">
+    <en>generate</en>
+    <translations>
+      <ru>производить</ru>
+      <ru>порождать</ru>
+    </translations>
+  </word>
+  <word id="131">
+    <en>genuine</en>
+    <translations>
+      <ru>искренний</ru>
+      <ru>подлинный</ru>
+    </translations>
+  </word>
+  <word id="132">
+    <en>gradual</en>
+    <translations>
+      <ru>постепенный</ru>
+    </translations>
+  </word>
+  <word id="133">
+    <en>highlight</en>
+    <translations>
+      <ru>выделять</ru>
+      <ru>подчёркивать</ru>
+      <ru>основной момент</ru>
+    </translations>
+  </word>
+  <word id="134">
+    <en>hypothesis</en>
+    <translations>
+      <ru>гипотеза</ru>
+    </translations>
+  </word>
+  <word id="135">
+    <en>identical</en>
+    <translations>
+      <ru>идентичный</ru>
+      <ru>одинаковый</ru>
+    </translations>
+  </word>
+  <word id="136">
+    <en>identify</en>
+    <translations>
+      <ru>определять</ru>
+      <ru>опознавать</ru>
+    </translations>
+  </word>
+  <word id="137">
+    <en>illustrate</en>
+    <translations>
+      <ru>иллюстрировать</ru>
+      <ru>наглядно показывать</ru>
+    </translations>
+  </word>
+  <word id="138">
+    <en>impact</en>
+    <translations>
+      <ru>влияние</ru>
+      <ru>воздействие</ru>
+    </translations>
+  </word>
+  <word id="139">
+    <en>implement</en>
+    <translations>
+      <ru>внедрять</ru>
+      <ru>реализовывать</ru>
+    </translations>
+  </word>
+  <word id="140">
+    <en>imply</en>
+    <translations>
+      <ru>подразумевать</ru>
+    </translations>
+  </word>
+  <word id="141">
+    <en>incentive</en>
+    <translations>
+      <ru>стимул</ru>
+      <ru>побуждение</ru>
+    </translations>
+  </word>
+  <word id="142">
+    <en>inevitable</en>
+    <translations>
+      <ru>неизбежный</ru>
+    </translations>
+  </word>
+  <word id="143">
+    <en>infer</en>
+    <translations>
+      <ru>делать вывод</ru>
+      <ru>заключать</ru>
+    </translations>
+  </word>
+  <word id="144">
+    <en>inherent</en>
+    <translations>
+      <ru>присущий</ru>
+      <ru>неотъемлемый</ru>
+    </translations>
+  </word>
+  <word id="145">
+    <en>inhibit</en>
+    <translations>
+      <ru>сдерживать</ru>
+      <ru>подавлять</ru>
+    </translations>
+  </word>
+  <word id="146">
+    <en>initial</en>
+    <translations>
+      <ru>начальный</ru>
+      <ru>первоначальный</ru>
+    </translations>
+  </word>
+  <word id="147">
+    <en>initiate</en>
+    <translations>
+      <ru>инициировать</ru>
+      <ru>начинать</ru>
+    </translations>
+  </word>
+  <word id="148">
+    <en>innovate</en>
+    <translations>
+      <ru>вводить новшества</ru>
+    </translations>
+  </word>
+  <word id="149">
+    <en>insight</en>
+    <translations>
+      <ru>понимание</ru>
+      <ru>проницательность</ru>
+    </translations>
+  </word>
+  <word id="150">
+    <en>integrate</en>
+    <translations>
+      <ru>интегрировать</ru>
+      <ru>объединять</ru>
+    </translations>
+  </word>
+  <word id="151">
+    <en>intense</en>
+    <translations>
+      <ru>интенсивный</ru>
+      <ru>сильный</ru>
+    </translations>
+  </word>
+  <word id="152">
+    <en>interpret</en>
+    <translations>
+      <ru>толковать</ru>
+      <ru>интерпретировать</ru>
+    </translations>
+  </word>
+  <word id="153">
+    <en>intervene</en>
+    <translations>
+      <ru>вмешиваться</ru>
+    </translations>
+  </word>
+  <word id="154">
+    <en>intrinsic</en>
+    <translations>
+      <ru>внутренний</ru>
+      <ru>присущий</ru>
+    </translations>
+  </word>
+  <word id="155">
+    <en>investigate</en>
+    <translations>
+      <ru>исследовать</ru>
+      <ru>расследовать</ru>
+    </translations>
+  </word>
+  <word id="156">
+    <en>justify</en>
+    <translations>
+      <ru>оправдывать</ru>
+      <ru>обосновывать</ru>
+    </translations>
+  </word>
+  <word id="157">
+    <en>maintain</en>
+    <translations>
+      <ru>поддерживать</ru>
+      <ru>сохранять</ru>
+    </translations>
+  </word>
+  <word id="158">
+    <en>manipulate</en>
+    <translations>
+      <ru>манипулировать</ru>
+      <ru>управлять</ru>
+    </translations>
+  </word>
+  <word id="159">
+    <en>minimize</en>
+    <translations>
+      <ru>сводить к минимуму</ru>
+    </translations>
+  </word>
+  <word id="160">
+    <en>modify</en>
+    <translations>
+      <ru>видоизменять</ru>
+      <ru>модифицировать</ru>
+    </translations>
+  </word>
+  <word id="161">
+    <en>monitor</en>
+    <translations>
+      <ru>отслеживать</ru>
+      <ru>контролировать</ru>
+    </translations>
+  </word>
+  <word id="162">
+    <en>neglect</en>
+    <translations>
+      <ru>пренебрегать</ru>
+      <ru>пренебрежение</ru>
+    </translations>
+  </word>
+  <word id="163">
+    <en>notion</en>
+    <translations>
+      <ru>понятие</ru>
+      <ru>представление</ru>
+    </translations>
+  </word>
+  <word id="164">
+    <en>objective</en>
+    <translations>
+      <ru>цель</ru>
+      <ru>объективный</ru>
+    </translations>
+  </word>
+  <word id="165">
+    <en>obtain</en>
+    <translations>
+      <ru>получать</ru>
+      <ru>добиваться</ru>
+    </translations>
+  </word>
+  <word id="166">
+    <en>obvious</en>
+    <translations>
+      <ru>очевидный</ru>
+    </translations>
+  </word>
+  <word id="167">
+    <en>occur</en>
+    <translations>
+      <ru>происходить</ru>
+      <ru>случаться</ru>
+    </translations>
+  </word>
+  <word id="168">
+    <en>omit</en>
+    <translations>
+      <ru>опускать</ru>
+      <ru>пропускать</ru>
+    </translations>
+  </word>
+  <word id="169">
+    <en>outcome</en>
+    <translations>
+      <ru>исход</ru>
+      <ru>результат</ru>
+    </translations>
+  </word>
+  <word id="170">
+    <en>overcome</en>
+    <translations>
+      <ru>преодолевать</ru>
+    </translations>
+  </word>
+  <word id="171">
+    <en>overlook</en>
+    <translations>
+      <ru>упускать из виду</ru>
+      <ru>не замечать</ru>
+    </translations>
+  </word>
+  <word id="172">
+    <en>perceive</en>
+    <translations>
+      <ru>воспринимать</ru>
+    </translations>
+  </word>
+  <word id="173">
+    <en>persist</en>
+    <translations>
+      <ru>упорствовать</ru>
+      <ru>сохраняться</ru>
+    </translations>
+  </word>
+  <word id="174">
+    <en>perspective</en>
+    <translations>
+      <ru>точка зрения</ru>
+      <ru>перспектива</ru>
+    </translations>
+  </word>
+  <word id="175">
+    <en>phenomenon</en>
+    <translations>
+      <ru>явление</ru>
+      <ru>феномен</ru>
+    </translations>
+  </word>
+  <word id="176">
+    <en>plausible</en>
+    <translations>
+      <ru>правдоподобный</ru>
+    </translations>
+  </word>
+  <word id="177">
+    <en>precede</en>
+    <translations>
+      <ru>предшествовать</ru>
+    </translations>
+  </word>
+  <word id="178">
+    <en>precise</en>
+    <translations>
+      <ru>точный</ru>
+    </translations>
+  </word>
+  <word id="179">
+    <en>predict</en>
+    <translations>
+      <ru>предсказывать</ru>
+      <ru>прогнозировать</ru>
+    </translations>
+  </word>
+  <word id="180">
+    <en>predominant</en>
+    <translations>
+      <ru>преобладающий</ru>
+    </translations>
+  </word>
+  <word id="181">
+    <en>preliminary</en>
+    <translations>
+      <ru>предварительный</ru>
+    </translations>
+  </word>
+  <word id="182">
+    <en>presumably</en>
+    <translations>
+      <ru>предположительно</ru>
+      <ru>вероятно</ru>
+    </translations>
+  </word>
+  <word id="183">
+    <en>prevail</en>
+    <translations>
+      <ru>преобладать</ru>
+      <ru>одерживать верх</ru>
+    </translations>
+  </word>
+  <word id="184">
+    <en>prior</en>
+    <translations>
+      <ru>предшествующий</ru>
+      <ru>предыдущий</ru>
+    </translations>
+  </word>
+  <word id="185">
+    <en>prohibit</en>
+    <translations>
+      <ru>запрещать</ru>
+    </translations>
+  </word>
+  <word id="186">
+    <en>promote</en>
+    <translations>
+      <ru>продвигать</ru>
+      <ru>способствовать</ru>
+    </translations>
+  </word>
+  <word id="187">
+    <en>prospect</en>
+    <translations>
+      <ru>перспектива</ru>
+      <ru>вероятность</ru>
+    </translations>
+  </word>
+  <word id="188">
+    <en>pursue</en>
+    <translations>
+      <ru>преследовать (цель)</ru>
+      <ru>заниматься</ru>
+    </translations>
+  </word>
+  <word id="189">
+    <en>reluctant</en>
+    <translations>
+      <ru>неохотный</ru>
+      <ru>вынужденный</ru>
+    </translations>
+  </word>
+  <word id="190">
+    <en>resolve</en>
+    <translations>
+      <ru>разрешать (проблему)</ru>
+      <ru>решаться</ru>
+    </translations>
+  </word>
+  <word id="191">
+    <en>retain</en>
+    <translations>
+      <ru>сохранять</ru>
+      <ru>удерживать</ru>
+    </translations>
+  </word>
+  <word id="192">
+    <en>reveal</en>
+    <translations>
+      <ru>раскрывать</ru>
+      <ru>выявлять</ru>
+    </translations>
+  </word>
+  <word id="193">
+    <en>significant</en>
+    <translations>
+      <ru>значительный</ru>
+      <ru>важный</ru>
+    </translations>
+  </word>
+  <word id="194">
+    <en>sophisticated</en>
+    <translations>
+      <ru>сложный</ru>
+      <ru>утончённый</ru>
+    </translations>
+  </word>
+  <word id="195">
+    <en>substantial</en>
+    <translations>
+      <ru>существенный</ru>
+      <ru>значительный</ru>
+    </translations>
+  </word>
+  <word id="196">
+    <en>sufficient</en>
+    <translations>
+      <ru>достаточный</ru>
+    </translations>
+  </word>
+  <word id="197">
+    <en>sustain</en>
+    <translations>
+      <ru>поддерживать</ru>
+      <ru>выдерживать</ru>
+    </translations>
+  </word>
+  <word id="198">
+    <en>trigger</en>
+    <translations>
+      <ru>вызывать</ru>
+      <ru>запускать</ru>
+      <ru>спусковой крючок</ru>
+    </translations>
+  </word>
+  <word id="199">
+    <en>undergo</en>
+    <translations>
+      <ru>подвергаться</ru>
+      <ru>проходить через</ru>
+    </translations>
+  </word>
+  <word id="200">
+    <en>vulnerable</en>
+    <translations>
+      <ru>уязвимый</ru>
+    </translations>
+  </word>
+</vocabulary>
