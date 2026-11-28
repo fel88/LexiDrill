@@ -23,5 +23,12 @@ namespace LexiDrill
             f.MdiParent = this;
             f.Show();
         }
+
+        private void toolStripButton2_Click(object sender, EventArgs e)
+        {
+            SingleWordDrill swd = new SingleWordDrill();
+            swd.MdiParent = this;
+            swd.Show();
+        }
     }
 }
