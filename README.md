@@ -1,5 +1,7 @@
 # LexiDrill
 
+LexiDrill is a fast-paced vocabulary trainer designed to build automatic translation reflexes—making it an ideal warm-up and skill-building tool for interpreters.
+Instead of passive memorization, LexiDrill trains your brain to rapidly translate single words, 3-word phrases, and common idioms under time pressure, helping both language learners and interpreters sharpen their active recall and boost interpreting speed.
 
 **GGUF model**: https://huggingface.co/handy-computer/parakeet-unified-en-0.6b-gguf/resolve/main/parakeet-unified-en-0.6b-Q8_0.gguf
 
