@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vocabulary source_lang="ru" target_lang="en" count="100">
+  <entry id="1" category="cooking_action">
+    <ru>нарезать кубиками</ru>
+    <en>dice</en>
+  </entry>
+  <entry id="2" category="cooking_action">
+    <ru>мелко рубить / измельчать</ru>
+    <en>mince</en>
+  </entry>
+  <entry id="3" category="cooking_action">
+    <ru>нарезать тонкими ломтиками</ru>
+    <en>slice</en>
+  </entry>
+  <entry id="4" category="cooking_action">
+    <ru>крупно нарезать</ru>
+    <en>chop</en>
+  </entry>
+  <entry id="5" category="cooking_action">
+    <ru>нарезать соломкой</ru>
+    <en>julienne</en>
+  </entry>
+  <entry id="6" category="cooking_action">
+    <ru>натереть на тёрке</ru>
+    <en>grate</en>
+  </entry>
+  <entry id="7" category="cooking_action">
+    <ru>очистить от кожуры</ru>
+    <en>peel</en>
+  </entry>
+  <entry id="8" category="cooking_action">
+    <ru>раздавить / пюрировать</ru>
+    <en>mash</en>
+  </entry>
+  <entry id="9" category="cooking_action">
+    <ru>взбить венчиком</ru>
+    <en>whisk</en>
+  </entry>
+  <entry id="10" category="cooking_action">
+    <ru>взбить миксером (до пышности)</ru>
+    <en>whip</en>
+  </entry>
+  <entry id="11" category="cooking_action">
+    <ru>перемешать</ru>
+    <en>stir</en>
+  </entry>
+  <entry id="12" category="cooking_action">
+    <ru>замесить тесто</ru>
+    <en>knead</en>
+  </entry>
+  <entry id="13" category="cooking_action">
+    <ru>раскатать тесто</ru>
+    <en>roll out</en>
+  </entry>
+  <entry id="14" category="cooking_action">
+    <ru>просеять</ru>
+    <en>sift</en>
+  </entry>
+  <entry id="15" category="cooking_action">
+    <ru>слить воду / процедить</ru>
+    <en>drain</en>
+  </entry>
+  <entry id="16" category="cooking_action">
+    <ru>процедить через сито</ru>
+    <en>strain</en>
+  </entry>
+  <entry id="17" category="cooking_action">
+    <ru>промыть</ru>
+    <en>rinse</en>
+  </entry>
+  <entry id="18" category="cooking_action">
+    <ru>замочить</ru>
+    <en>soak</en>
+  </entry>
+  <entry id="19" category="cooking_action">
+    <ru>мариновать</ru>
+    <en>marinate</en>
+  </entry>
+  <entry id="20" category="cooking_action">
+    <ru>приправить</ru>
+    <en>season</en>
+  </entry>
+  <entry id="21" category="cooking_action">
+    <ru>посыпать</ru>
+    <en>sprinkle</en>
+  </entry>
+  <entry id="22" category="cooking_action">
+    <ru>смазать маслом</ru>
+    <en>grease</en>
+  </entry>
+  <entry id="23" category="cooking_action">
+    <ru>поливать соком при жарке</ru>
+    <en>baste</en>
+  </entry>
+  <entry id="24" category="cooking_action">
+    <ru>снять пену или жир</ru>
+    <en>skim</en>
+  </entry>
+  <entry id="25" category="cooking_action">
+    <ru>панировать</ru>
+	  <en>bread</en>
+	  <en>coat</en>
+  </entry>
+  <entry id="26" category="cooking_action">
+    <ru>фаршировать</ru>
+    <en>stuff</en>
+  </entry>
+  <entry id="27" category="cooking_action">
+    <ru>растопить</ru>
+    <en>melt</en>
+  </entry>
+  <entry id="28" category="cooking_action">
+    <ru>растворить</ru>
+    <en>dissolve</en>
+  </entry>
+  <entry id="29" category="cooking_action">
+    <ru>карамелизировать</ru>
+    <en>caramelize</en>
+  </entry>
+  <entry id="30" category="cooking_action">
+    <ru>пассировать / обжарить до мягкости</ru>
+    <en>sauté</en>
+  </entry>
+  <entry id="31" category="cooking_action">
+    <ru>обжарить на сильном огне (запечатать)</ru>
+    <en>sear</en>
+  </entry>
+  <entry id="32" category="cooking_action">
+    <ru>томить на медленном огне</ru>
+    <en>simmer</en>
+  </entry>
+  <entry id="33" category="cooking_action">
+    <ru>варить в кипящей воде</ru>
+    <en>boil</en>
+  </entry>
+  <entry id="34" category="cooking_action">
+    <ru>варить на пару</ru>
+    <en>steam</en>
+  </entry>
+  <entry id="35" category="cooking_action">
+    <ru>тушить</ru>
+	  <en>stew</en>
+	  <en>braise</en>
+  </entry>
+  <entry id="36" category="cooking_action">
+    <ru>запекать в духовке</ru>
+	  <en>bake</en>
+	  <en>roast</en>
+  </entry>
+  <entry id="37" category="cooking_action">
+    <ru>жарить на гриле</ru>
+    <en>grill</en>
+  </entry>
+  <entry id="38" category="cooking_action">
+    <ru>жарить во фритюре</ru>
+    <en>deep-fry</en>
+  </entry>
+  <entry id="39" category="cooking_action">
+    <ru>бланшировать</ru>
+    <en>blanch</en>
+  </entry>
+  <entry id="40" category="cooking_action">
+    <ru>варить пашот</ru>
+    <en>poach</en>
+  </entry>
+  <entry id="41" category="ingredient_form">
+    <ru>фарш (мясной)</ru>
+	  <en>ground meat</en>
+	  <en>minced meat</en>
+  </entry>
+  <entry id="42" category="ingredient_form">
+    <ru>филе</ru>
+    <en>fillet</en>
+  </entry>
+  <entry id="43" category="ingredient_form">
+    <ru>вырезка</ru>
+    <en>tenderloin</en>
+  </entry>
+  <entry id="44" category="ingredient_form">
+    <ru>грудинка</ru>
+    <en>brisket</en>
+  </entry>
+  <entry id="45" category="ingredient_form">
+    <ru>рёбрышки</ru>
+    <en>ribs</en>
+  </entry>
+  <entry id="46" category="ingredient_form">
+    <ru>бульон</ru>
+	  <en>broth</en>
+	  <en>stock</en>
+  </entry>
+  <entry id="47" category="ingredient_form">
+    <ru>подливка / соус из мясного сока</ru>
+    <en>gravy</en>
+  </entry>
+  <entry id="48" category="ingredient_form">
+    <ru>кляр / жидкое тесто</ru>
+    <en>batter</en>
+  </entry>
+  <entry id="49" category="ingredient_form">
+    <ru>тесто (густое)</ru>
+    <en>dough</en>
+  </entry>
+  <entry id="50" category="ingredient_form">
+    <ru>дрожжи</ru>
+    <en>yeast</en>
+  </entry>
+  <entry id="51" category="ingredient_form">
+    <ru>разрыхлитель</ru>
+    <en>baking powder</en>
+  </entry>
+  <entry id="52" category="ingredient_form">
+    <ru>пищевая сода</ru>
+    <en>baking soda</en>
+  </entry>
+  <entry id="53" category="ingredient_form">
+    <ru>панировочные сухари</ru>
+    <en>breadcrumbs</en>
+  </entry>
+  <entry id="54" category="ingredient_form">
+    <ru>цедра</ru>
+    <en>zest</en>
+  </entry>
+  <entry id="55" category="ingredient_form">
+    <ru>зубчик чеснока</ru>
+    <en>clove of garlic</en>
+  </entry>
+  <entry id="56" category="ingredient_form">
+    <ru>щепотка соли</ru>
+    <en>pinch of salt</en>
+  </entry>
+  <entry id="57" category="ingredient_form">
+    <ru>кусочек сливочного масла</ru>
+    <en>knob of butter</en>
+  </entry>
+  <entry id="58" category="ingredient_form">
+    <ru>взбитые сливки</ru>
+    <en>whipped cream</en>
+  </entry>
+  <entry id="59" category="ingredient_form">
+    <ru>топленое масло</ru>
+	  <en>clarified butter</en>
+	  <en>ghee</en>
+  </entry>
+  <entry id="60" category="ingredient_form">
+    <ru>глазурь</ru>
+	  <en>glaze</en>
+	  <en>icing</en>
+  </entry>
+  <entry id="61" category="kitchen_equipment">
+    <ru>сковорода</ru>
+	  <en>frying pan</en>
+	  <en>skillet</en>
+  </entry>
+  <entry id="62" category="kitchen_equipment">
+    <ru>сотейник</ru>
+    <en>sauté pan</en>
+  </entry>
+  <entry id="63" category="kitchen_equipment">
+    <ru>кастрюля</ru>
+	  <en>pot</en>
+	  <en>saucepan</en>
+  </entry>
+  <entry id="64" category="kitchen_equipment">
+    <ru>скороварка</ru>
+    <en>pressure cooker</en>
+  </entry>
+  <entry id="65" category="kitchen_equipment">
+    <ru>мультиварка / медленноварка</ru>
+    <en>slow cooker</en>
+  </entry>
+  <entry id="66" category="kitchen_equipment">
+    <ru>пароварка</ru>
+    <en>steamer</en>
+  </entry>
+  <entry id="67" category="kitchen_equipment">
+    <ru>противень</ru>
+	  <en>baking sheet</en>
+	  <en>baking tray</en>
+  </entry>
+  <entry id="68" category="kitchen_equipment">
+    <ru>форма для запекания</ru>
+	  <en>baking dish</en>
+	  <en>casserole dish</en>
+  </entry>
+  <entry id="69" category="kitchen_equipment">
+    <ru>форма для кексов</ru>
+    <en>muffin tin</en>
+  </entry>
+  <entry id="70" category="kitchen_equipment">
+    <ru>решётка для остывания</ru>
+    <en>cooling rack</en>
+  </entry>
+  <entry id="71" category="kitchen_equipment">
+    <ru>разделочная доска</ru>
+	  <en>cutting board</en>
+	  <en>chopping board</en>
+  </entry>
+  <entry id="72" category="kitchen_equipment">
+    <ru>поварской нож (шеф-нож)</ru>
+    <en>chef's knife</en>
+  </entry>
+  <entry id="73" category="kitchen_equipment">
+    <ru>нож для чистки овощей</ru>
+    <en>paring knife</en>
+  </entry>
+  <entry id="74" category="kitchen_equipment">
+    <ru>нож для хлеба</ru>
+    <en>bread knife</en>
+  </entry>
+  <entry id="75" category="kitchen_equipment">
+    <ru>овощечистка</ru>
+    <en>peeler</en>
+  </entry>
+  <entry id="76" category="kitchen_equipment">
+    <ru>тёрка</ru>
+    <en>grater</en>
+  </entry>
+  <entry id="77" category="kitchen_equipment">
+    <ru>венчик</ru>
+    <en>whisk</en>
+  </entry>
+  <entry id="78" category="kitchen_equipment">
+    <ru>лопатка (кулинарная)</ru>
+    <en>spatula</en>
+  </entry>
+  <entry id="79" category="kitchen_equipment">
+    <ru>половник</ru>
+    <en>ladle</en>
+  </entry>
+  <entry id="80" category="kitchen_equipment">
+    <ru>шумовка</ru>
+    <en>slotted spoon</en>
+  </entry>
+  <entry id="81" category="kitchen_equipment">
+    <ru>кухонные щипцы</ru>
+    <en>tongs</en>
+  </entry>
+  <entry id="82" category="kitchen_equipment">
+    <ru>скалка</ru>
+    <en>rolling pin</en>
+  </entry>
+  <entry id="83" category="kitchen_equipment">
+    <ru>дуршлаг</ru>
+    <en>colander</en>
+  </entry>
+  <entry id="84" category="kitchen_equipment">
+    <ru>сито</ru>
+	  <en>sieve</en>
+	  <en>strainer</en>
+  </entry>
+  <entry id="85" category="kitchen_equipment">
+    <ru>миска для смешивания</ru>
+    <en>mixing bowl</en>
+  </entry>
+  <entry id="86" category="kitchen_equipment">
+    <ru>мерный стакан</ru>
+    <en>measuring cup</en>
+  </entry>
+  <entry id="87" category="kitchen_equipment">
+    <ru>мерные ложки</ru>
+    <en>measuring spoons</en>
+  </entry>
+  <entry id="88" category="kitchen_equipment">
+    <ru>кухонные весы</ru>
+    <en>kitchen scale</en>
+  </entry>
+  <entry id="89" category="kitchen_equipment">
+    <ru>толкушка для картофеля</ru>
+    <en>potato masher</en>
+  </entry>
+  <entry id="90" category="kitchen_equipment">
+    <ru>пресс для чеснока</ru>
+    <en>garlic press</en>
+  </entry>
+  <entry id="91" category="kitchen_equipment">
+    <ru>мясорубка</ru>
+	  <en>meat grinder</en>
+	  <en>mincer</en>
+  </entry>
+  <entry id="92" category="kitchen_equipment">
+    <ru>блендер</ru>
+    <en>blender</en>
+  </entry>
+  <entry id="93" category="kitchen_equipment">
+    <ru>погружной блендер</ru>
+	  <en>immersion blender</en>
+	  <en>hand blender</en>
+  </entry>
+  <entry id="94" category="kitchen_equipment">
+    <ru>кухонный комбайн</ru>
+    <en>food processor</en>
+  </entry>
+  <entry id="95" category="kitchen_equipment">
+    <ru>планетарный миксер</ru>
+    <en>stand mixer</en>
+  </entry>
+  <entry id="96" category="kitchen_equipment">
+    <ru>кондитерский мешок</ru>
+    <en>piping bag</en>
+  </entry>
+  <entry id="97" category="kitchen_equipment">
+    <ru>кулинарная кисть</ru>
+    <en>pastry brush</en>
+  </entry>
+  <entry id="98" category="kitchen_equipment">
+    <ru>открывалка для консервов</ru>
+    <en>can opener</en>
+  </entry>
+  <entry id="99" category="kitchen_equipment">
+    <ru>прихватка</ru>
+	  <en>oven mitt</en>
+	  <en>potholder</en>
+  </entry>
+  <entry id="100" category="kitchen_equipment">
+    <ru>кухонный термометр</ru>
+	  <en>meat thermometer</en>
+	  <en>kitchen thermometer</en>
+  </entry>
+</vocabulary>

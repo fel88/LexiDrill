@@ -34,6 +34,7 @@
             toolStripDropDownButton1 = new ToolStripDropDownButton();
             singleWordsToolStripMenuItem = new ToolStripMenuItem();
             fruitsAndVegetables100WordsToolStripMenuItem = new ToolStripMenuItem();
+            cookingVocabulary100ЦщквыToolStripMenuItem = new ToolStripMenuItem();
             toolStripButton1 = new ToolStripButton();
             toolStripButton2 = new ToolStripButton();
             toolStripButton3 = new ToolStripButton();
@@ -42,6 +43,7 @@
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             toolStripStatusLabel2 = new ToolStripStatusLabel();
+            toolStripStatusLabel4 = new ToolStripStatusLabel();
             toolStripStatusLabel3 = new ToolStripStatusLabel();
             timer1 = new System.Windows.Forms.Timer(components);
             listView1 = new ListView();
@@ -51,7 +53,6 @@
             columnHeader4 = new ColumnHeader();
             tableLayoutPanel1 = new TableLayoutPanel();
             panel1 = new Panel();
-            toolStripStatusLabel4 = new ToolStripStatusLabel();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
@@ -79,7 +80,7 @@
             // 
             // toolStripDropDownButton1
             // 
-            toolStripDropDownButton1.DropDownItems.AddRange(new ToolStripItem[] { singleWordsToolStripMenuItem, fruitsAndVegetables100WordsToolStripMenuItem });
+            toolStripDropDownButton1.DropDownItems.AddRange(new ToolStripItem[] { singleWordsToolStripMenuItem, fruitsAndVegetables100WordsToolStripMenuItem, cookingVocabulary100ЦщквыToolStripMenuItem });
             toolStripDropDownButton1.Image = Properties.Resources.book_open_text;
             toolStripDropDownButton1.ImageTransparentColor = Color.Magenta;
             toolStripDropDownButton1.Name = "toolStripDropDownButton1";
@@ -99,6 +100,13 @@
             fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(247, 22);
             fruitsAndVegetables100WordsToolStripMenuItem.Text = "fruits and vegetables (100 words)";
             fruitsAndVegetables100WordsToolStripMenuItem.Click += fruitsAndVegetables100WordsToolStripMenuItem_Click;
+            // 
+            // cookingVocabulary100ЦщквыToolStripMenuItem
+            // 
+            cookingVocabulary100ЦщквыToolStripMenuItem.Name = "cookingVocabulary100ЦщквыToolStripMenuItem";
+            cookingVocabulary100ЦщквыToolStripMenuItem.Size = new Size(247, 22);
+            cookingVocabulary100ЦщквыToolStripMenuItem.Text = "cooking vocabulary (100 words)";
+            cookingVocabulary100ЦщквыToolStripMenuItem.Click += cookingVocabulary100ЦщквыToolStripMenuItem_Click;
             // 
             // toolStripButton1
             // 
@@ -157,14 +165,19 @@
             // toolStripStatusLabel1
             // 
             toolStripStatusLabel1.Name = "toolStripStatusLabel1";
-            toolStripStatusLabel1.Size = new Size(118, 17);
-            toolStripStatusLabel1.Text = "toolStripStatusLabel1";
+            toolStripStatusLabel1.Size = new Size(0, 17);
             // 
             // toolStripStatusLabel2
             // 
             toolStripStatusLabel2.Name = "toolStripStatusLabel2";
-            toolStripStatusLabel2.Size = new Size(482, 17);
+            toolStripStatusLabel2.Size = new Size(600, 17);
             toolStripStatusLabel2.Spring = true;
+            // 
+            // toolStripStatusLabel4
+            // 
+            toolStripStatusLabel4.Name = "toolStripStatusLabel4";
+            toolStripStatusLabel4.Size = new Size(66, 17);
+            toolStripStatusLabel4.Text = "Best streak:";
             // 
             // toolStripStatusLabel3
             // 
@@ -236,12 +249,6 @@
             panel1.Size = new Size(782, 114);
             panel1.TabIndex = 0;
             // 
-            // toolStripStatusLabel4
-            // 
-            toolStripStatusLabel4.Name = "toolStripStatusLabel4";
-            toolStripStatusLabel4.Size = new Size(66, 17);
-            toolStripStatusLabel4.Text = "Best streak:";
-            // 
             // SingleWordDrill
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -288,5 +295,6 @@
         private ToolStripStatusLabel toolStripStatusLabel2;
         private ToolStripStatusLabel toolStripStatusLabel3;
         private ToolStripStatusLabel toolStripStatusLabel4;
+        private ToolStripMenuItem cookingVocabulary100ЦщквыToolStripMenuItem;
     }
 }

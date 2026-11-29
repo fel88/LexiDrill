@@ -36,11 +36,25 @@ namespace LexiDrill
             };
 
             LoadHomophones();
+            LoadMinimalPairHomophones();
         }
 
         private void LoadHomophones()
         {
             var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("english_homophones_200.xml"));
+            foreach (var item in doc.Descendants("pair"))
+            {
+                var words = item.Elements("word").Select(z => z.Value).ToArray();
+                if (!homophones.ContainsKey(words[0]))
+                    homophones.Add(words[0], words[1]);
+                if (!homophones.ContainsKey(words[1]))
+                    homophones.Add(words[1], words[0]);
+            }
+        }
+
+        private void LoadMinimalPairHomophones()
+        {
+            var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("minimal_pair_homophones.xml"));
             foreach (var item in doc.Descendants("pair"))
             {
                 var words = item.Elements("word").Select(z => z.Value).ToArray();
@@ -58,13 +72,38 @@ namespace LexiDrill
         public class Word
         {
             public string Name;
+            public string[] Synonyms;
             public List<string> Translates = new List<string>();
         }
 
         List<Word> words = new List<Word>();
         private void toolStripButton1_Click(object sender, EventArgs e)
         {
+            OpenFileDialog ofd = new OpenFileDialog();
+            ofd.Filter = "Xml files (*.xml)|*.xml";
+            if (ofd.ShowDialog() != DialogResult.OK)
+                return;
 
+            var doc = XDocument.Load(ofd.FileName);
+            var nodeName = doc.Root.Elements().First().Name.LocalName;
+            var d = AutoDialog.DialogHelpers.StartDialog();
+            var itemNodeName = d.AddString("Word node name", nodeName);
+
+            if (!d.ShowDialog())
+                return;
+                        
+            words.Clear();
+            
+            foreach (var item in doc.Descendants(itemNodeName.Value))
+            {
+                var word = item.Element("en").Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Elements("ru"))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
+            toolStripStatusLabel1.Text = $"Words: {words.Count}";
         }
 
         public void LoadConfig()
@@ -148,7 +187,7 @@ namespace LexiDrill
         DateTime sessionStartTimestamp;
 
         private Word GetWord()
-        {            
+        {
             var max = 0;
             if (stat.Any())
                 max = stat.Max(z => z.Value.Showed);
@@ -210,9 +249,9 @@ namespace LexiDrill
                 foreach (var item in puncts)
                 {
                     res = res.Replace(item + string.Empty, string.Empty);
-                }                                
+                }
 
-                var result = AreWordsEqual(currentWord.Name.ToLower().Trim(), res);
+                var result = AreWordsEqual(currentWord, res);
                 res = result.Item2;
                 var lvi = new ListViewItem([currentWord.Name.ToLower().Trim(), res, string.Join(", ", currentWord.Translates), $"{((int)reactionTime.TotalSeconds)}s {reactionTime.Milliseconds}ms"]);
                 if (result.Item1)
@@ -224,7 +263,7 @@ namespace LexiDrill
                     lvi.BackColor = Color.LightGreen;
                 }
                 else
-                {                    
+                {
                     currentStreak = 0;
                     lastWasGood = false;
                     stat[currentWord].Errors++;
@@ -241,8 +280,11 @@ namespace LexiDrill
             }
         }
 
-        private (bool, string) AreWordsEqual(string v, string res)
+        private (bool, string) AreWordsEqual(Word word, string res)
         {
+            
+            var v = word.Name.ToLower().Trim();
+
             var split1 = v.Split(' ', StringSplitOptions.RemoveEmptyEntries);
             var split2 = res.Split(' ', StringSplitOptions.RemoveEmptyEntries);
             StringBuilder corrected = new StringBuilder();
@@ -343,6 +385,21 @@ namespace LexiDrill
         {
             stat = new Dictionary<Word, WordStat>();
             bestStreak = 0;
+        }
+
+        private void cookingVocabulary100ЦщквыToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            words.Clear();
+            var doc = XDocument.Load("Data\\cooking_vocabulary_ru_en.xml");
+            foreach (var item in doc.Descendants("entry"))
+            {
+                var word = item.Element("en").Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Elements("ru"))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
         }
     }
 }

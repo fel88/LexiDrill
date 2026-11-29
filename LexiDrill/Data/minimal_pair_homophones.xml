@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<homophones language="en" >
+  <pair id="1">
+    <word>worse</word>
+    <word>worth</word>    
+  </pair>
+  <pair id="2">
+    <word>mesh</word>
+    <word>mash</word>    
+  </pair>
+	<pair id="3">
+		<word>mince</word>
+		<word>means</word>
+	</pair>
+</homophones>
