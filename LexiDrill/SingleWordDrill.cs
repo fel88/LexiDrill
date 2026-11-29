@@ -41,7 +41,8 @@ namespace LexiDrill
 
         private void LoadHomophones()
         {
-            var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("english_homophones_200.xml"));
+            //var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("english_homophones_200.xml"));
+            var doc = XDocument.Load("Data\\homophones.xml");
             foreach (var item in doc.Descendants("pair"))
             {
                 var words = item.Elements("word").Select(z => z.Value).ToArray();
@@ -54,7 +55,8 @@ namespace LexiDrill
 
         private void LoadMinimalPairHomophones()
         {
-            var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("minimal_pair_homophones.xml"));
+            //var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("minimal_pair_homophones.xml"));
+            var doc = XDocument.Load("Data\\minimal_pair_homophones.xml");
             foreach (var item in doc.Descendants("pair"))
             {
                 var words = item.Elements("word").Select(z => z.Value).ToArray();
@@ -91,9 +93,9 @@ namespace LexiDrill
 
             if (!d.ShowDialog())
                 return;
-                        
+
             words.Clear();
-            
+
             foreach (var item in doc.Descendants(itemNodeName.Value))
             {
                 var word = item.Element("en").Value;
@@ -282,7 +284,7 @@ namespace LexiDrill
 
         private (bool, string) AreWordsEqual(Word word, string res)
         {
-            
+
             var v = word.Name.ToLower().Trim();
 
             var split1 = v.Split(' ', StringSplitOptions.RemoveEmptyEntries);
