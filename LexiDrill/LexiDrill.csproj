@@ -9,6 +9,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Data\english_homophones_200.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data\english_homophones_200.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="AutoDialog" Version="1.0.1.1" />
     <PackageReference Include="NAudio" Version="3.3.0" />
   </ItemGroup>
@@ -34,6 +42,9 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Update="Data\fruits_and_vegetables_100_word.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Update="Data\vocabulary-b2-en-ru-v2.xml">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>

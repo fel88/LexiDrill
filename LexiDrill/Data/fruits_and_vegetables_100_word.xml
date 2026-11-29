@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vocabulary source="ru" target="en" topic="fruits_and_vegetables">
+  <!-- Fruits & Berries (1-50) -->
+  <item id="1" category="fruit"><ru>яблоко</ru><en>apple</en></item>
+  <item id="2" category="fruit"><ru>банан</ru><en>banana</en></item>
+  <item id="3" category="fruit"><ru>апельсин</ru><en>orange</en></item>
+  <item id="4" category="fruit"><ru>мандарин</ru><en>tangerine</en></item>
+  <item id="5" category="fruit"><ru>лимон</ru><en>lemon</en></item>
+  <item id="6" category="fruit"><ru>лайм</ru><en>lime</en></item>
+  <item id="7" category="fruit"><ru>грейпфрут</ru><en>grapefruit</en></item>
+  <item id="8" category="fruit"><ru>помело</ru><en>pomelo</en></item>
+  <item id="9" category="fruit"><ru>груша</ru><en>pear</en></item>
+  <item id="10" category="fruit"><ru>персик</ru><en>peach</en></item>
+  <item id="11" category="fruit"><ru>нектарин</ru><en>nectarine</en></item>
+  <item id="12" category="fruit"><ru>абрикос</ru><en>apricot</en></item>
+  <item id="13" category="fruit"><ru>слива</ru><en>plum</en></item>
+  <item id="14" category="fruit"><ru>вишня</ru><en>sour cherry</en></item>
+  <item id="15" category="fruit"><ru>черешня</ru><en>sweet cherry</en></item>
+  <item id="16" category="fruit"><ru>виноград</ru><en>grape</en></item>
+  <item id="17" category="fruit"><ru>киви</ru><en>kiwi</en></item>
+  <item id="18" category="fruit"><ru>ананас</ru><en>pineapple</en></item>
+  <item id="19" category="fruit"><ru>манго</ru><en>mango</en></item>
+  <item id="20" category="fruit"><ru>папайя</ru><en>papaya</en></item>
+  <item id="21" category="fruit"><ru>авокадо</ru><en>avocado</en></item>
+  <item id="22" category="fruit"><ru>гранат</ru><en>pomegranate</en></item>
+  <item id="23" category="fruit"><ru>инжир</ru><en>fig</en></item>
+  <item id="24" category="fruit"><ru>хурма</ru><en>persimmon</en></item>
+  <item id="25" category="fruit"><ru>айва</ru><en>quince</en></item>
+  <item id="26" category="fruit"><ru>кокос</ru><en>coconut</en></item>
+  <item id="27" category="fruit"><ru>финик</ru><en>date</en></item>
+  <item id="28" category="fruit"><ru>маракуйя</ru><en>passion fruit</en></item>
+  <item id="29" category="fruit"><ru>личи</ru><en>lychee</en></item>
+  <item id="30" category="fruit"><ru>гуава</ru><en>guava</en></item>
+  <item id="31" category="fruit"><ru>карамбола</ru><en>star fruit</en></item>
+  <item id="32" category="fruit"><ru>фейхоа</ru><en>feijoa</en></item>
+  <item id="33" category="fruit"><ru>дуриан</ru><en>durian</en></item>
+  <item id="34" category="fruit"><ru>джекфрут</ru><en>jackfruit</en></item>
+  <item id="35" category="fruit"><ru>кумкват</ru><en>kumquat</en></item>
+  <item id="36" category="fruit"><ru>бергамот</ru><en>bergamot</en></item>
+  <item id="37" category="fruit"><ru>арбуз</ru><en>watermelon</en></item>
+  <item id="38" category="fruit"><ru>дыня</ru><en>melon</en></item>
+  <item id="39" category="fruit"><ru>клубника</ru><en>strawberry</en></item>
+  <item id="40" category="fruit"><ru>земляника</ru><en>wild strawberry</en></item>
+  <item id="41" category="fruit"><ru>малина</ru><en>raspberry</en></item>
+  <item id="42" category="fruit"><ru>ежевика</ru><en>blackberry</en></item>
+  <item id="43" category="fruit"><ru>черника</ru><en>bilberry</en></item>
+  <item id="44" category="fruit"><ru>голубика</ru><en>blueberry</en></item>
+  <item id="45" category="fruit"><ru>клюква</ru><en>cranberry</en></item>
+  <item id="46" category="fruit"><ru>брусника</ru><en>lingonberry</en></item>
+  <item id="47" category="fruit"><ru>смородина</ru><en>currant</en></item>
+  <item id="48" category="fruit"><ru>крыжовник</ru><en>gooseberry</en></item>
+  <item id="49" category="fruit"><ru>облепиха</ru><en>sea buckthorn</en></item>
+  <item id="50" category="fruit"><ru>шелковица</ru><en>mulberry</en></item>
+
+  <!-- Vegetables & Greens (51-100) -->
+  <item id="51" category="vegetable"><ru>картофель</ru><en>potato</en></item>
+  <item id="52" category="vegetable"><ru>батат</ru><en>sweet potato</en></item>
+  <item id="53" category="vegetable"><ru>помидор</ru><en>tomato</en></item>
+  <item id="54" category="vegetable"><ru>огурец</ru><en>cucumber</en></item>
+  <item id="55" category="vegetable"><ru>морковь</ru><en>carrot</en></item>
+  <item id="56" category="vegetable"><ru>лук</ru><en>onion</en></item>
+  <item id="57" category="vegetable"><ru>лук-порей</ru><en>leek</en></item>
+  <item id="58" category="vegetable"><ru>лук-шалот</ru><en>shallot</en></item>
+  <item id="59" category="vegetable"><ru>чеснок</ru><en>garlic</en></item>
+  <item id="60" category="vegetable"><ru>капуста</ru><en>cabbage</en></item>
+  <item id="61" category="vegetable"><ru>цветная капуста</ru><en>cauliflower</en></item>
+  <item id="62" category="vegetable"><ru>брокколи</ru><en>broccoli</en></item>
+  <item id="63" category="vegetable"><ru>брюссельская капуста</ru><en>Brussels sprouts</en></item>
+  <item id="64" category="vegetable"><ru>кольраби</ru><en>kohlrabi</en></item>
+  <item id="65" category="vegetable"><ru>пекинская капуста</ru><en>napa cabbage</en></item>
+  <item id="66" category="vegetable"><ru>перец</ru><en>pepper</en></item>
+  <item id="67" category="vegetable"><ru>болгарский перец</ru><en>bell pepper</en></item>
+  <item id="68" category="vegetable"><ru>перец чили</ru><en>chili pepper</en></item>
+  <item id="69" category="vegetable"><ru>баклажан</ru><en>eggplant</en></item>
+  <item id="70" category="vegetable"><ru>кабачок</ru><en>zucchini</en></item>
+  <item id="71" category="vegetable"><ru>патиссон</ru><en>pattypan squash</en></item>
+  <item id="72" category="vegetable"><ru>тыква</ru><en>pumpkin</en></item>
+  <item id="73" category="vegetable"><ru>свекла</ru><en>beetroot</en></item>
+  <item id="74" category="vegetable"><ru>редис</ru><en>radish</en></item>
+  <item id="75" category="vegetable"><ru>редька</ru><en>black radish</en></item>
+  <item id="76" category="vegetable"><ru>дайкон</ru><en>daikon</en></item>
+  <item id="77" category="vegetable"><ru>репа</ru><en>turnip</en></item>
+  <item id="78" category="vegetable"><ru>брюква</ru><en>rutabaga</en></item>
+  <item id="79" category="vegetable"><ru>пастернак</ru><en>parsnip</en></item>
+  <item id="80" category="vegetable"><ru>сельдерей</ru><en>celery</en></item>
+  <item id="81" category="vegetable"><ru>спаржа</ru><en>asparagus</en></item>
+  <item id="82" category="vegetable"><ru>артишок</ru><en>artichoke</en></item>
+  <item id="83" category="vegetable"><ru>фенхель</ru><en>fennel</en></item>
+  <item id="84" category="vegetable"><ru>кукуруза</ru><en>corn</en></item>
+  <item id="85" category="vegetable"><ru>горох</ru><en>pea</en></item>
+  <item id="86" category="vegetable"><ru>фасоль</ru><en>bean</en></item>
+  <item id="87" category="vegetable"><ru>стручковая фасоль</ru><en>green beans</en></item>
+  <item id="88" category="vegetable"><ru>чечевица</ru><en>lentil</en></item>
+  <item id="89" category="vegetable"><ru>нут</ru><en>chickpea</en></item>
+  <item id="90" category="vegetable"><ru>соя</ru><en>soybean</en></item>
+  <item id="91" category="vegetable"><ru>шпинат</ru><en>spinach</en></item>
+  <item id="92" category="vegetable"><ru>салат-латук</ru><en>lettuce</en></item>
+  <item id="93" category="vegetable"><ru>руккола</ru><en>arugula</en></item>
+  <item id="94" category="vegetable"><ru>щавель</ru><en>sorrel</en></item>
+  <item id="95" category="vegetable"><ru>мангольд</ru><en>chard</en></item>
+  <item id="96" category="vegetable"><ru>укроп</ru><en>dill</en></item>
+  <item id="97" category="vegetable"><ru>петрушка</ru><en>parsley</en></item>
+  <item id="98" category="vegetable"><ru>кинза</ru><en>cilantro</en></item>
+  <item id="99" category="vegetable"><ru>базилик</ru><en>basil</en></item>
+  <item id="100" category="vegetable"><ru>ревень</ru><en>rhubarb</en></item>
+</vocabulary>

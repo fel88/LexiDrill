@@ -29,74 +29,126 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SingleWordDrill));
             label1 = new Label();
             toolStrip1 = new ToolStrip();
+            toolStripDropDownButton1 = new ToolStripDropDownButton();
+            singleWordsToolStripMenuItem = new ToolStripMenuItem();
+            fruitsAndVegetables100WordsToolStripMenuItem = new ToolStripMenuItem();
             toolStripButton1 = new ToolStripButton();
             toolStripButton2 = new ToolStripButton();
+            toolStripButton3 = new ToolStripButton();
+            toolStripButton4 = new ToolStripButton();
             label2 = new Label();
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
+            toolStripStatusLabel2 = new ToolStripStatusLabel();
+            toolStripStatusLabel3 = new ToolStripStatusLabel();
             timer1 = new System.Windows.Forms.Timer(components);
             listView1 = new ListView();
             columnHeader1 = new ColumnHeader();
             columnHeader2 = new ColumnHeader();
             columnHeader3 = new ColumnHeader();
+            columnHeader4 = new ColumnHeader();
+            tableLayoutPanel1 = new TableLayoutPanel();
+            panel1 = new Panel();
+            toolStripStatusLabel4 = new ToolStripStatusLabel();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
+            tableLayoutPanel1.SuspendLayout();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(212, 82);
+            label1.Location = new Point(62, 32);
             label1.Name = "label1";
-            label1.Size = new Size(155, 65);
+            label1.Size = new Size(136, 65);
             label1.TabIndex = 0;
-            label1.Text = "label1";
+            label1.Text = "word";
             // 
             // toolStrip1
             // 
-            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripButton1, toolStripButton2 });
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4 });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
             toolStrip1.Size = new Size(788, 25);
             toolStrip1.TabIndex = 1;
             toolStrip1.Text = "toolStrip1";
             // 
+            // toolStripDropDownButton1
+            // 
+            toolStripDropDownButton1.DropDownItems.AddRange(new ToolStripItem[] { singleWordsToolStripMenuItem, fruitsAndVegetables100WordsToolStripMenuItem });
+            toolStripDropDownButton1.Image = Properties.Resources.book_open_text;
+            toolStripDropDownButton1.ImageTransparentColor = Color.Magenta;
+            toolStripDropDownButton1.Name = "toolStripDropDownButton1";
+            toolStripDropDownButton1.Size = new Size(74, 22);
+            toolStripDropDownButton1.Text = "dataset";
+            // 
+            // singleWordsToolStripMenuItem
+            // 
+            singleWordsToolStripMenuItem.Name = "singleWordsToolStripMenuItem";
+            singleWordsToolStripMenuItem.Size = new Size(247, 22);
+            singleWordsToolStripMenuItem.Text = "single words B2 (200 words)";
+            singleWordsToolStripMenuItem.Click += singleWordsToolStripMenuItem_Click;
+            // 
+            // fruitsAndVegetables100WordsToolStripMenuItem
+            // 
+            fruitsAndVegetables100WordsToolStripMenuItem.Name = "fruitsAndVegetables100WordsToolStripMenuItem";
+            fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(247, 22);
+            fruitsAndVegetables100WordsToolStripMenuItem.Text = "fruits and vegetables (100 words)";
+            fruitsAndVegetables100WordsToolStripMenuItem.Click += fruitsAndVegetables100WordsToolStripMenuItem_Click;
+            // 
             // toolStripButton1
             // 
-            toolStripButton1.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButton1.Image = (Image)resources.GetObject("toolStripButton1.Image");
+            toolStripButton1.Image = Properties.Resources.disc_blue;
             toolStripButton1.ImageTransparentColor = Color.Magenta;
             toolStripButton1.Name = "toolStripButton1";
-            toolStripButton1.Size = new Size(23, 22);
-            toolStripButton1.Text = "toolStripButton1";
+            toolStripButton1.Size = new Size(91, 22);
+            toolStripButton1.Text = "load dataset";
             toolStripButton1.Click += toolStripButton1_Click;
             // 
             // toolStripButton2
             // 
-            toolStripButton2.Image = (Image)resources.GetObject("toolStripButton2.Image");
+            toolStripButton2.Image = Properties.Resources.flag_green;
             toolStripButton2.ImageTransparentColor = Color.Magenta;
             toolStripButton2.Name = "toolStripButton2";
             toolStripButton2.Size = new Size(50, 22);
             toolStripButton2.Text = "start";
             toolStripButton2.Click += toolStripButton2_Click;
             // 
+            // toolStripButton3
+            // 
+            toolStripButton3.Image = Properties.Resources.flag_checker;
+            toolStripButton3.ImageTransparentColor = Color.Magenta;
+            toolStripButton3.Name = "toolStripButton3";
+            toolStripButton3.Size = new Size(50, 22);
+            toolStripButton3.Text = "stop";
+            toolStripButton3.Click += toolStripButton3_Click;
+            // 
+            // toolStripButton4
+            // 
+            toolStripButton4.Image = Properties.Resources.eraser;
+            toolStripButton4.ImageTransparentColor = Color.Magenta;
+            toolStripButton4.Name = "toolStripButton4";
+            toolStripButton4.Size = new Size(74, 22);
+            toolStripButton4.Text = "reset stat";
+            toolStripButton4.Click += toolStripButton4_Click_1;
+            // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(296, 38);
+            label2.Location = new Point(37, 10);
             label2.Name = "label2";
-            label2.Size = new Size(38, 15);
+            label2.Size = new Size(44, 15);
             label2.TabIndex = 2;
-            label2.Text = "label2";
+            label2.Text = "Scores:";
             // 
             // statusStrip1
             // 
-            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabel1 });
-            statusStrip1.Location = new Point(0, 251);
+            statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabel1, toolStripStatusLabel2, toolStripStatusLabel4, toolStripStatusLabel3 });
+            statusStrip1.Location = new Point(0, 285);
             statusStrip1.Name = "statusStrip1";
             statusStrip1.Size = new Size(788, 22);
             statusStrip1.TabIndex = 3;
@@ -108,6 +160,18 @@
             toolStripStatusLabel1.Size = new Size(118, 17);
             toolStripStatusLabel1.Text = "toolStripStatusLabel1";
             // 
+            // toolStripStatusLabel2
+            // 
+            toolStripStatusLabel2.Name = "toolStripStatusLabel2";
+            toolStripStatusLabel2.Size = new Size(482, 17);
+            toolStripStatusLabel2.Spring = true;
+            // 
+            // toolStripStatusLabel3
+            // 
+            toolStripStatusLabel3.Name = "toolStripStatusLabel3";
+            toolStripStatusLabel3.Size = new Size(76, 17);
+            toolStripStatusLabel3.Text = "Session time:";
+            // 
             // timer1
             // 
             timer1.Enabled = true;
@@ -116,13 +180,13 @@
             // 
             // listView1
             // 
-            listView1.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3 });
-            listView1.Dock = DockStyle.Bottom;
+            listView1.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3, columnHeader4 });
+            listView1.Dock = DockStyle.Fill;
             listView1.FullRowSelect = true;
             listView1.GridLines = true;
-            listView1.Location = new Point(0, 165);
+            listView1.Location = new Point(3, 123);
             listView1.Name = "listView1";
-            listView1.Size = new Size(788, 86);
+            listView1.Size = new Size(782, 134);
             listView1.TabIndex = 4;
             listView1.UseCompatibleStateImageBehavior = false;
             listView1.View = View.Details;
@@ -142,22 +206,59 @@
             columnHeader3.Text = "Translations";
             columnHeader3.Width = 360;
             // 
+            // columnHeader4
+            // 
+            columnHeader4.Text = "Time, ms";
+            columnHeader4.Width = 120;
+            // 
+            // tableLayoutPanel1
+            // 
+            tableLayoutPanel1.ColumnCount = 1;
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            tableLayoutPanel1.Controls.Add(panel1, 0, 0);
+            tableLayoutPanel1.Controls.Add(listView1, 0, 1);
+            tableLayoutPanel1.Dock = DockStyle.Fill;
+            tableLayoutPanel1.Location = new Point(0, 25);
+            tableLayoutPanel1.Name = "tableLayoutPanel1";
+            tableLayoutPanel1.RowCount = 2;
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 120F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tableLayoutPanel1.Size = new Size(788, 260);
+            tableLayoutPanel1.TabIndex = 5;
+            // 
+            // panel1
+            // 
+            panel1.Controls.Add(label1);
+            panel1.Controls.Add(label2);
+            panel1.Dock = DockStyle.Fill;
+            panel1.Location = new Point(3, 3);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(782, 114);
+            panel1.TabIndex = 0;
+            // 
+            // toolStripStatusLabel4
+            // 
+            toolStripStatusLabel4.Name = "toolStripStatusLabel4";
+            toolStripStatusLabel4.Size = new Size(66, 17);
+            toolStripStatusLabel4.Text = "Best streak:";
+            // 
             // SingleWordDrill
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(788, 273);
-            Controls.Add(listView1);
+            ClientSize = new Size(788, 307);
+            Controls.Add(tableLayoutPanel1);
             Controls.Add(statusStrip1);
-            Controls.Add(label2);
             Controls.Add(toolStrip1);
-            Controls.Add(label1);
             Name = "SingleWordDrill";
-            Text = "SingleWordDrill";
+            Text = "Words Drill";
             toolStrip1.ResumeLayout(false);
             toolStrip1.PerformLayout();
             statusStrip1.ResumeLayout(false);
             statusStrip1.PerformLayout();
+            tableLayoutPanel1.ResumeLayout(false);
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -176,5 +277,16 @@
         private ColumnHeader columnHeader1;
         private ColumnHeader columnHeader2;
         private ColumnHeader columnHeader3;
+        private TableLayoutPanel tableLayoutPanel1;
+        private Panel panel1;
+        private ToolStripButton toolStripButton3;
+        private ColumnHeader columnHeader4;
+        private ToolStripDropDownButton toolStripDropDownButton1;
+        private ToolStripMenuItem singleWordsToolStripMenuItem;
+        private ToolStripMenuItem fruitsAndVegetables100WordsToolStripMenuItem;
+        private ToolStripButton toolStripButton4;
+        private ToolStripStatusLabel toolStripStatusLabel2;
+        private ToolStripStatusLabel toolStripStatusLabel3;
+        private ToolStripStatusLabel toolStripStatusLabel4;
     }
 }

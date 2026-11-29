@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="utf-8"?>
+<homophones language="en" count="200">
+  <pair id="1">
+    <word>sea</word>
+    <word>see</word>
+    <pronunciation>/siː/</pronunciation>
+  </pair>
+  <pair id="2">
+    <word>ate</word>
+    <word>eight</word>
+    <pronunciation>/eɪt/</pronunciation>
+  </pair>
+  <pair id="3">
+    <word>bare</word>
+    <word>bear</word>
+    <pronunciation>/bɛər/</pronunciation>
+  </pair>
+  <pair id="4">
+    <word>be</word>
+    <word>bee</word>
+    <pronunciation>/biː/</pronunciation>
+  </pair>
+  <pair id="5">
+    <word>bean</word>
+    <word>been</word>
+    <pronunciation>/biːn/</pronunciation>
+  </pair>
+  <pair id="6">
+    <word>beat</word>
+    <word>beet</word>
+    <pronunciation>/biːt/</pronunciation>
+  </pair>
+  <pair id="7">
+    <word>blew</word>
+    <word>blue</word>
+    <pronunciation>/bluː/</pronunciation>
+  </pair>
+  <pair id="8">
+    <word>boar</word>
+    <word>bore</word>
+    <pronunciation>/bɔːr/</pronunciation>
+  </pair>
+  <pair id="9">
+    <word>board</word>
+    <word>bored</word>
+    <pronunciation>/bɔːrd/</pronunciation>
+  </pair>
+  <pair id="10">
+    <word>brake</word>
+    <word>break</word>
+    <pronunciation>/breɪk/</pronunciation>
+  </pair>
+  <pair id="11">
+    <word>bread</word>
+    <word>bred</word>
+    <pronunciation>/brɛd/</pronunciation>
+  </pair>
+  <pair id="12">
+    <word>buy</word>
+    <word>by</word>
+    <pronunciation>/baɪ/</pronunciation>
+  </pair>
+  <pair id="13">
+    <word>cell</word>
+    <word>sell</word>
+    <pronunciation>/sɛl/</pronunciation>
+  </pair>
+  <pair id="14">
+    <word>cent</word>
+    <word>scent</word>
+    <pronunciation>/sɛnt/</pronunciation>
+  </pair>
+  <pair id="15">
+    <word>cereal</word>
+    <word>serial</word>
+    <pronunciation>/ˈsɪəriəl/</pronunciation>
+  </pair>
+  <pair id="16">
+    <word>cheap</word>
+    <word>cheep</word>
+    <pronunciation>/tʃiːp/</pronunciation>
+  </pair>
+  <pair id="17">
+    <word>check</word>
+    <word>cheque</word>
+    <pronunciation>/tʃɛk/</pronunciation>
+  </pair>
+  <pair id="18">
+    <word>chili</word>
+    <word>chilly</word>
+    <pronunciation>/ˈtʃɪli/</pronunciation>
+  </pair>
+  <pair id="19">
+    <word>chord</word>
+    <word>cord</word>
+    <pronunciation>/kɔːrd/</pronunciation>
+  </pair>
+  <pair id="20">
+    <word>cite</word>
+    <word>sight</word>
+    <pronunciation>/saɪt/</pronunciation>
+  </pair>
+  <pair id="21">
+    <word>coarse</word>
+    <word>course</word>
+    <pronunciation>/kɔːrs/</pronunciation>
+  </pair>
+  <pair id="22">
+    <word>creak</word>
+    <word>creek</word>
+    <pronunciation>/kriːk/</pronunciation>
+  </pair>
+  <pair id="23">
+    <word>days</word>
+    <word>daze</word>
+    <pronunciation>/deɪz/</pronunciation>
+  </pair>
+  <pair id="24">
+    <word>dear</word>
+    <word>deer</word>
+    <pronunciation>/dɪər/</pronunciation>
+  </pair>
+  <pair id="25">
+    <word>desert</word>
+    <word>dessert</word>
+    <pronunciation>/dɪˈzɜːrt/</pronunciation>
+  </pair>
+  <pair id="26">
+    <word>die</word>
+    <word>dye</word>
+    <pronunciation>/daɪ/</pronunciation>
+  </pair>
+  <pair id="27">
+    <word>doe</word>
+    <word>dough</word>
+    <pronunciation>/doʊ/</pronunciation>
+  </pair>
+  <pair id="28">
+    <word>dual</word>
+    <word>duel</word>
+    <pronunciation>/ˈduːəl/</pronunciation>
+  </pair>
+  <pair id="29">
+    <word>earn</word>
+    <word>urn</word>
+    <pronunciation>/ɜːrn/</pronunciation>
+  </pair>
+  <pair id="30">
+    <word>eye</word>
+    <word>I</word>
+    <pronunciation>/aɪ/</pronunciation>
+  </pair>
+  <pair id="31">
+    <word>fair</word>
+    <word>fare</word>
+    <pronunciation>/fɛər/</pronunciation>
+  </pair>
+  <pair id="32">
+    <word>fairy</word>
+    <word>ferry</word>
+    <pronunciation>/ˈfɛri/</pronunciation>
+  </pair>
+  <pair id="33">
+    <word>feat</word>
+    <word>feet</word>
+    <pronunciation>/fiːt/</pronunciation>
+  </pair>
+  <pair id="34">
+    <word>find</word>
+    <word>fined</word>
+    <pronunciation>/faɪnd/</pronunciation>
+  </pair>
+  <pair id="35">
+    <word>fir</word>
+    <word>fur</word>
+    <pronunciation>/fɜːr/</pronunciation>
+  </pair>
+  <pair id="36">
+    <word>flea</word>
+    <word>flee</word>
+    <pronunciation>/fliː/</pronunciation>
+  </pair>
+  <pair id="37">
+    <word>flew</word>
+    <word>flu</word>
+    <pronunciation>/fluː/</pronunciation>
+  </pair>
+  <pair id="38">
+    <word>flour</word>
+    <word>flower</word>
+    <pronunciation>/ˈflaʊər/</pronunciation>
+  </pair>
+  <pair id="39">
+    <word>for</word>
+    <word>four</word>
+    <pronunciation>/fɔːr/</pronunciation>
+  </pair>
+  <pair id="40">
+    <word>forth</word>
+    <word>fourth</word>
+    <pronunciation>/fɔːrθ/</pronunciation>
+  </pair>
+  <pair id="41">
+    <word>foul</word>
+    <word>fowl</word>
+    <pronunciation>/faʊl/</pronunciation>
+  </pair>
+  <pair id="42">
+    <word>gait</word>
+    <word>gate</word>
+    <pronunciation>/ɡeɪt/</pronunciation>
+  </pair>
+  <pair id="43">
+    <word>gene</word>
+    <word>jean</word>
+    <pronunciation>/dʒiːn/</pronunciation>
+  </pair>
+  <pair id="44">
+    <word>grate</word>
+    <word>great</word>
+    <pronunciation>/ɡreɪt/</pronunciation>
+  </pair>
+  <pair id="45">
+    <word>groan</word>
+    <word>grown</word>
+    <pronunciation>/ɡroʊn/</pronunciation>
+  </pair>
+  <pair id="46">
+    <word>guessed</word>
+    <word>guest</word>
+    <pronunciation>/ɡɛst/</pronunciation>
+  </pair>
+  <pair id="47">
+    <word>hair</word>
+    <word>hare</word>
+    <pronunciation>/hɛər/</pronunciation>
+  </pair>
+  <pair id="48">
+    <word>hall</word>
+    <word>haul</word>
+    <pronunciation>/hɔːl/</pronunciation>
+  </pair>
+  <pair id="49">
+    <word>heal</word>
+    <word>heel</word>
+    <pronunciation>/hiːl/</pronunciation>
+  </pair>
+  <pair id="50">
+    <word>hear</word>
+    <word>here</word>
+    <pronunciation>/hɪər/</pronunciation>
+  </pair>
+  <pair id="51">
+    <word>heard</word>
+    <word>herd</word>
+    <pronunciation>/hɜːrd/</pronunciation>
+  </pair>
+  <pair id="52">
+    <word>hi</word>
+    <word>high</word>
+    <pronunciation>/haɪ/</pronunciation>
+  </pair>
+  <pair id="53">
+    <word>higher</word>
+    <word>hire</word>
+    <pronunciation>/ˈhaɪər/</pronunciation>
+  </pair>
+  <pair id="54">
+    <word>him</word>
+    <word>hymn</word>
+    <pronunciation>/hɪm/</pronunciation>
+  </pair>
+  <pair id="55">
+    <word>hoarse</word>
+    <word>horse</word>
+    <pronunciation>/hɔːrs/</pronunciation>
+  </pair>
+  <pair id="56">
+    <word>hole</word>
+    <word>whole</word>
+    <pronunciation>/hoʊl/</pronunciation>
+  </pair>
+  <pair id="57">
+    <word>hour</word>
+    <word>our</word>
+    <pronunciation>/ˈaʊər/</pronunciation>
+  </pair>
+  <pair id="58">
+    <word>idle</word>
+    <word>idol</word>
+    <pronunciation>/ˈaɪdəl/</pronunciation>
+  </pair>
+  <pair id="59">
+    <word>in</word>
+    <word>inn</word>
+    <pronunciation>/ɪn/</pronunciation>
+  </pair>
+  <pair id="60">
+    <word>knight</word>
+    <word>night</word>
+    <pronunciation>/naɪt/</pronunciation>
+  </pair>
+  <pair id="61">
+    <word>knot</word>
+    <word>not</word>
+    <pronunciation>/nɒt/</pronunciation>
+  </pair>
+  <pair id="62">
+    <word>know</word>
+    <word>no</word>
+    <pronunciation>/noʊ/</pronunciation>
+  </pair>
+  <pair id="63">
+    <word>knows</word>
+    <word>nose</word>
+    <pronunciation>/noʊz/</pronunciation>
+  </pair>
+  <pair id="64">
+    <word>lead</word>
+    <word>led</word>
+    <pronunciation>/lɛd/</pronunciation>
+  </pair>
+  <pair id="65">
+    <word>leak</word>
+    <word>leek</word>
+    <pronunciation>/liːk/</pronunciation>
+  </pair>
+  <pair id="66">
+    <word>lessen</word>
+    <word>lesson</word>
+    <pronunciation>/ˈlɛsən/</pronunciation>
+  </pair>
+  <pair id="67">
+    <word>loan</word>
+    <word>lone</word>
+    <pronunciation>/loʊn/</pronunciation>
+  </pair>
+  <pair id="68">
+    <word>made</word>
+    <word>maid</word>
+    <pronunciation>/meɪd/</pronunciation>
+  </pair>
+  <pair id="69">
+    <word>mail</word>
+    <word>male</word>
+    <pronunciation>/meɪl/</pronunciation>
+  </pair>
+  <pair id="70">
+    <word>main</word>
+    <word>mane</word>
+    <pronunciation>/meɪn/</pronunciation>
+  </pair>
+  <pair id="71">
+    <word>maize</word>
+    <word>maze</word>
+    <pronunciation>/meɪz/</pronunciation>
+  </pair>
+  <pair id="72">
+    <word>mall</word>
+    <word>maul</word>
+    <pronunciation>/mɔːl/</pronunciation>
+  </pair>
+  <pair id="73">
+    <word>meat</word>
+    <word>meet</word>
+    <pronunciation>/miːt/</pronunciation>
+  </pair>
+  <pair id="74">
+    <word>medal</word>
+    <word>meddle</word>
+    <pronunciation>/ˈmɛdəl/</pronunciation>
+  </pair>
+  <pair id="75">
+    <word>miner</word>
+    <word>minor</word>
+    <pronunciation>/ˈmaɪnər/</pronunciation>
+  </pair>
+  <pair id="76">
+    <word>missed</word>
+    <word>mist</word>
+    <pronunciation>/mɪst/</pronunciation>
+  </pair>
+  <pair id="77">
+    <word>moan</word>
+    <word>mown</word>
+    <pronunciation>/moʊn/</pronunciation>
+  </pair>
+  <pair id="78">
+    <word>morning</word>
+    <word>mourning</word>
+    <pronunciation>/ˈmɔːrnɪŋ/</pronunciation>
+  </pair>
+  <pair id="79">
+    <word>muscle</word>
+    <word>mussel</word>
+    <pronunciation>/ˈmʌsəl/</pronunciation>
+  </pair>
+  <pair id="80">
+    <word>naval</word>
+    <word>navel</word>
+    <pronunciation>/ˈneɪvəl/</pronunciation>
+  </pair>
+  <pair id="81">
+    <word>none</word>
+    <word>nun</word>
+    <pronunciation>/nʌn/</pronunciation>
+  </pair>
+  <pair id="82">
+    <word>oar</word>
+    <word>or</word>
+    <pronunciation>/ɔːr/</pronunciation>
+  </pair>
+  <pair id="83">
+    <word>one</word>
+    <word>won</word>
+    <pronunciation>/wʌn/</pronunciation>
+  </pair>
+  <pair id="84">
+    <word>pail</word>
+    <word>pale</word>
+    <pronunciation>/peɪl/</pronunciation>
+  </pair>
+  <pair id="85">
+    <word>pain</word>
+    <word>pane</word>
+    <pronunciation>/peɪn/</pronunciation>
+  </pair>
+  <pair id="86">
+    <word>pair</word>
+    <word>pear</word>
+    <pronunciation>/pɛər/</pronunciation>
+  </pair>
+  <pair id="87">
+    <word>passed</word>
+    <word>past</word>
+    <pronunciation>/pæst/</pronunciation>
+  </pair>
+  <pair id="88">
+    <word>patience</word>
+    <word>patients</word>
+    <pronunciation>/ˈpeɪʃəns/</pronunciation>
+  </pair>
+  <pair id="89">
+    <word>pause</word>
+    <word>paws</word>
+    <pronunciation>/pɔːz/</pronunciation>
+  </pair>
+  <pair id="90">
+    <word>peace</word>
+    <word>piece</word>
+    <pronunciation>/piːs/</pronunciation>
+  </pair>
+  <pair id="91">
+    <word>peak</word>
+    <word>peek</word>
+    <pronunciation>/piːk/</pronunciation>
+  </pair>
+  <pair id="92">
+    <word>peal</word>
+    <word>peel</word>
+    <pronunciation>/piːl/</pronunciation>
+  </pair>
+  <pair id="93">
+    <word>pedal</word>
+    <word>peddle</word>
+    <pronunciation>/ˈpɛdəl/</pronunciation>
+  </pair>
+  <pair id="94">
+    <word>peer</word>
+    <word>pier</word>
+    <pronunciation>/pɪər/</pronunciation>
+  </pair>
+  <pair id="95">
+    <word>plain</word>
+    <word>plane</word>
+    <pronunciation>/pleɪn/</pronunciation>
+  </pair>
+  <pair id="96">
+    <word>plum</word>
+    <word>plumb</word>
+    <pronunciation>/plʌm/</pronunciation>
+  </pair>
+  <pair id="97">
+    <word>pole</word>
+    <word>poll</word>
+    <pronunciation>/poʊl/</pronunciation>
+  </pair>
+  <pair id="98">
+    <word>pore</word>
+    <word>pour</word>
+    <pronunciation>/pɔːr/</pronunciation>
+  </pair>
+  <pair id="99">
+    <word>pray</word>
+    <word>prey</word>
+    <pronunciation>/preɪ/</pronunciation>
+  </pair>
+  <pair id="100">
+    <word>presence</word>
+    <word>presents</word>
+    <pronunciation>/ˈprɛzəns/</pronunciation>
+  </pair>
+  <pair id="101">
+    <word>principal</word>
+    <word>principle</word>
+    <pronunciation>/ˈprɪnsəpəl/</pronunciation>
+  </pair>
+  <pair id="102">
+    <word>profit</word>
+    <word>prophet</word>
+    <pronunciation>/ˈprɒfɪt/</pronunciation>
+  </pair>
+  <pair id="103">
+    <word>rain</word>
+    <word>reign</word>
+    <pronunciation>/reɪn/</pronunciation>
+  </pair>
+  <pair id="104">
+    <word>raise</word>
+    <word>rays</word>
+    <pronunciation>/reɪz/</pronunciation>
+  </pair>
+  <pair id="105">
+    <word>rap</word>
+    <word>wrap</word>
+    <pronunciation>/ræp/</pronunciation>
+  </pair>
+  <pair id="106">
+    <word>read</word>
+    <word>red</word>
+    <pronunciation>/rɛd/</pronunciation>
+  </pair>
+  <pair id="107">
+    <word>read</word>
+    <word>reed</word>
+    <pronunciation>/riːd/</pronunciation>
+  </pair>
+  <pair id="108">
+    <word>real</word>
+    <word>reel</word>
+    <pronunciation>/riːl/</pronunciation>
+  </pair>
+  <pair id="109">
+    <word>right</word>
+    <word>write</word>
+    <pronunciation>/raɪt/</pronunciation>
+  </pair>
+  <pair id="110">
+    <word>ring</word>
+    <word>wring</word>
+    <pronunciation>/rɪŋ/</pronunciation>
+  </pair>
+  <pair id="111">
+    <word>road</word>
+    <word>rode</word>
+    <pronunciation>/roʊd/</pronunciation>
+  </pair>
+  <pair id="112">
+    <word>role</word>
+    <word>roll</word>
+    <pronunciation>/roʊl/</pronunciation>
+  </pair>
+  <pair id="113">
+    <word>root</word>
+    <word>route</word>
+    <pronunciation>/ruːt/</pronunciation>
+  </pair>
+  <pair id="114">
+    <word>rose</word>
+    <word>rows</word>
+    <pronunciation>/roʊz/</pronunciation>
+  </pair>
+  <pair id="115">
+    <word>sail</word>
+    <word>sale</word>
+    <pronunciation>/seɪl/</pronunciation>
+  </pair>
+  <pair id="116">
+    <word>scene</word>
+    <word>seen</word>
+    <pronunciation>/siːn/</pronunciation>
+  </pair>
+  <pair id="117">
+    <word>seam</word>
+    <word>seem</word>
+    <pronunciation>/siːm/</pronunciation>
+  </pair>
+  <pair id="118">
+    <word>sew</word>
+    <word>so</word>
+    <pronunciation>/soʊ/</pronunciation>
+  </pair>
+  <pair id="119">
+    <word>shear</word>
+    <word>sheer</word>
+    <pronunciation>/ʃɪər/</pronunciation>
+  </pair>
+  <pair id="120">
+    <word>shoe</word>
+    <word>shoo</word>
+    <pronunciation>/ʃuː/</pronunciation>
+  </pair>
+  <pair id="121">
+    <word>side</word>
+    <word>sighed</word>
+    <pronunciation>/saɪd/</pronunciation>
+  </pair>
+  <pair id="122">
+    <word>sign</word>
+    <word>sine</word>
+    <pronunciation>/saɪn/</pronunciation>
+  </pair>
+  <pair id="123">
+    <word>slay</word>
+    <word>sleigh</word>
+    <pronunciation>/sleɪ/</pronunciation>
+  </pair>
+  <pair id="124">
+    <word>soar</word>
+    <word>sore</word>
+    <pronunciation>/sɔːr/</pronunciation>
+  </pair>
+  <pair id="125">
+    <word>sole</word>
+    <word>soul</word>
+    <pronunciation>/soʊl/</pronunciation>
+  </pair>
+  <pair id="126">
+    <word>some</word>
+    <word>sum</word>
+    <pronunciation>/sʌm/</pronunciation>
+  </pair>
+  <pair id="127">
+    <word>son</word>
+    <word>sun</word>
+    <pronunciation>/sʌn/</pronunciation>
+  </pair>
+  <pair id="128">
+    <word>stair</word>
+    <word>stare</word>
+    <pronunciation>/stɛər/</pronunciation>
+  </pair>
+  <pair id="129">
+    <word>stake</word>
+    <word>steak</word>
+    <pronunciation>/steɪk/</pronunciation>
+  </pair>
+  <pair id="130">
+    <word>stationary</word>
+    <word>stationery</word>
+    <pronunciation>/ˈsteɪʃənɛri/</pronunciation>
+  </pair>
+  <pair id="131">
+    <word>steal</word>
+    <word>steel</word>
+    <pronunciation>/stiːl/</pronunciation>
+  </pair>
+  <pair id="132">
+    <word>suite</word>
+    <word>sweet</word>
+    <pronunciation>/swiːt/</pronunciation>
+  </pair>
+  <pair id="133">
+    <word>tail</word>
+    <word>tale</word>
+    <pronunciation>/teɪl/</pronunciation>
+  </pair>
+  <pair id="134">
+    <word>tea</word>
+    <word>tee</word>
+    <pronunciation>/tiː/</pronunciation>
+  </pair>
+  <pair id="135">
+    <word>team</word>
+    <word>teem</word>
+    <pronunciation>/tiːm/</pronunciation>
+  </pair>
+  <pair id="136">
+    <word>tear</word>
+    <word>tier</word>
+    <pronunciation>/tɪər/</pronunciation>
+  </pair>
+  <pair id="137">
+    <word>their</word>
+    <word>there</word>
+    <pronunciation>/ðɛər/</pronunciation>
+  </pair>
+  <pair id="138">
+    <word>threw</word>
+    <word>through</word>
+    <pronunciation>/θruː/</pronunciation>
+  </pair>
+  <pair id="139">
+    <word>throne</word>
+    <word>thrown</word>
+    <pronunciation>/θroʊn/</pronunciation>
+  </pair>
+  <pair id="140">
+    <word>tide</word>
+    <word>tied</word>
+    <pronunciation>/taɪd/</pronunciation>
+  </pair>
+  <pair id="141">
+    <word>to</word>
+    <word>too</word>
+    <pronunciation>/tuː/</pronunciation>
+  </pair>
+  <pair id="142">
+    <word>toe</word>
+    <word>tow</word>
+    <pronunciation>/toʊ/</pronunciation>
+  </pair>
+  <pair id="143">
+    <word>vain</word>
+    <word>vein</word>
+    <pronunciation>/veɪn/</pronunciation>
+  </pair>
+  <pair id="144">
+    <word>vale</word>
+    <word>veil</word>
+    <pronunciation>/veɪl/</pronunciation>
+  </pair>
+  <pair id="145">
+    <word>waist</word>
+    <word>waste</word>
+    <pronunciation>/weɪst/</pronunciation>
+  </pair>
+  <pair id="146">
+    <word>wait</word>
+    <word>weight</word>
+    <pronunciation>/weɪt/</pronunciation>
+  </pair>
+  <pair id="147">
+    <word>waive</word>
+    <word>wave</word>
+    <pronunciation>/weɪv/</pronunciation>
+  </pair>
+  <pair id="148">
+    <word>war</word>
+    <word>wore</word>
+    <pronunciation>/wɔːr/</pronunciation>
+  </pair>
+  <pair id="149">
+    <word>warn</word>
+    <word>worn</word>
+    <pronunciation>/wɔːrn/</pronunciation>
+  </pair>
+  <pair id="150">
+    <word>way</word>
+    <word>weigh</word>
+    <pronunciation>/weɪ/</pronunciation>
+  </pair>
+  <pair id="151">
+    <word>weak</word>
+    <word>week</word>
+    <pronunciation>/wiːk/</pronunciation>
+  </pair>
+  <pair id="152">
+    <word>wear</word>
+    <word>where</word>
+    <pronunciation>/wɛər/</pronunciation>
+  </pair>
+  <pair id="153">
+    <word>weather</word>
+    <word>whether</word>
+    <pronunciation>/ˈwɛðər/</pronunciation>
+  </pair>
+  <pair id="154">
+    <word>which</word>
+    <word>witch</word>
+    <pronunciation>/wɪtʃ/</pronunciation>
+  </pair>
+  <pair id="155">
+    <word>whine</word>
+    <word>wine</word>
+    <pronunciation>/waɪn/</pronunciation>
+  </pair>
+  <pair id="156">
+    <word>who's</word>
+    <word>whose</word>
+    <pronunciation>/huːz/</pronunciation>
+  </pair>
+  <pair id="157">
+    <word>wood</word>
+    <word>would</word>
+    <pronunciation>/wʊd/</pronunciation>
+  </pair>
+  <pair id="158">
+    <word>yoke</word>
+    <word>yolk</word>
+    <pronunciation>/joʊk/</pronunciation>
+  </pair>
+  <pair id="159">
+    <word>your</word>
+    <word>you're</word>
+    <pronunciation>/jʊər/</pronunciation>
+  </pair>
+  <pair id="160">
+    <word>aisle</word>
+    <word>isle</word>
+    <pronunciation>/aɪl/</pronunciation>
+  </pair>
+  <pair id="161">
+    <word>allowed</word>
+    <word>aloud</word>
+    <pronunciation>/əˈlaʊd/</pronunciation>
+  </pair>
+  <pair id="162">
+    <word>altar</word>
+    <word>alter</word>
+    <pronunciation>/ˈɔːltər/</pronunciation>
+  </pair>
+  <pair id="163">
+    <word>arc</word>
+    <word>ark</word>
+    <pronunciation>/ɑːrk/</pronunciation>
+  </pair>
+  <pair id="164">
+    <word>ascent</word>
+    <word>assent</word>
+    <pronunciation>/əˈsɛnt/</pronunciation>
+  </pair>
+  <pair id="165">
+    <word>aunt</word>
+    <word>ant</word>
+    <pronunciation>/ænt/</pronunciation>
+  </pair>
+  <pair id="166">
+    <word>bail</word>
+    <word>bale</word>
+    <pronunciation>/beɪl/</pronunciation>
+  </pair>
+  <pair id="167">
+    <word>ball</word>
+    <word>bawl</word>
+    <pronunciation>/bɔːl/</pronunciation>
+  </pair>
+  <pair id="168">
+    <word>band</word>
+    <word>banned</word>
+    <pronunciation>/bænd/</pronunciation>
+  </pair>
+  <pair id="169">
+    <word>bard</word>
+    <word>barred</word>
+    <pronunciation>/bɑːrd/</pronunciation>
+  </pair>
+  <pair id="170">
+    <word>base</word>
+    <word>bass</word>
+    <pronunciation>/beɪs/</pronunciation>
+  </pair>
+  <pair id="171">
+    <word>berry</word>
+    <word>bury</word>
+    <pronunciation>/ˈbɛri/</pronunciation>
+  </pair>
+  <pair id="172">
+    <word>berth</word>
+    <word>birth</word>
+    <pronunciation>/bɜːrθ/</pronunciation>
+  </pair>
+  <pair id="173">
+    <word>bight</word>
+    <word>bite</word>
+    <pronunciation>/baɪt/</pronunciation>
+  </pair>
+  <pair id="174">
+    <word>billed</word>
+    <word>build</word>
+    <pronunciation>/bɪld/</pronunciation>
+  </pair>
+  <pair id="175">
+    <word>bloc</word>
+    <word>block</word>
+    <pronunciation>/blɒk/</pronunciation>
+  </pair>
+  <pair id="176">
+    <word>bold</word>
+    <word>bowled</word>
+    <pronunciation>/boʊld/</pronunciation>
+  </pair>
+  <pair id="177">
+    <word>borough</word>
+    <word>burrow</word>
+    <pronunciation>/ˈbɜːroʊ/</pronunciation>
+  </pair>
+  <pair id="178">
+    <word>bough</word>
+    <word>bow</word>
+    <pronunciation>/baʊ/</pronunciation>
+  </pair>
+  <pair id="179">
+    <word>buoy</word>
+    <word>boy</word>
+    <pronunciation>/bɔɪ/</pronunciation>
+  </pair>
+  <pair id="180">
+    <word>breach</word>
+    <word>breech</word>
+    <pronunciation>/briːtʃ/</pronunciation>
+  </pair>
+  <pair id="181">
+    <word>bridal</word>
+    <word>bridle</word>
+    <pronunciation>/ˈbraɪdəl/</pronunciation>
+  </pair>
+  <pair id="182">
+    <word>broach</word>
+    <word>brooch</word>
+    <pronunciation>/broʊtʃ/</pronunciation>
+  </pair>
+  <pair id="183">
+    <word>brows</word>
+    <word>browse</word>
+    <pronunciation>/braʊz/</pronunciation>
+  </pair>
+  <pair id="184">
+    <word>cache</word>
+    <word>cash</word>
+    <pronunciation>/kæʃ/</pronunciation>
+  </pair>
+  <pair id="185">
+    <word>cannon</word>
+    <word>canon</word>
+    <pronunciation>/ˈkænən/</pronunciation>
+  </pair>
+  <pair id="186">
+    <word>canvas</word>
+    <word>canvass</word>
+    <pronunciation>/ˈkænvəs/</pronunciation>
+  </pair>
+  <pair id="187">
+    <word>capital</word>
+    <word>capitol</word>
+    <pronunciation>/ˈkæpɪtəl/</pronunciation>
+  </pair>
+  <pair id="188">
+    <word>carat</word>
+    <word>carrot</word>
+    <pronunciation>/ˈkærət/</pronunciation>
+  </pair>
+  <pair id="189">
+    <word>cast</word>
+    <word>caste</word>
+    <pronunciation>/kæst/</pronunciation>
+  </pair>
+  <pair id="190">
+    <word>ceiling</word>
+    <word>sealing</word>
+    <pronunciation>/ˈsiːlɪŋ/</pronunciation>
+  </pair>
+  <pair id="191">
+    <word>census</word>
+    <word>senses</word>
+    <pronunciation>/ˈsɛnsəs/</pronunciation>
+  </pair>
+  <pair id="192">
+    <word>chews</word>
+    <word>choose</word>
+    <pronunciation>/tʃuːz/</pronunciation>
+  </pair>
+  <pair id="193">
+    <word>choral</word>
+    <word>coral</word>
+    <pronunciation>/ˈkɔːrəl/</pronunciation>
+  </pair>
+  <pair id="194">
+    <word>claws</word>
+    <word>clause</word>
+    <pronunciation>/klɔːz/</pronunciation>
+  </pair>
+  <pair id="195">
+    <word>close</word>
+    <word>clothes</word>
+    <pronunciation>/kloʊz/</pronunciation>
+  </pair>
+  <pair id="196">
+    <word>complement</word>
+    <word>compliment</word>
+    <pronunciation>/ˈkɒmplɪmənt/</pronunciation>
+  </pair>
+  <pair id="197">
+    <word>council</word>
+    <word>counsel</word>
+    <pronunciation>/ˈkaʊnsəl/</pronunciation>
+  </pair>
+  <pair id="198">
+    <word>cue</word>
+    <word>queue</word>
+    <pronunciation>/kjuː/</pronunciation>
+  </pair>
+  <pair id="199">
+    <word>currant</word>
+    <word>current</word>
+    <pronunciation>/ˈkɜːrənt/</pronunciation>
+  </pair>
+  <pair id="200">
+    <word>cymbal</word>
+    <word>symbol</word>
+    <pronunciation>/ˈsɪmbəl/</pronunciation>
+  </pair>
+</homophones>

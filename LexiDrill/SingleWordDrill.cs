@@ -12,6 +12,7 @@ using System.Xml.Linq;
 using TranscribeCppSharp;
 using TranscribeCppSharp.Cli;
 using Transcriber;
+using static LexiDrill.SingleWordDrill;
 using static TranscribeCppSharp.Cli.TranscribeCommand;
 
 namespace LexiDrill
@@ -28,13 +29,32 @@ namespace LexiDrill
             };
             rec.NewSegment = (seg) =>
             {
+                reactionTime = DateTime.Now.Subtract(startTimestamp);
                 var data = rec.vadAccumBytes.ToArray();
                 lock (decodeQueue)
                     decodeQueue.Enqueue((data, rec.WaveFormat, seg.Duration(rec.WaveFormat.SampleRate)));
             };
-        }
-        Queue<(byte[], WaveFormat, TimeSpan)> decodeQueue = new();
 
+            LoadHomophones();
+        }
+
+        private void LoadHomophones()
+        {
+            var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("english_homophones_200.xml"));
+            foreach (var item in doc.Descendants("pair"))
+            {
+                var words = item.Elements("word").Select(z => z.Value).ToArray();
+                if (!homophones.ContainsKey(words[0]))
+                    homophones.Add(words[0], words[1]);
+                if (!homophones.ContainsKey(words[1]))
+                    homophones.Add(words[1], words[0]);
+            }
+        }
+
+        public Dictionary<string, string> homophones = new Dictionary<string, string>();
+
+        Queue<(byte[], WaveFormat, TimeSpan)> decodeQueue = new();
+        TimeSpan reactionTime;
         public class Word
         {
             public string Name;
@@ -44,17 +64,7 @@ namespace LexiDrill
         List<Word> words = new List<Word>();
         private void toolStripButton1_Click(object sender, EventArgs e)
         {
-            words.Clear();
-            var doc = XDocument.Load("Data\\vocabulary-b2-en-ru-v2.xml");
-            foreach (var item in doc.Descendants("word"))
-            {
-                var word = item.Element("en").Value;
-                words.Add(new Word() { Name = word });
-                foreach (var titem in item.Element("translations").Elements("ru"))
-                {
-                    words.Last().Translates.Add(titem.Value);
-                }
-            }
+
         }
 
         public void LoadConfig()
@@ -87,10 +97,29 @@ namespace LexiDrill
         Session RuntimeSession;
         StreamSTTMicrophoneRecorder rec = new StreamSTTMicrophoneRecorder();
         Random rand = new Random();
+        public class WordStat
+        {
+            public int Showed;
+            public int Errors;
+        }
         //make lru cache
-        Dictionary<Word, int> stat = new Dictionary<Word, int>();
+        Dictionary<Word, WordStat> stat = new Dictionary<Word, WordStat>();
+
+        NewWordStrategyEnum newWordStrategy;
+        enum NewWordStrategyEnum
+        {
+            Random, LRU, HighestErrorRateWord
+        }
         private void toolStripButton2_Click(object sender, EventArgs e)
         {
+
+            var d = AutoDialog.DialogHelpers.StartDialog();
+            var newWordStrategyProp = d.AddOptions("Strategy", ["random", "last recently used", "Highest error rate word"], 0);
+            if (!d.ShowDialog())
+                return;
+
+            newWordStrategy = (NewWordStrategyEnum)(newWordStrategyProp.ValueIdx);
+
             currentWord = GetWord();
             if (Configs.RuntimeTranscribing)
             {
@@ -110,30 +139,58 @@ namespace LexiDrill
                 toolStripStatusLabel1.Text = "Current transcription: " + rec.CurrentText;
             };
 
+            sessionStartTimestamp = DateTime.Now;
+            currentStreak = 0;
             rec.StartRecording();
         }
 
+        DateTime startTimestamp;
+        DateTime sessionStartTimestamp;
+
         private Word GetWord()
-        {
+        {            
             var max = 0;
             if (stat.Any())
-                max = stat.Max(z => z.Value);
+                max = stat.Max(z => z.Value.Showed);
 
             var r = words[rand.Next(words.Count)];
-            if (!stat.ContainsKey(r))
+
+            if (newWordStrategy == NewWordStrategyEnum.HighestErrorRateWord)
             {
-                stat.Add(r, 1);
+                if (stat.Any())
+                {
+                    var maxErrors = stat.OrderByDescending(z => z.Value.Errors).First();
+                    r = maxErrors.Key;
+                }
+
             }
             else
-                stat[r]++;
 
-            label1.Text = r.Translates[0];
+                if (newWordStrategy == NewWordStrategyEnum.LRU)
+            {
+
+            }
+            //update stat
+            if (!stat.ContainsKey(r))
+            {
+                stat.Add(r, new WordStat() { Showed = 1 });
+            }
+            else
+                stat[r].Showed++;
+            label1.Text = r.Translates[rand.Next(r.Translates.Count)];
+            startTimestamp = DateTime.Now;
             return r;
         }
 
         Word currentWord;
         private async void timer1_Tick(object sender, EventArgs e)
         {
+            if (rec.IsRecording)
+            {
+                var duration = DateTime.Now.Subtract(sessionStartTimestamp);
+                toolStripStatusLabel3.Text = $"Session time: {(int)duration.TotalMinutes}:{duration.Seconds:D2}";
+                toolStripStatusLabel4.Text = $"Streak: {currentStreak} (Best: {bestStreak})";
+            }
 
             bool tr = false;
             dynamic deq = null;
@@ -147,17 +204,33 @@ namespace LexiDrill
 
             if (tr)
             {
-                var res = await DecodeRawWav(deq.Item1, rec.WaveFormat);
-                var lvi = new ListViewItem([currentWord.Name.ToLower().Trim(), res.ToLower().Trim(), string.Join(", ", currentWord.Translates)]);
-                if (currentWord.Name.ToLower().Trim() == res.ToLower().Trim())
+                string res = await DecodeRawWav(deq.Item1, rec.WaveFormat);
+                res = res.ToLower().Trim();
+                var puncts = res.Where(z => char.IsPunctuation(z)).ToArray();
+                foreach (var item in puncts)
+                {
+                    res = res.Replace(item + string.Empty, string.Empty);
+                }                                
+
+                var result = AreWordsEqual(currentWord.Name.ToLower().Trim(), res);
+                res = result.Item2;
+                var lvi = new ListViewItem([currentWord.Name.ToLower().Trim(), res, string.Join(", ", currentWord.Translates), $"{((int)reactionTime.TotalSeconds)}s {reactionTime.Milliseconds}ms"]);
+                if (result.Item1)
                 {
                     scores++;
+                    lastWasGood = true;
+                    if (lastWasGood)
+                        currentStreak++;
                     lvi.BackColor = Color.LightGreen;
                 }
                 else
-                {
+                {                    
+                    currentStreak = 0;
+                    lastWasGood = false;
+                    stat[currentWord].Errors++;
                     lvi.BackColor = Color.Pink;
                 }
+                bestStreak = Math.Max(bestStreak, currentStreak);
 
                 listView1.Items.Insert(0, lvi);
                 currentWord = GetWord();
@@ -167,8 +240,48 @@ namespace LexiDrill
                 label2.Text = "Scores: " + scores + " / " + totalAsked + " (" + Math.Round(perc * 100.0, 2) + "%)";
             }
         }
+
+        private (bool, string) AreWordsEqual(string v, string res)
+        {
+            var split1 = v.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            var split2 = res.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            StringBuilder corrected = new StringBuilder();
+            if (split1.Any(z => homophones.ContainsKey(z)))
+            {
+                //iterate all pairs
+                if (split1.Length != split2.Length)
+                    return (false, res);
+                for (int i = 0; i < split1.Length; i++)
+                {
+                    var w1 = split1[i];
+                    var w2 = split2[i];
+                    if (w1 == w2)
+                    {
+                        corrected.Append(w1);
+                        corrected.Append(" ");
+                        continue;
+                    }
+
+                    if (!homophones.ContainsKey(w1))
+                        return (false, res);
+
+                    if (homophones[w1] != w2)
+                        return (false, res);
+
+                    corrected.Append(w1);
+                    corrected.Append(" ");
+                }
+                return (true, corrected.ToString().Trim());
+            }
+            //todo check homophones here
+            return (currentWord.Name.ToLower().Trim() == res, res);
+        }
+
         int scores = 0;
+        int bestStreak = 0;
+        int currentStreak = 0;
         int totalAsked = 0;
+        bool lastWasGood = false;
         static async Task<string> DecodeRawWav(byte[] data, WaveFormat format)
         {
             MemoryStream ms = new MemoryStream();
@@ -185,5 +298,51 @@ namespace LexiDrill
 
         }
 
+        private void toolStripButton3_Click(object sender, EventArgs e)
+        {
+            rec.StopRecording();
+            toolStripStatusLabel1.Text = "Stopped.";
+        }
+
+        private void singleWordsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            words.Clear();
+            var doc = XDocument.Load("Data\\vocabulary-b2-en-ru-v2.xml");
+            foreach (var item in doc.Descendants("word"))
+            {
+                var word = item.Element("en").Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Element("translations").Elements("ru"))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
+        }
+
+        private void fruitsAndVegetables100WordsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            words.Clear();
+            var doc = XDocument.Load("Data\\fruits_and_vegetables_100_word.xml");
+            foreach (var item in doc.Descendants("item"))
+            {
+                var word = item.Element("en").Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Elements("ru"))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
+        }
+
+        private void toolStripButton4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void toolStripButton4_Click_1(object sender, EventArgs e)
+        {
+            stat = new Dictionary<Word, WordStat>();
+            bestStreak = 0;
+        }
     }
 }
