@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<collocations source_lang="ru" target_lang="en" word_order="inverted">
+  <collocation id="1">
+    <russian>час пик</russian>
+    <english>rush hour</english>
+  </collocation>
+  <collocation id="2">
+    <russian>рынок труда</russian>
+    <english>job market</english>
+  </collocation>
+  <collocation id="3">
+    <russian>срок годности</russian>
+    <english>expiration date</english>
+  </collocation>
+  <collocation id="4">
+    <russian>знак зодиака</russian>
+    <english>zodiac sign</english>
+  </collocation>
+  <collocation id="5">
+    <russian>цвет глаз</russian>
+    <english>eye color</english>
+  </collocation>
+  <collocation id="6">
+    <russian>группа крови</russian>
+    <english>blood type</english>
+  </collocation>
+  <collocation id="7">
+    <russian>номер телефона</russian>
+    <english>phone number</english>
+  </collocation>
+  <collocation id="8">
+    <russian>адрес доставки</russian>
+    <english>delivery address</english>
+  </collocation>
+  <collocation id="9">
+    <russian>способ оплаты</russian>
+    <english>payment method</english>
+  </collocation>
+  <collocation id="10">
+    <russian>уровень жизни</russian>
+    <english>living standard</english>
+  </collocation>
+  <collocation id="11">
+    <russian>прогноз погоды</russian>
+    <english>weather forecast</english>
+  </collocation>
+  <collocation id="12">
+    <russian>курс валют</russian>
+    <english>exchange rate</english>
+  </collocation>
+  <collocation id="13">
+    <russian>график работы</russian>
+    <english>work schedule</english>
+  </collocation>
+  <collocation id="14">
+    <russian>служба поддержки</russian>
+    <english>customer support</english>
+  </collocation>
+  <collocation id="15">
+    <russian>история болезни</russian>
+    <english>medical history</english>
+  </collocation>
+  <collocation id="16">
+    <russian>зал ожидания</russian>
+    <english>waiting room</english>
+  </collocation>
+  <collocation id="17">
+    <russian>камера хранения</russian>
+    <english>luggage storage</english>
+  </collocation>
+  <collocation id="18">
+    <russian>ремень безопасности</russian>
+    <english>seat belt</english>
+  </collocation>
+  <collocation id="19">
+    <russian>подушка безопасности</russian>
+    <english>air bag</english>
+  </collocation>
+  <collocation id="20">
+    <russian>точка доступа</russian>
+    <english>access point</english>
+  </collocation>
+  <collocation id="21">
+    <russian>база данных</russian>
+    <english>data base</english>
+  </collocation>
+  <collocation id="22">
+    <russian>блок питания</russian>
+    <english>power supply</english>
+  </collocation>
+  <collocation id="23">
+    <russian>центр города</russian>
+    <english>city center</english>
+  </collocation>
+  <collocation id="24">
+    <russian>карта мира</russian>
+    <english>world map</english>
+  </collocation>
+  <collocation id="25">
+    <russian>лист бумаги</russian>
+    <english>paper sheet</english>
+  </collocation>
+  <collocation id="26">
+    <russian>чашка кофе</russian>
+    <english>coffee cup</english>
+  </collocation>
+  <collocation id="27">
+    <russian>бокал вина</russian>
+    <english>wine glass</english>
+  </collocation>
+  <collocation id="28">
+    <russian>стакан воды</russian>
+    <english>water glass</english>
+  </collocation>
+  <collocation id="29">
+    <russian>кусок хлеба</russian>
+    <english>bread slice</english>
+  </collocation>
+  <collocation id="30">
+    <russian>плитка шоколада</russian>
+    <english>chocolate bar</english>
+  </collocation>
+  <collocation id="31">
+    <russian>бутылка молока</russian>
+    <english>milk bottle</english>
+  </collocation>
+  <collocation id="32">
+    <russian>пачка сигарет</russian>
+    <english>cigarette pack</english>
+  </collocation>
+  <collocation id="33">
+    <russian>коробка конфет</russian>
+    <english>candy box</english>
+  </collocation>
+  <collocation id="34">
+    <russian>букет цветов</russian>
+    <english>flower bouquet</english>
+  </collocation>
+  <collocation id="35">
+    <russian>набор инструментов</russian>
+    <english>tool kit</english>
+  </collocation>
+  <collocation id="36">
+    <russian>список дел</russian>
+    <english>task list</english>
+  </collocation>
+  <collocation id="37">
+    <russian>план действий</russian>
+    <english>action plan</english>
+  </collocation>
+  <collocation id="38">
+    <russian>цель жизни</russian>
+    <english>life goal</english>
+  </collocation>
+  <collocation id="39">
+    <russian>система образования</russian>
+    <english>education system</english>
+  </collocation>
+  <collocation id="40">
+    <russian>система здравоохранения</russian>
+    <english>healthcare system</english>
+  </collocation>
+  <collocation id="41">
+    <russian>право голоса</russian>
+    <english>voting right</english>
+  </collocation>
+  <collocation id="42">
+    <russian>мера предосторожности</russian>
+    <english>safety measure</english>
+  </collocation>
+  <collocation id="43">
+    <russian>причина смерти</russian>
+    <english>death cause</english>
+  </collocation>
+  <collocation id="44">
+    <russian>место преступления</russian>
+    <english>crime scene</english>
+  </collocation>
+  <collocation id="45">
+    <russian>орудие убийства</russian>
+    <english>murder weapon</english>
+  </collocation>
+  <collocation id="46">
+    <russian>свидетель обвинения</russian>
+    <english>prosecution witness</english>
+  </collocation>
+  <collocation id="47">
+    <russian>адвокат защиты</russian>
+    <english>defense lawyer</english>
+  </collocation>
+  <collocation id="48">
+    <russian>решение суда</russian>
+    <english>court decision</english>
+  </collocation>
+  <collocation id="49">
+    <russian>правила движения</russian>
+    <english>traffic rules</english>
+  </collocation>
+  <collocation id="50">
+    <russian>знак остановки</russian>
+    <english>stop sign</english>
+  </collocation>
+  <collocation id="51">
+    <russian>ограничение скорости</russian>
+    <english>speed limit</english>
+  </collocation>
+  <collocation id="52">
+    <russian>расход топлива</russian>
+    <english>fuel consumption</english>
+  </collocation>
+  <collocation id="53">
+    <russian>уровень масла</russian>
+    <english>oil level</english>
+  </collocation>
+  <collocation id="54">
+    <russian>замена масла</russian>
+    <english>oil change</english>
+  </collocation>
+  <collocation id="55">
+    <russian>ремонт дорог</russian>
+    <english>road repair</english>
+  </collocation>
+  <collocation id="56">
+    <russian>строительство домов</russian>
+    <english>home construction</english>
+  </collocation>
+  <collocation id="57">
+    <russian>аренда жилья</russian>
+    <english>apartment rental</english>
+  </collocation>
+  <collocation id="58">
+    <russian>покупка недвижимости</russian>
+    <english>property purchase</english>
+  </collocation>
+  <collocation id="59">
+    <russian>оценка стоимости</russian>
+    <english>value assessment</english>
+  </collocation>
+  <collocation id="60">
+    <russian>договор аренды</russian>
+    <english>lease agreement</english>
+  </collocation>
+  <collocation id="61">
+    <russian>оплата услуг</russian>
+    <english>service payment</english>
+  </collocation>
+  <collocation id="62">
+    <russian>возврат средств</russian>
+    <english>money refund</english>
+  </collocation>
+  <collocation id="63">
+    <russian>обмен товара</russian>
+    <english>product exchange</english>
+  </collocation>
+  <collocation id="64">
+    <russian>гарантия качества</russian>
+    <english>quality guarantee</english>
+  </collocation>
+  <collocation id="65">
+    <russian>контроль качества</russian>
+    <english>quality control</english>
+  </collocation>
+  <collocation id="66">
+    <russian>управление проектами</russian>
+    <english>project management</english>
+  </collocation>
+  <collocation id="67">
+    <russian>анализ данных</russian>
+    <english>data analysis</english>
+  </collocation>
+  <collocation id="68">
+    <russian>защита информации</russian>
+    <english>information security</english>
+  </collocation>
+  <collocation id="69">
+    <russian>утечка данных</russian>
+    <english>data breach</english>
+  </collocation>
+  <collocation id="70">
+    <russian>обновление системы</russian>
+    <english>system update</english>
+  </collocation>
+  <collocation id="71">
+    <russian>перезагрузка компьютера</russian>
+    <english>computer reboot</english>
+  </collocation>
+  <collocation id="72">
+    <russian>экран блокировки</russian>
+    <english>lock screen</english>
+  </collocation>
+  <collocation id="73">
+    <russian>строка поиска</russian>
+    <english>search bar</english>
+  </collocation>
+  <collocation id="74">
+    <russian>история браузера</russian>
+    <english>browser history</english>
+  </collocation>
+  <collocation id="75">
+    <russian>закладка страницы</russian>
+    <english>page bookmark</english>
+  </collocation>
+  <collocation id="76">
+    <russian>вкладка браузера</russian>
+    <english>browser tab</english>
+  </collocation>
+  <collocation id="77">
+    <russian>окно программы</russian>
+    <english>program window</english>
+  </collocation>
+  <collocation id="78">
+    <russian>корзина файлов</russian>
+    <english>recycle bin</english>
+  </collocation>
+  <collocation id="79">
+    <russian>папка документов</russian>
+    <english>documents folder</english>
+  </collocation>
+  <collocation id="80">
+    <russian>имя пользователя</russian>
+    <english>user name</english>
+  </collocation>
+  <collocation id="81">
+    <russian>пароль доступа</russian>
+    <english>access password</english>
+  </collocation>
+  <collocation id="82">
+    <russian>код подтверждения</russian>
+    <english>verification code</english>
+  </collocation>
+  <collocation id="83">
+    <russian>номер заказа</russian>
+    <english>order number</english>
+  </collocation>
+  <collocation id="84">
+    <russian>дата рождения</russian>
+    <english>birth date</english>
+  </collocation>
+  <collocation id="85">
+    <russian>место рождения</russian>
+    <english>birth place</english>
+  </collocation>
+  <collocation id="86">
+    <russian>страна проживания</russian>
+    <english>residence country</english>
+  </collocation>
+  <collocation id="87">
+    <russian>город отправления</russian>
+    <english>departure city</english>
+  </collocation>
+  <collocation id="88">
+    <russian>время прибытия</russian>
+    <english>arrival time</english>
+  </collocation>
+  <collocation id="89">
+    <russian>время отправления</russian>
+    <english>departure time</english>
+  </collocation>
+  <collocation id="90">
+    <russian>номер рейса</russian>
+    <english>flight number</english>
+  </collocation>
+  <collocation id="91">
+    <russian>ворота посадки</russian>
+    <english>boarding gate</english>
+  </collocation>
+  <collocation id="92">
+    <russian>лента багажа</russian>
+    <english>baggage claim</english>
+  </collocation>
+  <collocation id="93">
+    <russian>стойка регистрации</russian>
+    <english>check-in desk</english>
+  </collocation>
+  <collocation id="94">
+    <russian>бюро находок</russian>
+    <english>lost property</english>
+  </collocation>
+  <collocation id="95">
+    <russian>обмен валюты</russian>
+    <english>currency exchange</english>
+  </collocation>
+  <collocation id="96">
+    <russian>выписка счета</russian>
+    <english>bank statement</english>
+  </collocation>
+  <collocation id="97">
+    <russian>счет банка</russian>
+    <english>bank account</english>
+  </collocation>
+  <collocation id="98">
+    <russian>кредит доверия</russian>
+    <english>trust credit</english>
+  </collocation>
+  <collocation id="99">
+    <russian>лимит кредита</russian>
+    <english>credit limit</english>
+  </collocation>
+  <collocation id="100">
+    <russian>сумма платежа</russian>
+    <english>payment amount</english>
+  </collocation>
+</collocations>

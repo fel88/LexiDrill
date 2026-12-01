@@ -101,9 +101,37 @@ namespace LexiDrill
             if (!d.ShowDialog())
                 return;
 
+            LoadDataset(doc, langNode1, langNode2, itemNodeName.Value);
+        }
+
+        private void LoadDataset(XDocument doc, bool reversed = false)//autodetect
+        {
+            var nodeName = doc.Root.Elements().First().Name.LocalName;
+            var names = doc.Root.Elements().First().Elements().Select(z => z.Name.LocalName).Distinct().ToArray();
+            var langNode1 = names[0];
+            var langNode2 = names[1];
+            if (reversed)
+                (langNode1, langNode2) = (langNode2, langNode1);
+
             words.Clear();
-            
-            foreach (var item in doc.Descendants(itemNodeName.Value))
+
+            foreach (var item in doc.Descendants(nodeName))
+            {
+                var word = item.Element(langNode1).Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Elements(langNode2))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
+            toolStripStatusLabel1.Text = $"Words: {words.Count}";
+        }
+
+        private void LoadDataset(XDocument doc, string langNode1, string langNode2, string nodeName)
+        {
+            words.Clear();
+
+            foreach (var item in doc.Descendants(nodeName))
             {
                 var word = item.Element(langNode1).Value;
                 words.Add(new Word() { Name = word });
@@ -412,22 +440,19 @@ namespace LexiDrill
 
         private void cookingVocabulary100ЦщквыToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            words.Clear();
             var doc = XDocument.Load("Data\\cooking_vocabulary_ru_en.xml");
-            foreach (var item in doc.Descendants("entry"))
-            {
-                var word = item.Element("en").Value;
-                words.Add(new Word() { Name = word });
-                foreach (var titem in item.Elements("ru"))
-                {
-                    words.Last().Translates.Add(titem.Value);
-                }
-            }
+            LoadDataset(doc, true);
         }
 
         private void toolStripButton5_Click(object sender, EventArgs e)
         {
             listView1.Visible = !listView1.Visible;
+        }
+
+        private void invertedCollocations100CollocationsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var doc = XDocument.Load("Data\\rus_eng_inverted_collocations.xml");
+            LoadDataset(doc, true);
         }
     }
 }
