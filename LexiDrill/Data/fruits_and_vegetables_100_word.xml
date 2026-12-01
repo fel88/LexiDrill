@@ -103,4 +103,39 @@
   <item id="98" category="vegetable"><ru>кинза</ru><en>cilantro</en></item>
   <item id="99" category="vegetable"><ru>базилик</ru><en>basil</en></item>
   <item id="100" category="vegetable"><ru>ревень</ru><en>rhubarb</en></item>
+  <item id="101" category="nut"><ru>грецкий орех</ru><en>walnut</en></item>
+  <item id="102" category="nut"><ru>миндаль</ru><en>almond</en></item>
+  <item id="103" category="nut"><ru>фундук</ru><en>hazelnut</en></item>
+  <item id="104" category="nut"><ru>кешью</ru><en>cashew</en></item>
+  <item id="105" category="nut"><ru>фисташка</ru><en>pistachio</en></item>
+  <item id="106" category="nut"><ru>арахис</ru><en>peanut</en></item>
+  <item id="107" category="nut"><ru>пекан</ru><en>pecan</en></item>
+  <item id="108" category="nut"><ru>кедровый орех</ru><en>pine nut</en></item>
+  <item id="109" category="nut"><ru>бразильский орех</ru><en>brazil nut</en></item>
+  <item id="110" category="nut"><ru>макадамия</ru><en>macadamia</en></item>
+  <item id="111" category="nut"><ru>каштан</ru><en>chestnut</en></item>
+  <item id="112" category="nut"><ru>мускатный орех</ru><en>nutmeg</en></item>
+  <item id="113" category="nut"><ru>лещина</ru><en>filbert</en></item>
+  <item id="114" category="nut"><ru>жёлудь</ru><en>acorn</en></item>
+	<item id="115" category="spice"><ru>кардамон</ru><en>cardamom</en></item>
+  <item id="116" category="spice"><ru>корица</ru><en>cinnamon</en></item>
+  <item id="117" category="spice"><ru>куркума</ru><en>turmeric</en></item>
+  <item id="118" category="spice"><ru>гвоздика</ru><en>clove</en></item>
+  <item id="119" category="spice"><ru>имбирь</ru><en>ginger</en></item>
+  <item id="120" category="spice"><ru>чёрный перец</ru><en>black pepper</en></item>
+  <item id="121" category="spice"><ru>шафран</ru><en>saffron</en></item>
+  <item id="122" category="spice"><ru>паприка</ru><en>paprika</en></item>
+  <item id="123" category="spice"><ru>зира (кумин)</ru><en>cumin</en></item>
+  <item id="124" category="spice"><ru>кориандр</ru><en>coriander</en></item>
+  <item id="125" category="spice"><ru>бадьян (звёздчатый анис)</ru><en>star anise</en></item>
+  <item id="126" category="spice"><ru>анис</ru><en>anise</en></item>
+  <item id="127" category="spice"><ru>ваниль</ru><en>vanilla</en></item>
+  <item id="128" category="spice"><ru>душистый перец</ru><en>allspice</en></item>
+  <item id="129" category="spice"><ru>кайенский перец</ru><en>cayenne pepper</en></item>
+  <item id="130" category="spice"><ru>тмин</ru><en>caraway</en></item>
+  <item id="131" category="spice"><ru>горчица</ru><en>mustard</en></item>
+  <item id="132" category="spice"><ru>пажитник</ru><en>fenugreek</en></item>
+  <item id="133" category="spice"><ru>барбарис</ru><en>barberry</en></item>
+  <item id="134" category="spice"><ru>хрен</ru><en>horseradish</en></item>
+
 </vocabulary>

@@ -25,7 +25,7 @@ namespace LexiDrill
             LoadConfig();
             rec.StartSegment = () =>
             {
-
+                startReactionTime = DateTime.Now.Subtract(startTimestamp);
             };
             rec.NewSegment = (seg) =>
             {
@@ -71,6 +71,7 @@ namespace LexiDrill
 
         Queue<(byte[], WaveFormat, TimeSpan)> decodeQueue = new();
         TimeSpan reactionTime;
+        TimeSpan startReactionTime;
         public class Word
         {
             public string Name;
@@ -88,19 +89,25 @@ namespace LexiDrill
 
             var doc = XDocument.Load(ofd.FileName);
             var nodeName = doc.Root.Elements().First().Name.LocalName;
+            var names = doc.Root.Elements().First().Elements().Select(z => z.Name.LocalName).Distinct().ToArray();
+            var langNode1 = names[0];
+            var langNode2 = names[1];
             var d = AutoDialog.DialogHelpers.StartDialog();
             var itemNodeName = d.AddString("Word node name", nodeName);
+
+            var node1 = d.AddString("Language 1", langNode1);
+            var node2 = d.AddString("Language 2", langNode2);
 
             if (!d.ShowDialog())
                 return;
 
             words.Clear();
-
+            
             foreach (var item in doc.Descendants(itemNodeName.Value))
             {
-                var word = item.Element("en").Value;
+                var word = item.Element(langNode1).Value;
                 words.Add(new Word() { Name = word });
-                foreach (var titem in item.Elements("ru"))
+                foreach (var titem in item.Elements(langNode2))
                 {
                     words.Last().Translates.Add(titem.Value);
                 }
@@ -151,15 +158,18 @@ namespace LexiDrill
         {
             Random, LRU, HighestErrorRateWord
         }
+        int reactionTimeModeIdx;
         private void toolStripButton2_Click(object sender, EventArgs e)
         {
 
             var d = AutoDialog.DialogHelpers.StartDialog();
             var newWordStrategyProp = d.AddOptions("Strategy", ["random", "last recently used", "Highest error rate word"], 0);
+            var reactionTimeMeasureMode = d.AddOptions("Reaction time mode", ["start", "end"], 0);
             if (!d.ShowDialog())
                 return;
 
             newWordStrategy = (NewWordStrategyEnum)(newWordStrategyProp.ValueIdx);
+            reactionTimeModeIdx = reactionTimeMeasureMode.ValueIdx;
 
             currentWord = GetWord();
             if (Configs.RuntimeTranscribing)
@@ -224,6 +234,8 @@ namespace LexiDrill
         }
 
         Word currentWord;
+        List<double> reactionsTime = new List<double>();
+
         private async void timer1_Tick(object sender, EventArgs e)
         {
             if (rec.IsRecording)
@@ -255,7 +267,13 @@ namespace LexiDrill
 
                 var result = AreWordsEqual(currentWord, res);
                 res = result.Item2;
-                var lvi = new ListViewItem([currentWord.Name.ToLower().Trim(), res, string.Join(", ", currentWord.Translates), $"{((int)reactionTime.TotalSeconds)}s {reactionTime.Milliseconds}ms"]);
+                var localReactionTime = startReactionTime;
+                if (reactionTimeModeIdx == 1)
+                    localReactionTime = reactionTime;
+
+                reactionsTime.Add(localReactionTime.TotalSeconds);
+
+                var lvi = new ListViewItem([currentWord.Name.ToLower().Trim(), res, string.Join(", ", currentWord.Translates), $"{((int)localReactionTime.TotalSeconds)}s {localReactionTime.Milliseconds}ms"]);
                 if (result.Item1)
                 {
                     scores++;
@@ -279,6 +297,8 @@ namespace LexiDrill
                 totalAsked++;
                 var perc = scores / (double)totalAsked;
                 label2.Text = "Scores: " + scores + " / " + totalAsked + " (" + Math.Round(perc * 100.0, 2) + "%)";
+                var medianReaction = StatsExtensions.GetP50(reactionsTime);
+                label3.Text = "Median reaction: " + Math.Round(medianReaction, 3) + "sec";
             }
         }
 
@@ -385,6 +405,7 @@ namespace LexiDrill
 
         private void toolStripButton4_Click_1(object sender, EventArgs e)
         {
+            reactionsTime.Clear();
             stat = new Dictionary<Word, WordStat>();
             bestStreak = 0;
         }
@@ -402,6 +423,11 @@ namespace LexiDrill
                     words.Last().Translates.Add(titem.Value);
                 }
             }
+        }
+
+        private void toolStripButton5_Click(object sender, EventArgs e)
+        {
+            listView1.Visible = !listView1.Visible;
         }
     }
 }

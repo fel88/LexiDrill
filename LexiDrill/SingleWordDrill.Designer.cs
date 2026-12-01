@@ -53,6 +53,8 @@
             columnHeader4 = new ColumnHeader();
             tableLayoutPanel1 = new TableLayoutPanel();
             panel1 = new Panel();
+            label3 = new Label();
+            toolStripButton5 = new ToolStripButton();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
@@ -63,7 +65,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(62, 32);
+            label1.Location = new Point(19, 25);
             label1.Name = "label1";
             label1.Size = new Size(136, 65);
             label1.TabIndex = 0;
@@ -71,7 +73,7 @@
             // 
             // toolStrip1
             // 
-            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4 });
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4, toolStripButton5 });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
             toolStrip1.Size = new Size(788, 25);
@@ -90,21 +92,21 @@
             // singleWordsToolStripMenuItem
             // 
             singleWordsToolStripMenuItem.Name = "singleWordsToolStripMenuItem";
-            singleWordsToolStripMenuItem.Size = new Size(247, 22);
+            singleWordsToolStripMenuItem.Size = new Size(242, 22);
             singleWordsToolStripMenuItem.Text = "single words B2 (200 words)";
             singleWordsToolStripMenuItem.Click += singleWordsToolStripMenuItem_Click;
             // 
             // fruitsAndVegetables100WordsToolStripMenuItem
             // 
             fruitsAndVegetables100WordsToolStripMenuItem.Name = "fruitsAndVegetables100WordsToolStripMenuItem";
-            fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(247, 22);
-            fruitsAndVegetables100WordsToolStripMenuItem.Text = "fruits and vegetables (100 words)";
+            fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(242, 22);
+            fruitsAndVegetables100WordsToolStripMenuItem.Text = "food (100+ words)";
             fruitsAndVegetables100WordsToolStripMenuItem.Click += fruitsAndVegetables100WordsToolStripMenuItem_Click;
             // 
             // cookingVocabulary100ЦщквыToolStripMenuItem
             // 
             cookingVocabulary100ЦщквыToolStripMenuItem.Name = "cookingVocabulary100ЦщквыToolStripMenuItem";
-            cookingVocabulary100ЦщквыToolStripMenuItem.Size = new Size(247, 22);
+            cookingVocabulary100ЦщквыToolStripMenuItem.Size = new Size(242, 22);
             cookingVocabulary100ЦщквыToolStripMenuItem.Text = "cooking vocabulary (100 words)";
             cookingVocabulary100ЦщквыToolStripMenuItem.Click += cookingVocabulary100ЦщквыToolStripMenuItem_Click;
             // 
@@ -147,7 +149,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(37, 10);
+            label2.Location = new Point(566, 10);
             label2.Name = "label2";
             label2.Size = new Size(44, 15);
             label2.TabIndex = 2;
@@ -170,7 +172,7 @@
             // toolStripStatusLabel2
             // 
             toolStripStatusLabel2.Name = "toolStripStatusLabel2";
-            toolStripStatusLabel2.Size = new Size(600, 17);
+            toolStripStatusLabel2.Size = new Size(631, 17);
             toolStripStatusLabel2.Spring = true;
             // 
             // toolStripStatusLabel4
@@ -241,6 +243,7 @@
             // 
             // panel1
             // 
+            panel1.Controls.Add(label3);
             panel1.Controls.Add(label1);
             panel1.Controls.Add(label2);
             panel1.Dock = DockStyle.Fill;
@@ -248,6 +251,24 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(782, 114);
             panel1.TabIndex = 0;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(379, 10);
+            label3.Name = "label3";
+            label3.Size = new Size(96, 15);
+            label3.TabIndex = 3;
+            label3.Text = "Median reaction:";
+            // 
+            // toolStripButton5
+            // 
+            toolStripButton5.Image = Properties.Resources.eye;
+            toolStripButton5.ImageTransparentColor = Color.Magenta;
+            toolStripButton5.Name = "toolStripButton5";
+            toolStripButton5.Size = new Size(81, 22);
+            toolStripButton5.Text = "List visible";
+            toolStripButton5.Click += toolStripButton5_Click;
             // 
             // SingleWordDrill
             // 
@@ -296,5 +317,7 @@
         private ToolStripStatusLabel toolStripStatusLabel3;
         private ToolStripStatusLabel toolStripStatusLabel4;
         private ToolStripMenuItem cookingVocabulary100ЦщквыToolStripMenuItem;
+        private Label label3;
+        private ToolStripButton toolStripButton5;
     }
 }
