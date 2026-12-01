@@ -9,6 +9,21 @@ Instead of passive memorization, LexiDrill trains your brain to rapidly translat
 
 **GGUF model**: https://huggingface.co/handy-computer/parakeet-unified-en-0.6b-gguf/resolve/main/parakeet-unified-en-0.6b-Q8_0.gguf
 
+## How to create custom datasets 
+You can create your own dataset using these books:
+* А. Фалалеев, А. Малофеева — «Зеленое яблоко. Устный перевод с английского языка на русский»
+
+Just follow the xml format:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<phrases>
+  <pair id="1">
+    <eng>green apple</eng>
+    <rus>зеленое яблоко</rus>
+  </pair>
+...
+</phrases>
+```
 
 ## References:
  * https://github.com/manuc66/TranscribeCppSharp
