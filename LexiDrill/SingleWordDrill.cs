@@ -243,6 +243,7 @@ namespace LexiDrill
         }
 
         int reactionTimeModeIdx;
+        int promptMode;
         int recognizeMode;
 
         private void toolStripButton2_Click(object sender, EventArgs e)
@@ -252,6 +253,7 @@ namespace LexiDrill
             var newWordStrategyProp = d.AddOptions("Strategy", ["random", "last recently used", "Highest error rate word"], 0);
             var reactionTimeMeasureMode = d.AddOptions("Reaction time mode", ["start", "end"], 0);
             var recognizeModeProp = d.AddOptions("Recognize mode", ["simple", "filling gaps"], 0);
+            var translatesModesProp = d.AddOptions("Prompt mode", ["random", "all"], 1);
 
             if (!d.ShowDialog())
                 return;
@@ -259,6 +261,7 @@ namespace LexiDrill
             recognizeMode = recognizeModeProp.ValueIdx;
             newWordStrategy = (NewWordStrategyEnum)(newWordStrategyProp.ValueIdx);
             reactionTimeModeIdx = reactionTimeMeasureMode.ValueIdx;
+            promptMode = translatesModesProp.ValueIdx;
 
             //init stat
             foreach (var item in words)
@@ -329,7 +332,16 @@ namespace LexiDrill
             }
             else
                 stat[r].Showed++;
-            richTextBox1.Text = r.Translates[rand.Next(r.Translates.Count)];
+
+
+            if (promptMode == 1)
+            {
+                richTextBox1.Text = string.Join(",  ", r.Translates);
+            }
+            else
+            {
+                richTextBox1.Text = r.Translates[rand.Next(r.Translates.Count)];
+            }
             totalShowedLastSession++;
             startTimestamp = DateTime.Now;
             return r;

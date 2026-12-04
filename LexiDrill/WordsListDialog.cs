@@ -15,6 +15,7 @@ namespace LexiDrill
         public WordsListDialog()
         {
             InitializeComponent();
+            comboBox1.SelectedIndex = 2;
         }
 
         public void Init(IReadOnlyList<Word> words)
@@ -28,10 +29,23 @@ namespace LexiDrill
             listView1.Items.Clear();
             foreach (var word in Words)
             {
-                if (!word.Name.ToLower().Contains(filter.ToLower()))
+                List<string> toCheck = new List<string>();
+                if (comboBox1.SelectedIndex == 0)
+                    toCheck.Add(word.Name.ToLower());
+
+                if (comboBox1.SelectedIndex == 1)
+                    toCheck.Add(word.Translates[0].ToLower());
+
+                if (comboBox1.SelectedIndex == 2)
+                {
+                    toCheck.Add(word.Name.ToLower());
+                    toCheck.Add(word.Translates[0].ToLower());
+                }
+
+                if (toCheck.Any() && !toCheck.Any(z => z.Contains(filter.ToLower())))
                     continue;
 
-                listView1.Items.Add(new ListViewItem([word.Name, word.Translates[0]]) { Tag = word });
+                listView1.Items.Add(new ListViewItem([word.Name, string.Join(", ", word.Translates)]) { Tag = word });
             }
         }
 
@@ -43,6 +57,10 @@ namespace LexiDrill
         }
 
         private void deleteToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DeleteSelected();
+        }
+        public void DeleteSelected()
         {
             for (int i = 0; i < listView1.SelectedItems.Count; i++)
             {
@@ -56,6 +74,21 @@ namespace LexiDrill
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
             filter = textBox1.Text;
+            UpdateList();
+        }
+
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if (keyData == Keys.Delete)
+            {
+                DeleteSelected();
+            }
+            return base.ProcessCmdKey(ref msg, keyData);
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
             UpdateList();
         }
     }
