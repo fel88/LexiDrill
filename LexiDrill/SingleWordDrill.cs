@@ -5,6 +5,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -37,47 +38,72 @@ namespace LexiDrill
 
             LoadHomophones();
             LoadMinimalPairHomophones();
+            richTextBox1.GotFocus += RichTextBox1_GotFocus;
         }
+
+        private void RichTextBox1_GotFocus(object? sender, EventArgs e)
+        {
+            HideCaret(richTextBox1.Handle);
+        }
+
+        [DllImport("user32.dll")]
+        static extern bool HideCaret(IntPtr hWnd);
+
 
         private void LoadHomophones()
         {
-            //var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("english_homophones_200.xml"));
             var doc = XDocument.Load("Data\\homophones.xml");
-            foreach (var item in doc.Descendants("pair"))
-            {
-                var words = item.Elements("word").Select(z => z.Value).ToArray();
-                if (!homophones.ContainsKey(words[0]))
-                    homophones.Add(words[0], words[1]);
-                if (!homophones.ContainsKey(words[1]))
-                    homophones.Add(words[1], words[0]);
-            }
+            AppendHomophones(doc);
         }
 
         private void LoadMinimalPairHomophones()
         {
-            //var doc = XDocument.Parse(Helpers.ReadEmbeddedResourceasText("minimal_pair_homophones.xml"));
             var doc = XDocument.Load("Data\\minimal_pair_homophones.xml");
+            AppendHomophones(doc);
+        }
+
+        public void AppendHomophones(XDocument doc)
+        {
             foreach (var item in doc.Descendants("pair"))
             {
                 var words = item.Elements("word").Select(z => z.Value).ToArray();
-                if (!homophones.ContainsKey(words[0]))
-                    homophones.Add(words[0], words[1]);
-                if (!homophones.ContainsKey(words[1]))
-                    homophones.Add(words[1], words[0]);
+                HomophonesGroup group = null;
+                foreach (var witem in words)
+                {
+                    group = homophonesGroups.FirstOrDefault(z => z.Homophones.Contains(witem));
+                    if (group != null)
+                        break;
+                }
+
+                if (group == null)
+                {
+                    group = new HomophonesGroup();
+                    homophonesGroups.Add(group);
+                }
+
+                foreach (var witem in words)
+                {
+                    if (!group.Homophones.Contains(witem))
+                        group.Homophones.Add(witem);
+
+                    if (!homophones.ContainsKey(witem))
+                        homophones.Add(witem, group);
+                }
             }
         }
 
-        public Dictionary<string, string> homophones = new Dictionary<string, string>();
+        public class HomophonesGroup
+        {
+            public List<string> Homophones = new List<string>();
+        }
+
+        public List<HomophonesGroup> homophonesGroups = new List<HomophonesGroup>();
+        public Dictionary<string, HomophonesGroup> homophones = new Dictionary<string, HomophonesGroup>();
 
         Queue<(byte[], WaveFormat, TimeSpan)> decodeQueue = new();
         TimeSpan reactionTime;
         TimeSpan startReactionTime;
-        public class Word
-        {
-            public string Name;
-            public string[] Synonyms;
-            public List<string> Translates = new List<string>();
-        }
+
 
         List<Word> words = new List<Word>();
         private void toolStripButton1_Click(object sender, EventArgs e)
@@ -97,9 +123,15 @@ namespace LexiDrill
 
             var node1 = d.AddString("Language 1", langNode1);
             var node2 = d.AddString("Language 2", langNode2);
+            var reverse = d.AddBool("Reverse");
 
             if (!d.ShowDialog())
                 return;
+
+            langNode1 = node1.Value;
+            langNode2 = node2.Value;
+            if (reverse.Value)
+                (langNode1, langNode2) = (langNode2, langNode1);
 
             LoadDataset(doc, langNode1, langNode2, itemNodeName.Value);
         }
@@ -108,6 +140,29 @@ namespace LexiDrill
         {
             var nodeName = doc.Root.Elements().First().Name.LocalName;
             var names = doc.Root.Elements().First().Elements().Select(z => z.Name.LocalName).Distinct().ToArray();
+            var langNode1 = names[0];
+            var langNode2 = names[1];
+            if (reversed)
+                (langNode1, langNode2) = (langNode2, langNode1);
+
+            words.Clear();
+
+            foreach (var item in doc.Descendants(nodeName))
+            {
+                var word = item.Element(langNode1).Value;
+                words.Add(new Word() { Name = word });
+                foreach (var titem in item.Elements(langNode2))
+                {
+                    words.Last().Translates.Add(titem.Value);
+                }
+            }
+            toolStripStatusLabel1.Text = $"Words: {words.Count}";
+        }
+
+        private void LoadDatasetWithCategories(XDocument doc, bool reversed = false)//autodetect
+        {
+            var nodeName = doc.Root.Descendants("category").Elements().First().Name.LocalName;
+            var names = doc.Root.Descendants("category").Elements().First().Elements().Select(z => z.Name.LocalName).Distinct().ToArray();
             var langNode1 = names[0];
             var langNode2 = names[1];
             if (reversed)
@@ -186,18 +241,33 @@ namespace LexiDrill
         {
             Random, LRU, HighestErrorRateWord
         }
+
         int reactionTimeModeIdx;
+        int recognizeMode;
+
         private void toolStripButton2_Click(object sender, EventArgs e)
         {
 
             var d = AutoDialog.DialogHelpers.StartDialog();
             var newWordStrategyProp = d.AddOptions("Strategy", ["random", "last recently used", "Highest error rate word"], 0);
             var reactionTimeMeasureMode = d.AddOptions("Reaction time mode", ["start", "end"], 0);
+            var recognizeModeProp = d.AddOptions("Recognize mode", ["simple", "filling gaps"], 0);
+
             if (!d.ShowDialog())
                 return;
 
+            recognizeMode = recognizeModeProp.ValueIdx;
             newWordStrategy = (NewWordStrategyEnum)(newWordStrategyProp.ValueIdx);
             reactionTimeModeIdx = reactionTimeMeasureMode.ValueIdx;
+
+            //init stat
+            foreach (var item in words)
+            {
+                if (!stat.ContainsKey(item))
+                {
+                    stat.Add(item, new WordStat() { Showed = 0 });
+                }
+            }
 
             currentWord = GetWord();
             if (Configs.RuntimeTranscribing)
@@ -220,6 +290,10 @@ namespace LexiDrill
 
             sessionStartTimestamp = DateTime.Now;
             currentStreak = 0;
+
+
+
+            totalShowedLastSession = 0;
             rec.StartRecording();
         }
 
@@ -241,13 +315,12 @@ namespace LexiDrill
                     var maxErrors = stat.OrderByDescending(z => z.Value.Errors).First();
                     r = maxErrors.Key;
                 }
-
             }
-            else
-
-                if (newWordStrategy == NewWordStrategyEnum.LRU)
+            else if (newWordStrategy == NewWordStrategyEnum.LRU)
             {
-
+                var minw = stat.Min(z => totalShowedLastSession - z.Value.Showed);
+                var wp = WeightedPicker.PickRandom(stat.Select(z => (z.Key, (double)((totalShowedLastSession - z.Value.Showed) - minw + z.Value.Errors))).ToArray());
+                r = wp;
             }
             //update stat
             if (!stat.ContainsKey(r))
@@ -256,10 +329,12 @@ namespace LexiDrill
             }
             else
                 stat[r].Showed++;
-            label1.Text = r.Translates[rand.Next(r.Translates.Count)];
+            richTextBox1.Text = r.Translates[rand.Next(r.Translates.Count)];
+            totalShowedLastSession++;
             startTimestamp = DateTime.Now;
             return r;
         }
+        int totalShowedLastSession = 0;
 
         Word currentWord;
         List<double> reactionsTime = new List<double>();
@@ -294,6 +369,10 @@ namespace LexiDrill
                 }
 
                 var result = AreWordsEqual(currentWord, res);
+                if (recognizeMode == 1)//fill gaps
+                {
+                    result = CheckFillGapsAnswer(currentWord, richTextBox1.Text, res);
+                }
                 res = result.Item2;
                 var localReactionTime = startReactionTime;
                 if (reactionTimeModeIdx == 1)
@@ -330,6 +409,36 @@ namespace LexiDrill
             }
         }
 
+        private (bool, string) CheckFillGapsAnswer(Word currentWord, string text, string res)
+        {
+            var ents = text.Split(' ', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).ToArray();
+            int gapInd = -1;
+            for (int i = 0; i < ents.Length; i++)
+            {
+                if (ents[i].All(z => z == '_'))
+                {
+                    gapInd = i;
+                    break;
+                }
+            }
+            string restSent = "";
+            for (int i = gapInd + 1; i < ents.Length; i++)
+            {
+                restSent += ents[i] + " ";
+            }
+
+            if (currentWord.Name != "-")
+                restSent = currentWord.Name + " " + restSent;
+
+            restSent = restSent.Replace("  ", " ");
+            restSent = restSent.ToLower().Trim();
+
+            if (restSent.StartsWith(res) && res.Trim().Length > 0)
+                return (true, res);
+            return (false, res);
+
+        }
+
         private (bool, string) AreWordsEqual(Word word, string res)
         {
 
@@ -357,7 +466,9 @@ namespace LexiDrill
                     if (!homophones.ContainsKey(w1))
                         return (false, res);
 
-                    if (homophones[w1] != w2)
+                    var group = homophones[w1];
+
+                    if (!group.Homophones.Contains(w2))
                         return (false, res);
 
                     corrected.Append(w1);
@@ -435,6 +546,10 @@ namespace LexiDrill
         {
             reactionsTime.Clear();
             stat = new Dictionary<Word, WordStat>();
+            foreach (var item in words)
+            {
+                stat.Add(item, new WordStat() { });
+            }
             bestStreak = 0;
         }
 
@@ -453,6 +568,38 @@ namespace LexiDrill
         {
             var doc = XDocument.Load("Data\\rus_eng_inverted_collocations.xml");
             LoadDataset(doc, true);
+        }
+
+        private void prepositionsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var doc = XDocument.Load("Data\\english_prepositions_200.xml");
+            LoadDataset(doc, true);
+        }
+
+        private void articlesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var doc = XDocument.Load("Data\\english_articles_390.xml");
+            LoadDatasetWithCategories(doc, true);
+        }
+
+        private void toolStripButton6_Click(object sender, EventArgs e)
+        {
+            var d = AutoDialog.DialogHelpers.StartDialog();
+            var fsProp = d.AddInt("Font size", richTextBox1.Font.Size);
+
+            if (!d.ShowDialog())
+                return;
+
+            richTextBox1.Font = new Font(richTextBox1.Font.FontFamily, fsProp.Value);
+
+        }
+
+        private void toolStripButton7_Click(object sender, EventArgs e)
+        {
+            WordsListDialog w = new WordsListDialog();
+            w.Init(words);
+            w.ShowDialog();
+            words = w.Words.ToList();
         }
     }
 }

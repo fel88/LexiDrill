@@ -29,18 +29,21 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            label1 = new Label();
             toolStrip1 = new ToolStrip();
             toolStripDropDownButton1 = new ToolStripDropDownButton();
             singleWordsToolStripMenuItem = new ToolStripMenuItem();
             fruitsAndVegetables100WordsToolStripMenuItem = new ToolStripMenuItem();
             cookingVocabulary100ЦщквыToolStripMenuItem = new ToolStripMenuItem();
             invertedCollocations100CollocationsToolStripMenuItem = new ToolStripMenuItem();
+            prepositionsToolStripMenuItem = new ToolStripMenuItem();
+            articlesToolStripMenuItem = new ToolStripMenuItem();
             toolStripButton1 = new ToolStripButton();
             toolStripButton2 = new ToolStripButton();
             toolStripButton3 = new ToolStripButton();
             toolStripButton4 = new ToolStripButton();
             toolStripButton5 = new ToolStripButton();
+            toolStripButton6 = new ToolStripButton();
+            toolStripButton7 = new ToolStripButton();
             label2 = new Label();
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
@@ -55,6 +58,7 @@
             columnHeader4 = new ColumnHeader();
             tableLayoutPanel1 = new TableLayoutPanel();
             panel1 = new Panel();
+            richTextBox1 = new RichTextBox();
             label3 = new Label();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
@@ -62,19 +66,9 @@
             panel1.SuspendLayout();
             SuspendLayout();
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(19, 25);
-            label1.Name = "label1";
-            label1.Size = new Size(136, 65);
-            label1.TabIndex = 0;
-            label1.Text = "word";
-            // 
             // toolStrip1
             // 
-            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4, toolStripButton5 });
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4, toolStripButton5, toolStripButton6, toolStripButton7 });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
             toolStrip1.Size = new Size(788, 25);
@@ -83,7 +77,7 @@
             // 
             // toolStripDropDownButton1
             // 
-            toolStripDropDownButton1.DropDownItems.AddRange(new ToolStripItem[] { singleWordsToolStripMenuItem, fruitsAndVegetables100WordsToolStripMenuItem, cookingVocabulary100ЦщквыToolStripMenuItem, invertedCollocations100CollocationsToolStripMenuItem });
+            toolStripDropDownButton1.DropDownItems.AddRange(new ToolStripItem[] { singleWordsToolStripMenuItem, fruitsAndVegetables100WordsToolStripMenuItem, cookingVocabulary100ЦщквыToolStripMenuItem, invertedCollocations100CollocationsToolStripMenuItem, prepositionsToolStripMenuItem, articlesToolStripMenuItem });
             toolStripDropDownButton1.Image = Properties.Resources.book_open_text;
             toolStripDropDownButton1.ImageTransparentColor = Color.Magenta;
             toolStripDropDownButton1.Name = "toolStripDropDownButton1";
@@ -93,30 +87,44 @@
             // singleWordsToolStripMenuItem
             // 
             singleWordsToolStripMenuItem.Name = "singleWordsToolStripMenuItem";
-            singleWordsToolStripMenuItem.Size = new Size(255, 22);
+            singleWordsToolStripMenuItem.Size = new Size(259, 22);
             singleWordsToolStripMenuItem.Text = "single words B2 (200 words)";
             singleWordsToolStripMenuItem.Click += singleWordsToolStripMenuItem_Click;
             // 
             // fruitsAndVegetables100WordsToolStripMenuItem
             // 
             fruitsAndVegetables100WordsToolStripMenuItem.Name = "fruitsAndVegetables100WordsToolStripMenuItem";
-            fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(255, 22);
+            fruitsAndVegetables100WordsToolStripMenuItem.Size = new Size(259, 22);
             fruitsAndVegetables100WordsToolStripMenuItem.Text = "food (100+ words)";
             fruitsAndVegetables100WordsToolStripMenuItem.Click += fruitsAndVegetables100WordsToolStripMenuItem_Click;
             // 
             // cookingVocabulary100ЦщквыToolStripMenuItem
             // 
             cookingVocabulary100ЦщквыToolStripMenuItem.Name = "cookingVocabulary100ЦщквыToolStripMenuItem";
-            cookingVocabulary100ЦщквыToolStripMenuItem.Size = new Size(255, 22);
+            cookingVocabulary100ЦщквыToolStripMenuItem.Size = new Size(259, 22);
             cookingVocabulary100ЦщквыToolStripMenuItem.Text = "cooking vocabulary (100 words)";
             cookingVocabulary100ЦщквыToolStripMenuItem.Click += cookingVocabulary100ЦщквыToolStripMenuItem_Click;
             // 
             // invertedCollocations100CollocationsToolStripMenuItem
             // 
             invertedCollocations100CollocationsToolStripMenuItem.Name = "invertedCollocations100CollocationsToolStripMenuItem";
-            invertedCollocations100CollocationsToolStripMenuItem.Size = new Size(255, 22);
-            invertedCollocations100CollocationsToolStripMenuItem.Text = "inverted collocations (100 samples";
+            invertedCollocations100CollocationsToolStripMenuItem.Size = new Size(259, 22);
+            invertedCollocations100CollocationsToolStripMenuItem.Text = "inverted collocations (100 samples)";
             invertedCollocations100CollocationsToolStripMenuItem.Click += invertedCollocations100CollocationsToolStripMenuItem_Click;
+            // 
+            // prepositionsToolStripMenuItem
+            // 
+            prepositionsToolStripMenuItem.Name = "prepositionsToolStripMenuItem";
+            prepositionsToolStripMenuItem.Size = new Size(259, 22);
+            prepositionsToolStripMenuItem.Text = "prepositions";
+            prepositionsToolStripMenuItem.Click += prepositionsToolStripMenuItem_Click;
+            // 
+            // articlesToolStripMenuItem
+            // 
+            articlesToolStripMenuItem.Name = "articlesToolStripMenuItem";
+            articlesToolStripMenuItem.Size = new Size(259, 22);
+            articlesToolStripMenuItem.Text = "articles";
+            articlesToolStripMenuItem.Click += articlesToolStripMenuItem_Click;
             // 
             // toolStripButton1
             // 
@@ -162,6 +170,25 @@
             toolStripButton5.Size = new Size(81, 22);
             toolStripButton5.Text = "List visible";
             toolStripButton5.Click += toolStripButton5_Click;
+            // 
+            // toolStripButton6
+            // 
+            toolStripButton6.Alignment = ToolStripItemAlignment.Right;
+            toolStripButton6.Image = Properties.Resources.gear;
+            toolStripButton6.ImageTransparentColor = Color.Magenta;
+            toolStripButton6.Name = "toolStripButton6";
+            toolStripButton6.Size = new Size(68, 22);
+            toolStripButton6.Text = "settings";
+            toolStripButton6.Click += toolStripButton6_Click;
+            // 
+            // toolStripButton7
+            // 
+            toolStripButton7.Image = Properties.Resources.edit_language;
+            toolStripButton7.ImageTransparentColor = Color.Magenta;
+            toolStripButton7.Name = "toolStripButton7";
+            toolStripButton7.Size = new Size(59, 22);
+            toolStripButton7.Text = "words";
+            toolStripButton7.Click += toolStripButton7_Click;
             // 
             // label2
             // 
@@ -216,9 +243,9 @@
             listView1.Dock = DockStyle.Fill;
             listView1.FullRowSelect = true;
             listView1.GridLines = true;
-            listView1.Location = new Point(3, 123);
+            listView1.Location = new Point(3, 89);
             listView1.Name = "listView1";
-            listView1.Size = new Size(782, 134);
+            listView1.Size = new Size(782, 168);
             listView1.TabIndex = 4;
             listView1.UseCompatibleStateImageBehavior = false;
             listView1.View = View.Details;
@@ -253,21 +280,35 @@
             tableLayoutPanel1.Location = new Point(0, 25);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 2;
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 120F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 33.3333321F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 66.6666641F));
             tableLayoutPanel1.Size = new Size(788, 260);
             tableLayoutPanel1.TabIndex = 5;
             // 
             // panel1
             // 
+            panel1.Controls.Add(richTextBox1);
             panel1.Controls.Add(label3);
-            panel1.Controls.Add(label1);
             panel1.Controls.Add(label2);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(3, 3);
             panel1.Name = "panel1";
-            panel1.Size = new Size(782, 114);
+            panel1.Size = new Size(782, 80);
             panel1.TabIndex = 0;
+            // 
+            // richTextBox1
+            // 
+            richTextBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            richTextBox1.BackColor = SystemColors.Control;
+            richTextBox1.BorderStyle = BorderStyle.None;
+            richTextBox1.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            richTextBox1.Location = new Point(9, 28);
+            richTextBox1.Name = "richTextBox1";
+            richTextBox1.ReadOnly = true;
+            richTextBox1.Size = new Size(764, 52);
+            richTextBox1.TabIndex = 4;
+            richTextBox1.TabStop = false;
+            richTextBox1.Text = "";
             // 
             // label3
             // 
@@ -300,8 +341,6 @@
         }
 
         #endregion
-
-        private Label label1;
         private ToolStrip toolStrip1;
         private ToolStripButton toolStripButton1;
         private ToolStripButton toolStripButton2;
@@ -328,5 +367,10 @@
         private Label label3;
         private ToolStripButton toolStripButton5;
         private ToolStripMenuItem invertedCollocations100CollocationsToolStripMenuItem;
+        private ToolStripMenuItem prepositionsToolStripMenuItem;
+        private ToolStripMenuItem articlesToolStripMenuItem;
+        private RichTextBox richTextBox1;
+        private ToolStripButton toolStripButton6;
+        private ToolStripButton toolStripButton7;
     }
 }

@@ -1,0 +1,4307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<articlesExerciseDataset totalItems="390">
+  <category name="Indefinite Articles (a/an)">
+    <item id="ART_001" level="A1">
+      <sentence>She wants to buy ___ new laptop for her studies.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исчисляемое существительное в ед. ч. (laptop) упоминается впервые; начинается с согласного звука.</explanation>
+    </item>
+    <item id="ART_002" level="A1">
+      <sentence>He ate ___ apple and a banana for breakfast.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Слово apple начинается с гласного звука, используется неопределённый артикль an.</explanation>
+    </item>
+    <item id="ART_003" level="A1">
+      <sentence>My father works as ___ engineer at a large factory.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Перед названиями профессий в ед. ч. ставится a/an; engineer начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_004" level="A2">
+      <sentence>We waited for ___ hour before the bus arrived.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Буква h в слове hour немая, слово начинается с гласного звука [aʊə], поэтому пишется an.</explanation>
+    </item>
+    <item id="ART_005" level="A2">
+      <sentence>He is studying at ___ university in London.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Слово university начинается с согласного звука [j], поэтому используется артикль a.</explanation>
+    </item>
+    <item id="ART_006" level="A2">
+      <sentence>It was ___ honest mistake, so nobody got angry.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Буква h в слове honest не произносится, слово начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_007" level="A1">
+      <sentence>Can you lend me ___ pen for a second?</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Любая ручка (одна из многих), исчисляемое существительное в ед. ч.</explanation>
+    </item>
+    <item id="ART_008" level="A1">
+      <sentence>There is ___ big spider on the kitchen wall!</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Первое упоминание предмета/существа в ед. ч.</explanation>
+    </item>
+    <item id="ART_009" level="A2">
+      <sentence>She wore ___ uniform when she worked at the bank.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Слово uniform начинается с согласного звука [j], поэтому пишется a.</explanation>
+    </item>
+    <item id="ART_010" level="A1">
+      <sentence>I need ___ umbrella because it is raining heavily.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Umbrella начинается с гласного звука [ʌ], поэтому нужен артикль an.</explanation>
+    </item>
+    <item id="ART_011" level="A1">
+      <sentence>What ___ beautiful day it is today!</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В восклицательных предложениях после what перед исчисляемым сущ. в ед. ч. ставится a/an.</explanation>
+    </item>
+    <item id="ART_012" level="B1">
+      <sentence>He gave me ___ useful piece of advice.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Useful начинается с согласного звука [j], несмотря на гласную букву u.</explanation>
+    </item>
+    <item id="ART_013" level="A2">
+      <sentence>She is ___ only child in her family.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Со словом only в значении «единственный» всегда употребляется артикль the.</explanation>
+    </item>
+    <item id="ART_014" level="A2">
+      <sentence>We had ___ wonderful time at the party last night.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение have a good/wonderful time.</explanation>
+    </item>
+    <item id="ART_015" level="B1">
+      <sentence>He drives at 100 kilometers ___ hour on the highway.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В значении «в час / за один час» используется a/an; hour начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_016" level="A2">
+      <sentence>I saw ___ eagle flying high above the cliffs.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Eagle начинается с гласного звука [iː].</explanation>
+    </item>
+    <item id="ART_017" level="B1">
+      <sentence>She has ___ European passport.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">European начинается с согласного звука [j], поэтому используется a.</explanation>
+    </item>
+    <item id="ART_018" level="A1">
+      <sentence>Could you pass me ___ slice of bread, please?</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Единичная порция неисчисляемого существительного (a slice of).</explanation>
+    </item>
+    <item id="ART_019" level="B1">
+      <sentence>That was ___ unforgettable experience for all of us.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Unforgettable начинается с гласного звука [ʌ].</explanation>
+    </item>
+    <item id="ART_020" level="B2">
+      <sentence>He is ___ MP (Member of Parliament) in his district.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Аббревиатура MP произносится [em piː] — начинается с гласного звука [e].</explanation>
+    </item>
+    <item id="ART_021" level="B2">
+      <sentence>There is ___ one-way street near my office.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Слово one произносится [wʌn] (начинается с согласного звука [w]).</explanation>
+    </item>
+    <item id="ART_022" level="A1">
+      <sentence>She wants to become ___ architect when she grows up.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Профессия, слово начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_023" level="A1">
+      <sentence>I bought ___ pair of jeans yesterday.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивая конструкция a pair of для парных предметов.</explanation>
+    </item>
+    <item id="ART_024" level="A2">
+      <sentence>He had ___ terrible headache all afternoon.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Со словом headache (и toothache, cold, fever) употребляется артикль a.</explanation>
+    </item>
+    <item id="ART_025" level="A1">
+      <sentence>It takes ___ lot of patience to learn a foreign language.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение a lot of.</explanation>
+    </item>
+    <item id="ART_026" level="A1">
+      <sentence>She is ___ very talented musician.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Существительное musician в ед. ч. с определением.</explanation>
+    </item>
+    <item id="ART_027" level="A1">
+      <sentence>We rented ___ apartment in the city center.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Apartment начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_028" level="B1">
+      <sentence>He made ___ effort to finish the report on time.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение make an effort.</explanation>
+    </item>
+    <item id="ART_029" level="B1">
+      <sentence>This is ___ rare opportunity that you shouldn't miss.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исчисляемое существительное opportunity в ед. ч.</explanation>
+    </item>
+    <item id="ART_030" level="A2">
+      <sentence>She ordered ___ espresso and a croissant.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Espresso начинается с гласного звука; здесь означает одну чашку кофе.</explanation>
+    </item>
+    <item id="ART_031" level="B2">
+      <sentence>He gave ___ X-ray image to the doctor.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">X-ray произносится [eks reɪ], начинается с гласного звука [e].</explanation>
+    </item>
+    <item id="ART_032" level="A1">
+      <sentence>They live in ___ small village near the border.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Первое упоминание исчисляемого существительного в ед. ч.</explanation>
+    </item>
+    <item id="ART_033" level="A1">
+      <sentence>I have ___ idea! Let's go to the cinema tonight.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Idea начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_034" level="C1">
+      <sentence>She is ___ heir to a huge fortune.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Буква h в слове heir [eə] немая, слово начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_035" level="B1">
+      <sentence>He spoke in ___ loud voice so everyone could hear.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое сочетание in a loud/quiet voice.</explanation>
+    </item>
+    <item id="ART_036" level="B1">
+      <sentence>It is ___ honor to meet you in person.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Буква h в слове honor немая, используется артикль an.</explanation>
+    </item>
+    <item id="ART_037" level="B1">
+      <sentence>We need ___ new strategy to increase sales.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исчисляемое существительное в ед. ч.</explanation>
+    </item>
+    <item id="ART_038" level="A2">
+      <sentence>She found ___ stray kitten near the station.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Первое упоминание животного в ед. ч.</explanation>
+    </item>
+    <item id="ART_039" level="A1">
+      <sentence>He drank ___ glass of cold water after running.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Единичная ёмкость (a glass of).</explanation>
+    </item>
+    <item id="ART_040" level="B2">
+      <sentence>That’s ___ rather complicated question.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конструкция rather a / a rather + прилагательное + сущ. в ед. ч.</explanation>
+    </item>
+  </category>
+  <category name="Definite Article (the)">
+    <item id="ART_041" level="A1">
+      <sentence>Could you please close ___ door? It’s cold in here.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Речь идёт о конкретной двери в комнате, известной обоим собеседникам.</explanation>
+    </item>
+    <item id="ART_042" level="A1">
+      <sentence>___ sun rises in the east and sets in the west.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальный объект в природе (the sun, the moon, the sky).</explanation>
+    </item>
+    <item id="ART_043" level="A1">
+      <sentence>She is ___ tallest girl in our class.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Перед превосходной степенью прилагательных всегда ставится the.</explanation>
+    </item>
+    <item id="ART_044" level="A1">
+      <sentence>I bought a shirt and a tie. ___ shirt is blue.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Повторное упоминание предмета, который уже был назван ранее.</explanation>
+    </item>
+    <item id="ART_045" level="A2">
+      <sentence>He plays ___ piano very well.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">С названиями музыкальных инструментов после глагола play ставится the.</explanation>
+    </item>
+    <item id="ART_046" level="A2">
+      <sentence>Who is ___ president of France?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Единственная в своём роде должность в конкретной стране.</explanation>
+    </item>
+    <item id="ART_047" level="A1">
+      <sentence>We went to ___ cinema yesterday evening.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение go to the cinema / the theater.</explanation>
+    </item>
+    <item id="ART_048" level="A1">
+      <sentence>Can you pass me ___ salt, please?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретная солонка, стоящая на столе перед собеседниками.</explanation>
+    </item>
+    <item id="ART_049" level="A2">
+      <sentence>This is ___ first time I have ever been to Rome.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Перед порядковыми числительными (first, second, third) ставится the.</explanation>
+    </item>
+    <item id="ART_050" level="B2">
+      <sentence>___ rich should help the poor.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Субстантивированное прилагательное (the + прил.) для обозначения группы людей.</explanation>
+    </item>
+    <item id="ART_051" level="A2">
+      <sentence>Turn left at ___ traffic lights.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный светофор на маршруте, понятный из контекста.</explanation>
+    </item>
+    <item id="ART_052" level="A2">
+      <sentence>She is reading ___ book I gave her for her birthday.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Существительное конкретизировано придаточным определительным (I gave her).</explanation>
+    </item>
+    <item id="ART_053" level="A1">
+      <sentence>What is ___ capital of Australia?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">У каждой страны одна столица (уникальный объект).</explanation>
+    </item>
+    <item id="ART_054" level="A2">
+      <sentence>___ weather was awful during our vacation.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Имеется в виду конкретная погода во время отпуска.</explanation>
+    </item>
+    <item id="ART_055" level="A2">
+      <sentence>He listens to ___ radio every morning while driving.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение listen to the radio (в отличие от watch TV).</explanation>
+    </item>
+    <item id="ART_056" level="A2">
+      <sentence>___ Earth revolves around the Sun.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальный космический объект (when used with 'the' in general contexts).</explanation>
+    </item>
+    <item id="ART_057" level="A1">
+      <sentence>She lives on ___ fifth floor of this building.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Порядковое числительное (fifth) требует артикля the.</explanation>
+    </item>
+    <item id="ART_058" level="B1">
+      <sentence>I met ___ Browns at the airport yesterday.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Фамилия во множественном числе с артиклем the обозначает всю семью.</explanation>
+    </item>
+    <item id="ART_059" level="A1">
+      <sentence>He is ___ best friend I have ever had.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Превосходная степень прилагательного (best).</explanation>
+    </item>
+    <item id="ART_060" level="A1">
+      <sentence>Could you turn off ___ light before leaving?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный свет в комнате.</explanation>
+    </item>
+    <item id="ART_061" level="A2">
+      <sentence>___ internet has changed the way we communicate.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальная глобальная сеть (the internet).</explanation>
+    </item>
+    <item id="ART_062" level="A2">
+      <sentence>She is at ___ dentist's right now.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретное место/учреждение, куда человек пошёл по делу (at the dentist's/doctor's).</explanation>
+    </item>
+    <item id="ART_063" level="B2">
+      <sentence>___ tiger is an endangered species.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">The + сущ. в ед. ч. для обозначения целого биологического вида.</explanation>
+    </item>
+    <item id="ART_064" level="A1">
+      <sentence>We arrived at ___ station ten minutes early.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный вокзал/станция, с которой отправляется поезд.</explanation>
+    </item>
+    <item id="ART_065" level="A2">
+      <sentence>Do you remember ___ name of that restaurant?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретное название конкретного ресторана (определяется конструкцией с of).</explanation>
+    </item>
+    <item id="ART_066" level="B1">
+      <sentence>___ more you practice, the better you become.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конструкция двойного сравнения (The + сравн. степень..., the + сравн. степень...).</explanation>
+    </item>
+    <item id="ART_067" level="B2">
+      <sentence>He was shot in ___ leg during the battle.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В конструкциях с частями тела после предлога (in the leg, on the shoulder) используется the.</explanation>
+    </item>
+    <item id="ART_068" level="A1">
+      <sentence>She works in ___ city center.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">У каждой местности свой центр (the city center).</explanation>
+    </item>
+    <item id="ART_069" level="A2">
+      <sentence>I love looking at ___ stars at night.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Звёзды на ночном небе (конкретная совокупность видимых объектов).</explanation>
+    </item>
+    <item id="ART_070" level="B1">
+      <sentence>___ telephone was invented by Alexander Graham Bell.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">The + сущ. в ед. ч. для обозначения изобретения как класса.</explanation>
+    </item>
+    <item id="ART_071" level="A2">
+      <sentence>We stayed at ___ same hotel as last year.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Слово same всегда употребляется с артиклем the (the same).</explanation>
+    </item>
+    <item id="ART_072" level="A2">
+      <sentence>He is in ___ middle of an important meeting.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in the middle of.</explanation>
+    </item>
+    <item id="ART_073" level="A2">
+      <sentence>___ police are investigating the robbery.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Существительное police всегда употребляется с артиклем the и глаголом во мн. ч.</explanation>
+    </item>
+    <item id="ART_074" level="A1">
+      <sentence>She looked out of ___ window and saw it was snowing.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретное окно в комнате.</explanation>
+    </item>
+    <item id="ART_075" level="A2">
+      <sentence>That is ___ most interesting movie I’ve seen this year.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Превосходная степень многосложного прилагательного (the most interesting).</explanation>
+    </item>
+    <item id="ART_076" level="A1">
+      <sentence>He usually goes jogging in ___ morning.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in the morning / afternoon / evening.</explanation>
+    </item>
+    <item id="ART_077" level="B1">
+      <sentence>___ environment must be protected for future generations.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальное понятие «окружающая среда» (the environment).</explanation>
+    </item>
+    <item id="ART_078" level="A1">
+      <sentence>Can you tell me ___ time, please?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение tell the time / what's the time.</explanation>
+    </item>
+    <item id="ART_079" level="A1">
+      <sentence>She took ___ dog for a walk.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Речь идёт о домашней собаке семьи.</explanation>
+    </item>
+    <item id="ART_080" level="A2">
+      <sentence>___ end of the film was completely unexpected.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный финал конкретного фильма (определяется через of).</explanation>
+    </item>
+  </category>
+  <category name="Zero Article (-)">
+    <item id="ART_081" level="A2">
+      <sentence>___ love is more important than money.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Абстрактные неисчисляемые существительные в общем смысле употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_082" level="A1">
+      <sentence>She speaks ___ Spanish and French fluently.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия языков без слова language употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_083" level="A1">
+      <sentence>We usually have ___ breakfast at 8 a.m.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия приёмов пищи (breakfast, lunch, dinner) без определений пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_084" level="A1">
+      <sentence>___ cats are very independent animals.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Исчисляемые существительные во множественном числе в общем смысле пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_085" level="A1">
+      <sentence>He goes to ___ work by bus every day.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение go to work / be at work без артикля.</explanation>
+    </item>
+    <item id="ART_086" level="A1">
+      <sentence>I don't drink ___ coffee in the evening.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Неисчисляемое существительное в общем смысле (кофе вообще).</explanation>
+    </item>
+    <item id="ART_087" level="A1">
+      <sentence>They play ___ tennis every Sunday morning.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия видов спорта и игр после глагола play пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_088" level="A2">
+      <sentence>___ life can be difficult sometimes.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Абстрактное понятие «жизнь вообще» не требует артикля.</explanation>
+    </item>
+    <item id="ART_089" level="A1">
+      <sentence>My birthday is in ___ October.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия месяцев и дней недели употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_090" level="A1">
+      <sentence>Children go to ___ school at the age of six or seven.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">School как социальный институт (учёба) употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_091" level="A2">
+      <sentence>___ water boils at 100 degrees Celsius.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Вещество в общем смысле (научный факт) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_092" level="B1">
+      <sentence>He is in ___ hospital after a serious car accident.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">В британском английском be in hospital (на лечении) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_093" level="A1">
+      <sentence>She went to ___ bed early because she was exhausted.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение go to bed / be in bed (спать) без артикля.</explanation>
+    </item>
+    <item id="ART_094" level="A1">
+      <sentence>___ history is my favorite subject at university.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия учебных предметов и наук пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_095" level="A1">
+      <sentence>We traveled to Berlin by ___ train.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">После предлога by с названиями видов транспорта (by train, by car, by plane) артикль не ставится.</explanation>
+    </item>
+    <item id="ART_096" level="A2">
+      <sentence>___ happiness cannot be bought.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Абстрактное существительное в общем смысле.</explanation>
+    </item>
+    <item id="ART_097" level="A1">
+      <sentence>Do you like ___ chocolate?</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Неисчисляемое существительное в общем значении.</explanation>
+    </item>
+    <item id="ART_098" level="A1">
+      <sentence>They got married in ___ 2018.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Перед годами артикль не ставится.</explanation>
+    </item>
+    <item id="ART_099" level="A2">
+      <sentence>___ Mount Everest is the highest peak on Earth.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Перед названиями отдельных горных вершин с словом Mount артикль не ставится.</explanation>
+    </item>
+    <item id="ART_100" level="B1">
+      <sentence>He was sent to ___ prison for five years.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Prison как учреждение для отбывания наказания пишется без артикля.</explanation>
+    </item>
+    <item id="ART_101" level="A1">
+      <sentence>I hate getting up early on ___ Mondays.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Дни недели употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_102" level="A2">
+      <sentence>___ gold is a precious metal.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия металлов и веществ в общем смысле пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_103" level="A2">
+      <sentence>She studied ___ mathematics at Oxford.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название научной дисциплины.</explanation>
+    </item>
+    <item id="ART_104" level="B1">
+      <sentence>Let's meet at ___ noon outside the library.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивые выражения времени суток без артикля: at noon, at midnight, at night.</explanation>
+    </item>
+    <item id="ART_105" level="A1">
+      <sentence>___ people need oxygen to survive.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Существительное во множественном числе в общем смысле.</explanation>
+    </item>
+    <item id="ART_106" level="A2">
+      <sentence>He left ___ home when he was eighteen.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Слово home без определений (leave home, go home, at home) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_107" level="A1">
+      <sentence>___ sugar is bad for your teeth.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Неисчисляемое вещество в общем смысле.</explanation>
+    </item>
+    <item id="ART_108" level="A1">
+      <sentence>We had ___ dinner at a lovely Italian restaurant.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Приём пищи без описательного прилагательного перед ним.</explanation>
+    </item>
+    <item id="ART_109" level="A2">
+      <sentence>___ time flies when you are having fun.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Абстрактное понятие «время вообще».</explanation>
+    </item>
+    <item id="ART_110" level="A1">
+      <sentence>She is afraid of ___ spiders.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Существительное во мн. ч. в общем смысле (пауки вообще).</explanation>
+    </item>
+    <item id="ART_111" level="B1">
+      <sentence>He goes to ___ church every Sunday.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Посещение церкви для службы (как целевого учреждения) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_112" level="A2">
+      <sentence>___ air in the mountains is fresh and clean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Здесь воздух конкретизирован местом (in the mountains), поэтому нужен артикль the.</explanation>
+    </item>
+    <item id="ART_113" level="A1">
+      <sentence>I usually watch ___ television after dinner.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение watch television / watch TV без артикля.</explanation>
+    </item>
+    <item id="ART_114" level="A1">
+      <sentence>___ music helps me relax after a stressful day.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Неисчисляемое существительное в общем смысле.</explanation>
+    </item>
+    <item id="ART_115" level="A2">
+      <sentence>They arrived at ___ midnight.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение at midnight.</explanation>
+    </item>
+    <item id="ART_116" level="A2">
+      <sentence>___ friendship is built on trust.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Абстрактное понятие в общем смысле.</explanation>
+    </item>
+    <item id="ART_117" level="A1">
+      <sentence>He speaks ___ German with a slight accent.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название языка.</explanation>
+    </item>
+    <item id="ART_118" level="A2">
+      <sentence>___ milk in the fridge has gone sour.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретное молоко (в холодильнике), поэтому ставится the.</explanation>
+    </item>
+    <item id="ART_119" level="B1">
+      <sentence>She went to ___ university to study biology.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Учёба в университете как процесс/институт (в брит. англ. без артикля).</explanation>
+    </item>
+    <item id="ART_120" level="A1">
+      <sentence>___ apples are rich in vitamins.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Существительное во мн. ч. в общем смысле.</explanation>
+    </item>
+  </category>
+  <category name="General Geography &amp; Fixed Expressions">
+    <item id="ART_121" level="A2">
+      <sentence>___ Nile is the longest river in Africa.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_122" level="A1">
+      <sentence>We spent our summer holidays in ___ Spain.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия большинства стран в ед. ч. пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_123" level="A1">
+      <sentence>He moved to ___ United States five years ago.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран, содержащие слова States, Kingdom, Republic, Federation, пишутся с the.</explanation>
+    </item>
+    <item id="ART_124" level="A2">
+      <sentence>___ Alps are popular for skiing in winter.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия горных цепей и хребтов употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_125" level="B1">
+      <sentence>___ Lake Baikal is the deepest freshwater lake in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Если перед названием озера стоит слово Lake, артикль не ставится.</explanation>
+    </item>
+    <item id="ART_126" level="A2">
+      <sentence>She flew across ___ Atlantic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов, морей и проливов пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_127" level="A1">
+      <sentence>___ Tokyo is one of the largest cities in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия городов пишутся без артикля (исключение: The Hague).</explanation>
+    </item>
+    <item id="ART_128" level="B1">
+      <sentence>Have you ever visited ___ Netherlands?</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран во множественном числе (the Netherlands, the Philippines) пишутся с the.</explanation>
+    </item>
+    <item id="ART_129" level="A2">
+      <sentence>___ Sahara is the largest hot desert in the world.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия пустынь употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_130" level="A2">
+      <sentence>They live on ___ Oxford Street in London.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия улиц, площадей и парков обычно пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_131" level="A2">
+      <sentence>We visited ___ British Museum during our trip.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия музеев, галерей и театров употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_132" level="B1">
+      <sentence>___ Madagascar is an island nation off the coast of Africa.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия одиночных островов пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_133" level="B1">
+      <sentence>___ Bahamas are a popular tourist destination.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия групп островов (архипелагов) употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_134" level="A1">
+      <sentence>He lives in ___ United Kingdom.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В названии страны есть слово Kingdom, поэтому нужен артикль the.</explanation>
+    </item>
+    <item id="ART_135" level="A2">
+      <sentence>___ Black Sea is bordered by six countries.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия морей всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_136" level="A1">
+      <sentence>___ Asia is the largest continent on Earth.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия континентов употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_137" level="B1">
+      <sentence>We walked across ___ Tower Bridge.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия многих мостов (Tower Bridge, London Bridge) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_138" level="A2">
+      <sentence>___ Eiffel Tower is located in Paris.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия знаменитых сооружений и памятников обычно пишутся с the.</explanation>
+    </item>
+    <item id="ART_139" level="B1">
+      <sentence>She comes from ___ Philippines.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Страна-архипелаг (множественное число) — пишется с the.</explanation>
+    </item>
+    <item id="ART_140" level="B2">
+      <sentence>___ Suez Canal connects the Mediterranean Sea to the Red Sea.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия каналов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_141" level="B1">
+      <sentence>He stayed at ___ Ritz Hotel in London.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия отелей употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_142" level="A2">
+      <sentence>___ Antarctica is covered in ice.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия континентов пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_143" level="B1">
+      <sentence>They went hiking in ___ Rocky Mountains.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная цепь — используется артикль the.</explanation>
+    </item>
+    <item id="ART_144" level="C1">
+      <sentence>___ Hague is a city in the western Netherlands.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исключение среди городов: Гаага всегда пишется с артиклем The (The Hague).</explanation>
+    </item>
+    <item id="ART_145" level="B1">
+      <sentence>We sailed down ___ Thames on a sightseeing boat.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Темза) требует артикля the.</explanation>
+    </item>
+    <item id="ART_146" level="B1">
+      <sentence>___ Sicily is the largest island in the Mediterranean Sea.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Сицилия) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_147" level="B2">
+      <sentence>He works for ___ Times newspaper.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия газет на английском языке обычно пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_148" level="A2">
+      <sentence>___ Everest was first climbed in 1953.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельная горная вершина пишется без артикля.</explanation>
+    </item>
+    <item id="ART_149" level="B1">
+      <sentence>We visited ___ Kremlin when we were in Moscow.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные исторические комплексы и крепости пишутся с the.</explanation>
+    </item>
+    <item id="ART_150" level="B1">
+      <sentence>___ Lake Victoria is located in East Africa.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Наличие слова Lake перед названием отменяет артикль.</explanation>
+    </item>
+    <item id="ART_151" level="B2">
+      <sentence>___ Great Lakes are located in North America.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Группа озёр во множественном числе (the Great Lakes) пишется с the.</explanation>
+    </item>
+    <item id="ART_152" level="A1">
+      <sentence>She loves traveling around ___ Europe.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название континента без артикля.</explanation>
+    </item>
+    <item id="ART_153" level="B2">
+      <sentence>___ Panama Canal is a key waterway for international trade.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название канала требует артикля the.</explanation>
+    </item>
+    <item id="ART_154" level="B1">
+      <sentence>They live in ___ Middle East.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия регионов мира (the Middle East, the Far East) пишутся с the.</explanation>
+    </item>
+    <item id="ART_155" level="A2">
+      <sentence>___ Central Park is in the heart of New York City.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия парков пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_156" level="B1">
+      <sentence>He studied at ___ University of Cambridge.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Если в названии университета есть предлог of (the University of...), ставится the.</explanation>
+    </item>
+    <item id="ART_157" level="B1">
+      <sentence>She graduated from ___ Harvard University.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Если название университета начинается с имени собственного без of, артикль не ставится.</explanation>
+    </item>
+    <item id="ART_158" level="A2">
+      <sentence>___ Louvre is the world's largest art museum.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название музея требует артикля the.</explanation>
+    </item>
+    <item id="ART_159" level="B1">
+      <sentence>___ Republic of Ireland is a member of the EU.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Наличие слова Republic в названии страны требует артикля the.</explanation>
+    </item>
+    <item id="ART_160" level="B1">
+      <sentence>We took a boat trip on ___ Danube.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Дунай) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_161" level="B1">
+      <sentence>In ___ conclusion, I would like to thank everyone for coming.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое вводное выражение in conclusion без артикля.</explanation>
+    </item>
+    <item id="ART_162" level="A2">
+      <sentence>He arrived just in ___ time to catch the train.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in time (вовремя, с запасом времени) без артикля.</explanation>
+    </item>
+    <item id="ART_163" level="A2">
+      <sentence>We arrived at the airport on ___ time.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение on time (точно по расписанию) без артикля.</explanation>
+    </item>
+    <item id="ART_164" level="B1">
+      <sentence>She learned the poem by ___ heart.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение learn by heart (наизусть) без артикля.</explanation>
+    </item>
+    <item id="ART_165" level="A2">
+      <sentence>I broke your favorite mug by ___ mistake.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение by mistake (по ошибке) без артикля.</explanation>
+    </item>
+    <item id="ART_166" level="A2">
+      <sentence>He is on ___ holiday in Greece this week.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение on holiday / on vacation без артикля.</explanation>
+    </item>
+    <item id="ART_167" level="B2">
+      <sentence>Could you speak in ___ brief, please?</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in brief (вкратце) без артикля.</explanation>
+    </item>
+    <item id="ART_168" level="B1">
+      <sentence>They walked hand in ___ hand along the beach.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Парные существительные с предлогом (hand in hand, face to face) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_169" level="A2">
+      <sentence>___ day after tomorrow is my sister's wedding.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение the day after tomorrow.</explanation>
+    </item>
+    <item id="ART_170" level="A2">
+      <sentence>He was driving at 80 miles ___ hour.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В значении «в час» используется a/an; hour начинается с гласного звука.</explanation>
+    </item>
+    <item id="ART_171" level="A2">
+      <sentence>She caught ___ cold after walking in the rain.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение catch a cold (простудиться).</explanation>
+    </item>
+    <item id="ART_172" level="B1">
+      <sentence>Don't worry, we are all in ___ same boat.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Идиома in the same boat (в одной лодке / в одинаковом положении).</explanation>
+    </item>
+    <item id="ART_173" level="B2">
+      <sentence>It is out of ___ question—we cannot afford it.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение out of the question (об этом не может быть и речи).</explanation>
+    </item>
+    <item id="ART_174" level="B1">
+      <sentence>He did it on ___ purpose to make me angry.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение on purpose (нарочно) без артикля.</explanation>
+    </item>
+    <item id="ART_175" level="B2">
+      <sentence>On ___ whole, the conference was a great success.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение on the whole (в целом).</explanation>
+    </item>
+    <item id="ART_176" level="B2">
+      <sentence>She is in ___ charge of the marketing department.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in charge of (отвечать за что-либо) без артикля.</explanation>
+    </item>
+    <item id="ART_177" level="A2">
+      <sentence>We stayed at home because of ___ rain.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный дождь, который шёл в тот момент.</explanation>
+    </item>
+    <item id="ART_178" level="A2">
+      <sentence>He is telling ___ truth, I believe him.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение tell the truth (всегда с the).</explanation>
+    </item>
+    <item id="ART_179" level="A2">
+      <sentence>Never tell ___ lie to your friends.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение tell a lie (всегда с артиклем a).</explanation>
+    </item>
+    <item id="ART_180" level="B2">
+      <sentence>They are at ___ war with their neighboring country.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение at war / at peace без артикля.</explanation>
+    </item>
+    <item id="ART_181" level="A1">
+      <sentence>She goes to the gym twice ___ week.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В значении «дважды в неделю» используется a/an (twice a week).</explanation>
+    </item>
+    <item id="ART_182" level="B1">
+      <sentence>I met him by ___ chance at the supermarket.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение by chance (случайно) без артикля.</explanation>
+    </item>
+    <item id="ART_183" level="B2">
+      <sentence>___ more, the merrier!</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивая поговорка The more, the merrier (Чем больше, тем веселее).</explanation>
+    </item>
+    <item id="ART_184" level="B2">
+      <sentence>He is in ___ danger of losing his job.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение in danger of без артикля.</explanation>
+    </item>
+    <item id="ART_185" level="B1">
+      <sentence>Please keep ___ eye on my suitcase while I buy a ticket.</sentence>
+      <answer>an</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="true">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Идиома keep an eye on (присмотреть за чем-либо).</explanation>
+    </item>
+    <item id="ART_186" level="B2">
+      <sentence>___ public has a right to know what happened.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Собирательное существительное the public (общественность) употребляется с the.</explanation>
+    </item>
+    <item id="ART_187" level="B2">
+      <sentence>We traveled across the country from ___ coast to coast.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Парная конструкция from coast to coast без артикля.</explanation>
+    </item>
+    <item id="ART_188" level="B2">
+      <sentence>She has ___ good knowledge of Italian.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Если перед неисчисляемым knowledge стоит описательное прилагательное, ставится a (a good knowledge).</explanation>
+    </item>
+    <item id="ART_189" level="A2">
+      <sentence>What ___ pity that you can't come to the party!</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое восклицание What a pity!</explanation>
+    </item>
+    <item id="ART_190" level="A2">
+      <sentence>He is on ___ diet and avoids sweets.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение be on a diet / go on a diet.</explanation>
+    </item>
+    <item id="ART_191" level="B1">
+      <sentence>They are traveling by ___ sea to Sweden.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Способ передвижения с предлогом by (by sea, by air, by land) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_192" level="A2">
+      <sentence>We spent the whole afternoon at ___ seaside.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение at the seaside (на побережье).</explanation>
+    </item>
+    <item id="ART_193" level="B2">
+      <sentence>___ rich and famous often stay on this island.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Субстантивированные прилагательные во множественном значении (the rich and famous).</explanation>
+    </item>
+    <item id="ART_194" level="B2">
+      <sentence>He was elected ___ captain of the football team.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">После глаголов назначения/избрания (elect, appoint, make) перед уникальной должностью артикль опускается.</explanation>
+    </item>
+    <item id="ART_195" level="B1">
+      <sentence>She took ___ deep breath and jumped into the pool.</sentence>
+      <answer>a</answer>
+      <options>
+        <option isCorrect="true">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение take a deep breath.</explanation>
+    </item>
+    <item id="ART_196" level="A2">
+      <sentence>In ___ fact, I completely agree with your proposal.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Вводное выражение in fact (на самом деле) без артикля.</explanation>
+    </item>
+    <item id="ART_197" level="B1">
+      <sentence>He has been in ___ prison since last year.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Нахождение в заключении (без артикля).</explanation>
+    </item>
+    <item id="ART_198" level="B2">
+      <sentence>His mother went to ___ prison to visit him.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Посещение тюрьмы как конкретного здания (не в качестве заключённого) требует артикля the.</explanation>
+    </item>
+    <item id="ART_199" level="A2">
+      <sentence>___ weather forecast says it will snow tomorrow.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Конкретный прогноз погоды (the weather forecast).</explanation>
+    </item>
+    <item id="ART_200" level="B1">
+      <sentence>It was ___ love at first sight.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Устойчивое выражение love at first sight без артикля.</explanation>
+    </item>
+  </category>
+  <category name="Mountains, Rivers, Lakes &amp; Famous Places">
+    <item id="ART_201" level="B1">
+      <sentence>___ Mount Kilimanjaro is the highest free-standing mountain in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельная горная вершина со словом Mount пишется без артикля.</explanation>
+    </item>
+    <item id="ART_202" level="A2">
+      <sentence>They spent two weeks skiing in ___ Swiss Alps.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия горных цепей и хребтов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_203" level="B1">
+      <sentence>___ Andes stretch along the western edge of South America.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная цепь (Анды) употребляется с артиклем the.</explanation>
+    </item>
+    <item id="ART_204" level="A2">
+      <sentence>___ Mount Fuji is an active volcano in Japan.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночная горная вершина (Фудзияма) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_205" level="B1">
+      <sentence>We crossed ___ Pyrenees on our way from France to Spain.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия горных систем (Пиренеи) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_206" level="C1">
+      <sentence>___ Matterhorn is one of the most famous peaks in Europe.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исключение среди одиночных вершин: Маттерхорн традиционно пишется с артиклем the (The Matterhorn).</explanation>
+    </item>
+    <item id="ART_207" level="B1">
+      <sentence>He dreams of climbing ___ Mont Blanc one day.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельная вершина Монблан употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_208" level="B1">
+      <sentence>___ Himalayas separate the plains of the Indian subcontinent from the Tibetan Plateau.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная система (Гималаи) всегда пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_209" level="B1">
+      <sentence>___ Mount Elbrus is the highest peak in Europe.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельная горная вершина (Эльбрус) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_210" level="B1">
+      <sentence>Many hikers explore ___ Carpathian Mountains every summer.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горный хребет (Карпаты) требует артикля the.</explanation>
+    </item>
+    <item id="ART_211" level="B2">
+      <sentence>___ Ben Nevis is the highest mountain in the British Isles.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночная вершина в Шотландии пишется без артикля.</explanation>
+    </item>
+    <item id="ART_212" level="B1">
+      <sentence>___ Ural Mountains form a natural boundary between Europe and Asia.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная цепь (Уральские горы) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_213" level="B1">
+      <sentence>___ Mount Vesuvius is famous for the eruption that destroyed Pompeii.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельный вулкан/вершина (Везувий) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_214" level="B2">
+      <sentence>We drove through ___ Appalachian Mountains during autumn.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная система (Аппалачи) требует артикля the.</explanation>
+    </item>
+    <item id="ART_215" level="B2">
+      <sentence>___ K2 is the second-highest mountain on Earth.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельная горная вершина (Чогори / К2) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_216" level="B1">
+      <sentence>___ Caucasus Mountains lie between the Black Sea and the Caspian Sea.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горная система (Кавказские горы) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_217" level="B1">
+      <sentence>___ Mount Etna on the east coast of Sicily erupts frequently.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Отдельный вулкан (Этна) употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_218" level="B2">
+      <sentence>They went trekking in ___ Atlas Mountains in Morocco.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горный хребет (Атласские горы) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_219" level="B2">
+      <sentence>___ Denali is the highest mountain peak in North America.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночная вершина (Денали) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_220" level="B2">
+      <sentence>___ Dolomites in northern Italy are famous for their dramatic cliffs.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Горный массив во множественном числе (Доломитовые Альпы) пишется с the.</explanation>
+    </item>
+    <item id="ART_221" level="A2">
+      <sentence>___ Amazon is the largest river by discharge volume of water in the world.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_222" level="A2">
+      <sentence>___ Volga is the longest river in Europe.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_223" level="A2">
+      <sentence>Paris is divided into two parts by ___ River Seine.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек (в том числе со словом River) употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_224" level="B1">
+      <sentence>___ Mississippi flows south into the Gulf of Mexico.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_225" level="B1">
+      <sentence>We took a luxury cruise along ___ Rhine.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Рейн) требует артикля the.</explanation>
+    </item>
+    <item id="ART_226" level="B1">
+      <sentence>___ Yangtze is the longest river in Asia.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Янцзы) употребляется с артиклем the.</explanation>
+    </item>
+    <item id="ART_227" level="B1">
+      <sentence>___ Ganges is considered a sacred river in Hinduism.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Ганг) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_228" level="A2">
+      <sentence>London was built along the banks of ___ Thames.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Темза) употребляется с артиклем the.</explanation>
+    </item>
+    <item id="ART_229" level="B1">
+      <sentence>___ Colorado River carved out the Grand Canyon over millions of years.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия рек (включая конструкцию с River) пишутся с the.</explanation>
+    </item>
+    <item id="ART_230" level="B2">
+      <sentence>___ Mekong flows through six countries in Southeast Asia.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Меконг) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_231" level="B1">
+      <sentence>___ Jordan River flows into the Dead Sea.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки требует артикля the.</explanation>
+    </item>
+    <item id="ART_232" level="B1">
+      <sentence>___ Missouri is the longest river in North America.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Миссури) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_233" level="B2">
+      <sentence>___ Euphrates and the Tigris are historically significant rivers.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия обеих рек пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_234" level="B2">
+      <sentence>They went kayaking on ___ Zambezi River.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название реки (Замбези) требует артикля the.</explanation>
+    </item>
+    <item id="ART_235" level="C1">
+      <sentence>___ Kiel Canal links the North Sea to the Baltic Sea.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия каналов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_236" level="B2">
+      <sentence>___ Grand Canal in Venice is lined with Renaissance palaces.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия каналов употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_237" level="B1">
+      <sentence>___ English Channel separates southern England from northern France.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия проливов и каналов пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_238" level="B2">
+      <sentence>___ Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия проливов употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_239" level="B2">
+      <sentence>___ Bosphorus divides Istanbul between Europe and Asia.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия проливов (Босфор) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_240" level="C1">
+      <sentence>___ Erie Canal played a vital role in the development of New York.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название канала требует артикля the.</explanation>
+    </item>
+    <item id="ART_241" level="B1">
+      <sentence>___ Lake Superior is the largest of the Great Lakes by surface area.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Если перед названием озера стоит слово Lake, артикль не ставится.</explanation>
+    </item>
+    <item id="ART_242" level="B1">
+      <sentence>We rented a wooden cabin near ___ Lake Como in Italy.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Наличие слова Lake перед названием озера отменяет артикль.</explanation>
+    </item>
+    <item id="ART_243" level="B1">
+      <sentence>___ Loch Ness is a large freshwater lake in the Scottish Highlands.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Шотландское слово Loch (= Lake) перед названием отменяет артикль.</explanation>
+    </item>
+    <item id="ART_244" level="B1">
+      <sentence>___ Dead Sea is actually a hypersaline lake.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия морей (даже если географически это озеро) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_245" level="B2">
+      <sentence>___ Lake Tanganyika is the second-oldest freshwater lake in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Слово Lake перед названием означает нулевой артикль.</explanation>
+    </item>
+    <item id="ART_246" level="B1">
+      <sentence>___ Caspian Sea is the world's largest inland body of water.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия со словом Sea всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_247" level="B1">
+      <sentence>Have you ever visited ___ Lake Geneva in Switzerland?</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Слово Lake + имя собственное употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_248" level="B2">
+      <sentence>___ Ontario is one of the five Great Lakes of North America.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия одиночных озёр (даже без слова Lake) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_249" level="B2">
+      <sentence>___ Lake Titicaca is located high in the Andes.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Слово Lake перед названием отменяет артикль.</explanation>
+    </item>
+    <item id="ART_250" level="B2">
+      <sentence>___ Aral Sea has shrunk dramatically since the 1960s.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия со словом Sea пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_251" level="B1">
+      <sentence>___ Niagara Falls is located on the border between Canada and the USA.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия водопадов (Niagara Falls, Victoria Falls) обычно пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_252" level="B1">
+      <sentence>We were amazed by the power of ___ Victoria Falls.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название водопада употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_253" level="B2">
+      <sentence>___ Angel Falls in Venezuela is the world's highest uninterrupted waterfall.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название водопада пишется без артикля.</explanation>
+    </item>
+    <item id="ART_254" level="B1">
+      <sentence>___ Baikal is famous for its crystal-clear water and unique wildlife.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночное озеро (даже без слова Lake) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_255" level="A2">
+      <sentence>___ Mediterranean Sea is almost completely enclosed by land.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия морей всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_256" level="B1">
+      <sentence>___ Red Sea is renowned for its spectacular coral reefs.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название моря требует артикля the.</explanation>
+    </item>
+    <item id="ART_257" level="B1">
+      <sentence>___ Baltic Sea is bordered by nine European countries.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Название моря пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_258" level="B1">
+      <sentence>___ Gulf of Mexico is an ocean basin largely surrounded by North America.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия заливов со словом Gulf (the Gulf of...) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_259" level="B2">
+      <sentence>___ Hudson Bay is a large body of saltwater in northeastern Canada.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия заливов со словом Bay без предлога of обычно пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_260" level="B2">
+      <sentence>___ Bay of Bengal is the northeastern part of the Indian Ocean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Если в названии залива есть предлог of (the Bay of...), используется артикль the.</explanation>
+    </item>
+    <item id="ART_261" level="A2">
+      <sentence>___ Colosseum in Rome could hold up to 80,000 spectators.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Знаменитые исторические сооружения и амфитеатры пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_262" level="A2">
+      <sentence>We took a selfie in front of ___ Taj Mahal at sunrise.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные архитектурные памятники (the Taj Mahal) употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_263" level="A2">
+      <sentence>___ Great Wall of China is visible from low Earth orbit under specific conditions.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Знаменитые архитектурные сооружения пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_264" level="A2">
+      <sentence>___ Statue of Liberty was a gift from France to the United States.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия памятников и статуй употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_265" level="B1">
+      <sentence>___ Buckingham Palace is the official London residence of the UK's sovereigns.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия дворцов и замков, начинающиеся с имени собственного (Buckingham Palace, Windsor Castle), пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_266" level="A2">
+      <sentence>___ White House is located at 1600 Pennsylvania Avenue.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные правительственные резиденции с описательным названием пишутся с the.</explanation>
+    </item>
+    <item id="ART_267" level="B1">
+      <sentence>___ Stonehenge is a prehistoric monument in Wiltshire, England.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Исключение среди памятников: Стоунхендж употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_268" level="B1">
+      <sentence>___ Acropolis of Athens is an ancient citadel located on a rocky outcrop.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные исторические комплексы пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_269" level="B1">
+      <sentence>We climbed to the top of ___ Empire State Building.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия небоскрёбов и известных зданий пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_270" level="B1">
+      <sentence>___ Big Ben is actually the nickname for the Great Bell of the clock.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название Биг-Бен (имя собственное) употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_271" level="B1">
+      <sentence>___ Sydney Opera House is a masterpiece of 20th-century architecture.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия театров и оперных домов пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_272" level="B2">
+      <sentence>___ Westminster Abbey has been the coronation church since 1066.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия аббатств и соборов с именем собственным (Westminster Abbey, St Paul's Cathedral) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_273" level="A2">
+      <sentence>___ Pyramids of Giza are the oldest of the Seven Wonders of the Ancient World.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия знаменитых сооружений во множественном числе пишутся с the.</explanation>
+    </item>
+    <item id="ART_274" level="B1">
+      <sentence>___ Times Square is brightly illuminated by billboards and advertisements.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия площадей (Times Square, Red Square, Trafalgar Square) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_275" level="B1">
+      <sentence>We attended a ballet performance at ___ Bolshoi Theatre.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия театров всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_276" level="B1">
+      <sentence>___ Golden Gate Bridge spans the Golden Gate strait in San Francisco.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исключение среди мостов: мост Золотые Ворота пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_277" level="B1">
+      <sentence>___ Machu Picchu is a 15th-century Inca citadel in Peru.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Древние города-памятники (Machu Picchu, Pompeii) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_278" level="B1">
+      <sentence>___ Hermitage Museum in Saint Petersburg houses over three million items.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия музеев употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_279" level="A2">
+      <sentence>___ Red Square is located right next to the Kremlin.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия площадей пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_280" level="B1">
+      <sentence>___ Burj Khalifa in Dubai is currently the tallest structure in the world.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия небоскрёбов обычно употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_281" level="B2">
+      <sentence>___ Parthenon is a former temple on the Athenian Acropolis.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Античные храмы и памятники пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_282" level="B1">
+      <sentence>___ Heathrow Airport is one of the busiest airports in Europe.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия аэропортов и вокзалов с именем собственным пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_283" level="B2">
+      <sentence>___ Sistine Chapel is famous for Michelangelo's ceiling frescoes.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные часовни и залы с описательным названием пишутся с the.</explanation>
+    </item>
+    <item id="ART_284" level="A2">
+      <sentence>___ Hyde Park is the largest of four Royal Parks in central London.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия парков пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_285" level="B2">
+      <sentence>___ Prado Museum in Madrid features an unmatched collection of Spanish art.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия музеев пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_286" level="B1">
+      <sentence>___ Leaning Tower of Pisa is known worldwide for its unintended tilt.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные башни с предлогом of (the Leaning Tower of Pisa) пишутся с the.</explanation>
+    </item>
+    <item id="ART_287" level="B2">
+      <sentence>___ Palace of Versailles was the principal royal residence of France.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Если в названии дворца есть предлог of (the Palace of...), используется артикль the.</explanation>
+    </item>
+    <item id="ART_288" level="B1">
+      <sentence>___ Grand Canyon in Arizona is a steep-sided canyon carved by the Colorado River.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Уникальные природные каньоны и ущелья пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_289" level="B1">
+      <sentence>___ Windsor Castle is the oldest and largest occupied castle in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия замков с именем собственным (Windsor Castle, Edinburgh Castle) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_290" level="B1">
+      <sentence>___ National Gallery in London houses a rich collection of Western European paintings.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия художественных галерей пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_291" level="B2">
+      <sentence>___ Brandenburg Gate is an 18th-century neoclassical monument in Berlin.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Знаменитые ворота и монументы пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_292" level="B2">
+      <sentence>___ Piccadilly Circus is a famous road junction and public space in London.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия площадей и перекрёстков (Circus, Square) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_293" level="B2">
+      <sentence>___ Petra is a famous archaeological site in Jordan's southwestern desert.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Древний город Петра пишется без артикля.</explanation>
+    </item>
+    <item id="ART_294" level="B2">
+      <sentence>___ Vatican Museums display works from the immense collection amassed by the Popes.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия музеев пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_295" level="A2">
+      <sentence>___ Eiffel Tower was built for the 1889 Exposition Universelle.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Знаменитые башни и монументы (кроме Big Ben) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_296" level="B1">
+      <sentence>___ Waterloo Station is a major central London railway terminus.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия вокзалов и станций пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_297" level="C1">
+      <sentence>___ Alhambra is a palace and fortress complex located in Granada, Spain.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исторические крепости и дворцовые комплексы (the Alhambra, the Kremlin) пишутся с the.</explanation>
+    </item>
+    <item id="ART_298" level="B1">
+      <sentence>___ St Paul's Cathedral is an Anglican cathedral in London.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия соборов и церквей, начинающиеся с имени святого, пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_299" level="B2">
+      <sentence>___ Lincoln Memorial was built to honor the 16th President of the United States.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия мемориалов употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_300" level="B1">
+      <sentence>___ Pompeii was buried under volcanic ash in 79 AD.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название древнего города пишется без артикля.</explanation>
+    </item>
+  </category>
+  <category name="Countries &amp; Islands">
+    <item id="ART_301" level="A1">
+      <sentence>___ France is famous for its cuisine, wine, and fashion.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия стран в единственном числе без слов Republic/Kingdom/States пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_302" level="A1">
+      <sentence>___ United States of America consists of fifty states.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран со словом States всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_303" level="A1">
+      <sentence>We spent two weeks traveling across ___ Japan by bullet train.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="false">the</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_304" level="A1">
+      <sentence>___ United Kingdom includes England, Scotland, Wales, and Northern Ireland.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран со словом Kingdom пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_305" level="B1">
+      <sentence>Amsterdam is the capital city of ___ Netherlands.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран во множественном числе (the Netherlands) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_306" level="A1">
+      <sentence>___ Brazil is the largest country in South America.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_307" level="B1">
+      <sentence>Dubai is the most populous city in ___ United Arab Emirates.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В названии страны есть слово Emirates (множественное число / форма правления), нужен артикль the.</explanation>
+    </item>
+    <item id="ART_308" level="A1">
+      <sentence>___ Canada shares the longest international land border in the world with the US.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_309" level="B1">
+      <sentence>___ Philippines is an archipelagic country consisting of over 7,000 islands.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран во множественном числе / стран-архипелагов пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_310" level="A2">
+      <sentence>___ Switzerland is renowned for its neutrality and alpine scenery.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_311" level="B1">
+      <sentence>___ Czech Republic is located in Central Europe.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран со словом Republic пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_312" level="B2">
+      <sentence>___ Czechia is the official short name for the Czech Republic.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Краткое название страны в единственном числе (Czechia) употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_313" level="A1">
+      <sentence>___ Germany is the largest economy in Europe.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_314" level="B1">
+      <sentence>___ People's Republic of China has a population of over 1.4 billion.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В полном названии страны присутствует слово Republic, поэтому нужен артикль the.</explanation>
+    </item>
+    <item id="ART_315" level="A1">
+      <sentence>___ China is home to the Terracotta Army.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Краткое название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_316" level="A2">
+      <sentence>___ Argentina is famous for tango and Patagonia.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_317" level="B2">
+      <sentence>___ Dominican Republic occupies the eastern two-thirds of the island of Hispaniola.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Наличие слова Republic в названии страны требует артикля the.</explanation>
+    </item>
+    <item id="ART_318" level="A1">
+      <sentence>___ Australia is both a country and a continent.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны и континента употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_319" level="B2">
+      <sentence>___ Democratic Republic of the Congo is rich in natural resources.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В названии страны присутствует слово Republic, поэтому ставится the.</explanation>
+    </item>
+    <item id="ART_320" level="C1">
+      <sentence>___ Gambia is the smallest country within mainland Africa.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исключение: Гамбия (the Gambia) традиционно пишется с артиклем the (по названию реки).</explanation>
+    </item>
+    <item id="ART_321" level="B1">
+      <sentence>___ Bahamas is a popular destination for cruise ships.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран во множественном числе (the Bahamas) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_322" level="A2">
+      <sentence>___ Norway has a deeply indented coastline famous for its fjords.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_323" level="B1">
+      <sentence>___ Russian Federation spans eleven time zones.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия стран со словом Federation пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_324" level="A1">
+      <sentence>___ Russia is the largest country in the world by land area.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Краткое название страны в единственном числе пишется без артикля.</explanation>
+    </item>
+    <item id="ART_325" level="B1">
+      <sentence>___ Ukraine is located in Eastern Europe.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Современное нормативное употребление названия страны в единственном числе — без артикля.</explanation>
+    </item>
+    <item id="ART_326" level="A2">
+      <sentence>___ South Korea is known for its advanced technology and pop culture.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия стран со словами North/South/East/West в ед. ч. (South Korea, South Africa) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_327" level="B1">
+      <sentence>___ South Africa has three capital cities.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название страны в единственном числе употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_328" level="B1">
+      <sentence>___ Vatican City is the smallest independent state in the world.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия городов-государств (Vatican City, Singapore, Monaco) пишутся без артикля.</explanation>
+    </item>
+    <item id="ART_329" level="A2">
+      <sentence>___ Singapore is a global financial hub in Southeast Asia.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название города-государства пишется без артикля.</explanation>
+    </item>
+    <item id="ART_330" level="B2">
+      <sentence>___ Kingdom of Saudi Arabia occupies most of the Arabian Peninsula.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">В полном названии есть слово Kingdom, поэтому требуется артикль the.</explanation>
+    </item>
+    <item id="ART_331" level="B1">
+      <sentence>___ Greenland is the world's largest island that is not a continent.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Названия одиночных островов (Гренландия) употребляются без артикля.</explanation>
+    </item>
+    <item id="ART_332" level="B1">
+      <sentence>___ Canary Islands are a Spanish archipelago off the coast of northwestern Africa.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия групп островов (архипелагов) во множественном числе пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_333" level="B1">
+      <sentence>We booked a honeymoon villa in ___ Maldives.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия архипелагов во множественном числе (the Maldives) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_334" level="A2">
+      <sentence>___ Bali is an Indonesian island known for its forested volcanic mountains.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Бали) употребляется без артикля.</explanation>
+    </item>
+    <item id="ART_335" level="A2">
+      <sentence>___ Iceland is a Nordic island country known as the Land of Fire and Ice.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночное островное государство (Исландия) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_336" level="B2">
+      <sentence>___ Seychelles is an archipelago of 115 islands in the Indian Ocean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Страна-архипелаг во множественном числе (the Seychelles) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_337" level="B1">
+      <sentence>___ Crete is the largest and most populous of the Greek islands.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Крит) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_338" level="B2">
+      <sentence>___ Balearic Islands include Mallorca, Menorca, Ibiza, and Formentera.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Группа островов (Балеарские острова) употребляется с артиклем the.</explanation>
+    </item>
+    <item id="ART_339" level="B1">
+      <sentence>___ Mallorca is a popular Mediterranean holiday island.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Майорка) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_340" level="B1">
+      <sentence>___ Hawaii is the only US state located outside North America.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Название штата/острова Hawaii в современном английском употребляется без артикля (в отличие от the Hawaiian Islands).</explanation>
+    </item>
+    <item id="ART_341" level="B1">
+      <sentence>___ Hawaiian Islands form an archipelago of eight major islands.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия архипелагов со словом Islands пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_342" level="A2">
+      <sentence>___ Cuba is the largest island in the Caribbean.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночное островное государство (Куба) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_343" level="B1">
+      <sentence>___ British Isles are a group of islands in the North Atlantic.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Группа островов во множественном числе (the British Isles) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_344" level="A2">
+      <sentence>___ Ireland is often called the Emerald Isle.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров / страна (Ирландия) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_345" level="B1">
+      <sentence>___ Sri Lanka is an island country south of India.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночное островное государство (Шри-Ланка) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_346" level="B2">
+      <sentence>___ Galapagos Islands inspired Charles Darwin's theory of evolution.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Архипелаг во множественном числе (the Galapagos Islands) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_347" level="B1">
+      <sentence>___ Cyprus is an island country in the eastern Mediterranean Sea.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров / государство (Кипр) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_348" level="C1">
+      <sentence>___ Isle of Man is located in the Irish Sea between Great Britain and Ireland.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Исключение: названия островов с конструкцией the Isle of... всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_349" level="B2">
+      <sentence>___ Corsica is a mountainous Mediterranean island belonging to France.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Корсика) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_350" level="B2">
+      <sentence>___ Azores are an autonomous region of Portugal in the mid-Atlantic.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Архипелаг во множественном числе (Азорские острова) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_351" level="B2">
+      <sentence>___ Tasmania is an island state of Australia.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Тасмания) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_352" level="B2">
+      <sentence>___ Falkland Islands are an archipelago in the South Atlantic Ocean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Группа островов (Фолклендские острова) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_353" level="B1">
+      <sentence>___ Taiwan is separated from mainland China by the Taiwan Strait.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Тайвань) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_354" level="B2">
+      <sentence>___ Cayman Islands are a British Overseas Territory in the western Caribbean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Архипелаг во множественном числе (Каймановы острова) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_355" level="B2">
+      <sentence>___ Sardinia is the second-largest island in the Mediterranean Sea.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночный остров (Сардиния) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_356" level="C1">
+      <sentence>___ Aleutian Islands extend westward from the Alaska Peninsula.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Группа островов (Алеутские острова) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_357" level="A2">
+      <sentence>___ Jamaica is the birthplace of reggae music.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Одиночное островное государство (Ямайка) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_358" level="B2">
+      <sentence>___ Solomon Islands is a sovereign country consisting of six major islands.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Страна-архипелаг во множественном числе (Соломоновы Острова) пишется с артиклем the.</explanation>
+    </item>
+    <item id="ART_359" level="A2">
+      <sentence>___ New Zealand is famous for its stunning landscapes and rugby team.</sentence>
+      <answer>-</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="false">The</option>
+        <option isCorrect="true">-</option>
+      </options>
+      <explanation lang="ru">Островное государство (Новая Зеландия) пишется без артикля.</explanation>
+    </item>
+    <item id="ART_360" level="C1">
+      <sentence>___ Hebrides are a widespread archipelago off the west coast of Scotland.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Архипелаг во множественном числе (Гебридские острова) пишется с артиклем the.</explanation>
+    </item>
+  </category>
+  <category name="Oceans">
+    <item id="ART_361" level="A2">
+      <sentence>___ Pacific Ocean is the largest and deepest of Earth's oceanic divisions.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия всех океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_362" level="A2">
+      <sentence>Christopher Columbus sailed across ___ Atlantic Ocean in 1492.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_363" level="A2">
+      <sentence>___ Indian Ocean is the warmest ocean in the world.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_364" level="B1">
+      <sentence>___ Arctic Ocean is the smallest and shallowest of the world's five major oceans.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов (включая Северный Ледовитый) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_365" level="B1">
+      <sentence>___ Southern Ocean surrounds Antarctica and is also known as the Antarctic Ocean.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов (Южный океан) всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_366" level="B1">
+      <sentence>In casual speech, people often refer to the Pacific Ocean simply as ___ Pacific.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Сокращённые названия океанов (the Pacific, the Atlantic) сохраняют артикль the.</explanation>
+    </item>
+    <item id="ART_367" level="B1">
+      <sentence>___ Atlantic separates the Americas from Europe and Africa.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Даже без слова Ocean название океана (the Atlantic) употребляется с артиклем the.</explanation>
+    </item>
+    <item id="ART_368" level="B1">
+      <sentence>Many cargo ships travel between Asia and North America across ___ Pacific.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Сокращённое название океана (the Pacific) требует артикля the.</explanation>
+    </item>
+    <item id="ART_369" level="B1">
+      <sentence>The Mariana Trench is the deepest oceanic trench in ___ Pacific Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_370" level="B1">
+      <sentence>The Panama Canal allows ships to pass between ___ Atlantic Ocean and the Pacific Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Перед названием каждого океана ставится артикль the.</explanation>
+    </item>
+    <item id="ART_371" level="A2">
+      <sentence>Madagascar is an island nation situated in ___ Indian Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_372" level="A2">
+      <sentence>Polar bears live on the sea ice of ___ Arctic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_373" level="B1">
+      <sentence>The Titanic sank in ___ North Atlantic Ocean in April 1912.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия частей океанов (the North Atlantic, the South Pacific) пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_374" level="B1">
+      <sentence>Fiji is an island country located in ___ South Pacific Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов и их частей (the South Pacific Ocean) требуют артикля the.</explanation>
+    </item>
+    <item id="ART_375" level="B1">
+      <sentence>The Gulf Stream is a warm ocean current in ___ Atlantic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_376" level="B1">
+      <sentence>___ Indian Ocean is bounded by Asia to the north and Africa to the west.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_377" level="B1">
+      <sentence>Scientists study climate change by monitoring ice melt in ___ Arctic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_378" level="B2">
+      <sentence>Strong westerly winds blow continuously across ___ Southern Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_379" level="B1">
+      <sentence>Amelia Earhart became the first woman to fly solo across ___ Atlantic.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Сокращённое название океана (the Atlantic) требует артикля the.</explanation>
+    </item>
+    <item id="ART_380" level="B2">
+      <sentence>The Ring of Fire is a major area in the basin of ___ Pacific Ocean where earthquakes occur.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_381" level="A2">
+      <sentence>Hawaii is located right in the middle of ___ Pacific Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_382" level="B2">
+      <sentence>The Suez Canal provides a direct shipping route between Europe and ___ Indian Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_383" level="B1">
+      <sentence>Whales migrate thousands of miles every year through ___ Pacific.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Сокращённое название океана (the Pacific) сохраняет артикль the.</explanation>
+    </item>
+    <item id="ART_384" level="B2">
+      <sentence>Cape Horn is the southern tip of South America where ___ Atlantic and Pacific meet.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов (в том числе при однородных членах) требуют артикля the.</explanation>
+    </item>
+    <item id="ART_385" level="A2">
+      <sentence>___ Atlantic Ocean covers approximately 20 percent of Earth's surface.</sentence>
+      <answer>The</answer>
+      <options>
+        <option isCorrect="false">A</option>
+        <option isCorrect="false">An</option>
+        <option isCorrect="true">The</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_386" level="B1">
+      <sentence>The Maldives consist of coral islands scattered across ___ Indian Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_387" level="B2">
+      <sentence>Submarines have mapped the seafloor beneath ___ Arctic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+    <item id="ART_388" level="A2">
+      <sentence>Surfing is extremely popular along the coast of ___ Pacific Ocean in California.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_389" level="C1">
+      <sentence>The Roaring Forties are strong winds found in ___ Southern Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда употребляются с артиклем the.</explanation>
+    </item>
+    <item id="ART_390" level="B1">
+      <sentence>Transatlantic flights connect cities on both sides of ___ Atlantic Ocean.</sentence>
+      <answer>the</answer>
+      <options>
+        <option isCorrect="false">a</option>
+        <option isCorrect="false">an</option>
+        <option isCorrect="true">the</option>
+        <option isCorrect="false">-</option>
+      </options>
+      <explanation lang="ru">Названия океанов всегда пишутся с артиклем the.</explanation>
+    </item>
+  </category>
+</articlesExerciseDataset>

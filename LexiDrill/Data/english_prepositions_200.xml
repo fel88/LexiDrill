@@ -1,0 +1,2203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<prepositionExercises totalCount="200" language="en-ru">
+  <exercise id="PREP_001" category="time" level="A1">
+    <sentence>The meeting starts ___ 9:00 AM.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'at' для точного времени.</explanation>
+  </exercise>
+  <exercise id="PREP_002" category="time" level="A1">
+    <sentence>My birthday is ___ October.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'in' с месяцами.</explanation>
+  </exercise>
+  <exercise id="PREP_003" category="time" level="A1">
+    <sentence>We have an English class ___ Monday.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Используем 'on' с днями недели.</explanation>
+  </exercise>
+  <exercise id="PREP_004" category="time" level="A1">
+    <sentence>I usually drink coffee ___ the morning.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">during</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: in the morning.</explanation>
+  </exercise>
+  <exercise id="PREP_005" category="time" level="A1">
+    <sentence>Many animals hunt ___ night.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at night.</explanation>
+  </exercise>
+  <exercise id="PREP_006" category="time" level="A1">
+    <sentence>She was born ___ 1998.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">since</option>
+    </options>
+    <explanation lang="ru">Используем 'in' с годами.</explanation>
+  </exercise>
+  <exercise id="PREP_007" category="time" level="A1">
+    <sentence>We always go skiing ___ winter.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'in' со временами года.</explanation>
+  </exercise>
+  <exercise id="PREP_008" category="time" level="A1">
+    <sentence>What are you doing ___ the weekend?</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">В британском английском используется 'at the weekend' (в американском также 'on').</explanation>
+  </exercise>
+  <exercise id="PREP_009" category="time" level="A1">
+    <sentence>The party is ___ Friday night.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Когда указан день недели + время суток, используем 'on'.</explanation>
+  </exercise>
+  <exercise id="PREP_010" category="time" level="A1">
+    <sentence>They arrived ___ New Year's Day.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Используем 'on' с конкретными праздничными днями (со словом Day).</explanation>
+  </exercise>
+  <exercise id="PREP_011" category="time" level="A2">
+    <sentence>The train leaves ___ ten minutes.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">after</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'in' в значении 'через' (о будущем времени).</explanation>
+  </exercise>
+  <exercise id="PREP_012" category="time" level="A2">
+    <sentence>I have lived in this city ___ five years.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">during</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">since</option>
+    </options>
+    <explanation lang="ru">Используем 'for' для указания длительности периода.</explanation>
+  </exercise>
+  <exercise id="PREP_013" category="time" level="A2">
+    <sentence>He has worked here ___ 2019.</sentence>
+    <answer>since</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">since</option>
+    </options>
+    <explanation lang="ru">Используем 'since' для обозначения точки отсчёта в прошлом.</explanation>
+  </exercise>
+  <exercise id="PREP_014" category="time" level="A2">
+    <sentence>Please finish the report ___ Friday.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">until</option>
+    </options>
+    <explanation lang="ru">Используем 'by' в значении 'не позднее' (дедлайн).</explanation>
+  </exercise>
+  <exercise id="PREP_015" category="time" level="A2">
+    <sentence>The shop stays open ___ 10 PM.</sentence>
+    <answer>until</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">until</option>
+    </options>
+    <explanation lang="ru">Используем 'until' для обозначения действия, которое длится до определённого момента.</explanation>
+  </exercise>
+  <exercise id="PREP_016" category="time" level="A2">
+    <sentence>Nobody spoke ___ the movie.</sentence>
+    <answer>during</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">during</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">while</option>
+    </options>
+    <explanation lang="ru">Используем 'during' перед существительным (во время чего-либо).</explanation>
+  </exercise>
+  <exercise id="PREP_017" category="time" level="A2">
+    <sentence>We went to Paris ___ the summer holidays.</sentence>
+    <answer>during</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">during</option>
+      <option isCorrect="false">since</option>
+      <option isCorrect="false">while</option>
+    </options>
+    <explanation lang="ru">Используем 'during' перед существительным для обозначения периода.</explanation>
+  </exercise>
+  <exercise id="PREP_018" category="time" level="A2">
+    <sentence>She wakes up ___ sunrise every day.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'at' с точными моментами суток (sunrise, sunset, noon, midnight).</explanation>
+  </exercise>
+  <exercise id="PREP_019" category="time" level="A2">
+    <sentence>The museum is closed ___ Tuesdays.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Используем 'on' с повторяющимися днями недели.</explanation>
+  </exercise>
+  <exercise id="PREP_020" category="time" level="A2">
+    <sentence>I'll call you back ___ lunchtime.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at lunchtime.</explanation>
+  </exercise>
+  <exercise id="PREP_021" category="time" level="B1">
+    <sentence>The bridge was built ___ the 19th century.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'in' с веками и историческими эпохами.</explanation>
+  </exercise>
+  <exercise id="PREP_022" category="time" level="B1">
+    <sentence>We arrived just ___ time to catch the last bus.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'In time' означает 'вовремя, с запасом, не опоздав'.</explanation>
+  </exercise>
+  <exercise id="PREP_023" category="time" level="B1">
+    <sentence>The flight departed right ___ time at 14:30.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">'On time' означает 'точно по расписанию'.</explanation>
+  </exercise>
+  <exercise id="PREP_024" category="time" level="B1">
+    <sentence>I haven't seen him ___ last Christmas.</sentence>
+    <answer>since</answer>
+    <options>
+      <option isCorrect="false">after</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">since</option>
+    </options>
+    <explanation lang="ru">Используем 'since' с точкой отсчёта в прошлом.</explanation>
+  </exercise>
+  <exercise id="PREP_025" category="time" level="B1">
+    <sentence>They will be away ___ the next three weeks.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">during</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">since</option>
+    </options>
+    <explanation lang="ru">Используем 'for' для обозначения продолжительности.</explanation>
+  </exercise>
+  <exercise id="PREP_026" category="time" level="B1">
+    <sentence>The gallery is open ___ Monday to Saturday.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">between</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">since</option>
+    </options>
+    <explanation lang="ru">Конструкция 'from ... to ...' для обозначения интервала.</explanation>
+  </exercise>
+  <exercise id="PREP_027" category="time" level="B1">
+    <sentence>___ the end of the concert, everyone was applauding.</sentence>
+    <answer>At</answer>
+    <options>
+      <option isCorrect="true">At</option>
+      <option isCorrect="false">By</option>
+      <option isCorrect="false">In</option>
+      <option isCorrect="false">On</option>
+    </options>
+    <explanation lang="ru">'At the end of' означает физический или временной конец чего-либо.</explanation>
+  </exercise>
+  <exercise id="PREP_028" category="time" level="B1">
+    <sentence>We argued a lot, but ___ the end we agreed.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'In the end' означает 'в конце концов, в итоге'.</explanation>
+  </exercise>
+  <exercise id="PREP_029" category="time" level="B1">
+    <sentence>You must submit your application ___ the end of the month.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">until</option>
+    </options>
+    <explanation lang="ru">Используем 'by' для обозначения крайнего срока.</explanation>
+  </exercise>
+  <exercise id="PREP_030" category="time" level="B1">
+    <sentence>He fell asleep ___ the lecture.</sentence>
+    <answer>during</answer>
+    <options>
+      <option isCorrect="true">during</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">while</option>
+    </options>
+    <explanation lang="ru">Используем 'during' перед существительным.</explanation>
+  </exercise>
+  <exercise id="PREP_031" category="time" level="B2">
+    <sentence>___ the time we arrived, the show had already started.</sentence>
+    <answer>By</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="true">By</option>
+      <option isCorrect="false">In</option>
+      <option isCorrect="false">On</option>
+    </options>
+    <explanation lang="ru">'By the time' означает 'к тому моменту, как'.</explanation>
+  </exercise>
+  <exercise id="PREP_032" category="time" level="B2">
+    <sentence>She had never flown in a plane ___ that day.</sentence>
+    <answer>until</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">since</option>
+      <option isCorrect="true">until</option>
+    </options>
+    <explanation lang="ru">Используем 'until' с отрицанием для действия, которое не происходило до определённого момента.</explanation>
+  </exercise>
+  <exercise id="PREP_033" category="time" level="B2">
+    <sentence>The contract remains valid ___ further notice.</sentence>
+    <answer>until</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">during</option>
+      <option isCorrect="false">since</option>
+      <option isCorrect="true">until</option>
+    </options>
+    <explanation lang="ru">Устойчивый оборот: until further notice (до дальнейшего уведомления).</explanation>
+  </exercise>
+  <exercise id="PREP_034" category="time" level="B2">
+    <sentence>We need to make a decision ___ the course of the next week.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: in the course of (в течение).</explanation>
+  </exercise>
+  <exercise id="PREP_035" category="time" level="B2">
+    <sentence>___ arrival at the hotel, guests are offered a welcome drink.</sentence>
+    <answer>Upon</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="false">During</option>
+      <option isCorrect="false">In</option>
+      <option isCorrect="true">Upon</option>
+    </options>
+    <explanation lang="ru">'Upon + существительное' означает 'сразу по прибытии'.</explanation>
+  </exercise>
+  <exercise id="PREP_036" category="time" level="B2">
+    <sentence>He graduated from university ___ the age of twenty-two.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивая фраза: at the age of.</explanation>
+  </exercise>
+  <exercise id="PREP_037" category="time" level="B2">
+    <sentence>Technology has evolved rapidly ___ the past decade.</sentence>
+    <answer>over</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">over</option>
+      <option isCorrect="false">since</option>
+    </options>
+    <explanation lang="ru">Используем 'over' (или 'in/during') для описания изменений на протяжении периода.</explanation>
+  </exercise>
+  <exercise id="PREP_038" category="time" level="C1">
+    <sentence>The monument has stood there ___ time immemorial.</sentence>
+    <answer>since</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">since</option>
+    </options>
+    <explanation lang="ru">Идиома: since time immemorial (с незапамятных времён).</explanation>
+  </exercise>
+  <exercise id="PREP_039" category="time" level="C1">
+    <sentence>The new regulations will come into effect ___ January 1st.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">С конкретной датой используется предлог 'on'.</explanation>
+  </exercise>
+  <exercise id="PREP_040" category="time" level="C1">
+    <sentence>Please ensure all invoices are settled ___ thirty days of receipt.</sentence>
+    <answer>within</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">since</option>
+      <option isCorrect="false">until</option>
+      <option isCorrect="true">within</option>
+    </options>
+    <explanation lang="ru">Используем 'within' для обозначения срока 'в пределах / не позднее чем через'.</explanation>
+  </exercise>
+  <exercise id="PREP_041" category="place" level="A1">
+    <sentence>The keys are ___ the kitchen table.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Используем 'on' для поверхности.</explanation>
+  </exercise>
+  <exercise id="PREP_042" category="place" level="A1">
+    <sentence>There is some milk ___ the fridge.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'in' для закрытого пространства.</explanation>
+  </exercise>
+  <exercise id="PREP_043" category="place" level="A1">
+    <sentence>She is waiting for you ___ the bus stop.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'at' для конкретной точки/остановки.</explanation>
+  </exercise>
+  <exercise id="PREP_044" category="place" level="A1">
+    <sentence>We live ___ a small apartment in London.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'in' для проживания внутри помещения или города.</explanation>
+  </exercise>
+  <exercise id="PREP_045" category="place" level="A1">
+    <sentence>There is a beautiful painting ___ the wall.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">over</option>
+    </options>
+    <explanation lang="ru">Используем 'on' для предметов, прикреплённых к вертикальной поверхности.</explanation>
+  </exercise>
+  <exercise id="PREP_046" category="place" level="A1">
+    <sentence>The cat is hiding ___ the bed.</sentence>
+    <answer>under</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">under</option>
+    </options>
+    <explanation lang="ru">Используем 'under' для положения 'под' чем-либо.</explanation>
+  </exercise>
+  <exercise id="PREP_047" category="place" level="A1">
+    <sentence>Let's go ___ the cinema tonight.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">Используем 'to' для обозначения направления движения.</explanation>
+  </exercise>
+  <exercise id="PREP_048" category="place" level="A1">
+    <sentence>He lives ___ the third floor.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'on' с этажами здания.</explanation>
+  </exercise>
+  <exercise id="PREP_049" category="place" level="A1">
+    <sentence>Turn left ___ the traffic lights.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Используем 'at' для точки поворота или перекрёстка.</explanation>
+  </exercise>
+  <exercise id="PREP_050" category="place" level="A1">
+    <sentence>My office is right ___ the bank and the post office.</sentence>
+    <answer>between</answer>
+    <options>
+      <option isCorrect="false">among</option>
+      <option isCorrect="true">between</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'between' для положения между двумя объектами.</explanation>
+  </exercise>
+  <exercise id="PREP_051" category="place" level="A2">
+    <sentence>The plane flew ___ the clouds.</sentence>
+    <answer>above</answer>
+    <options>
+      <option isCorrect="true">above</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'above' для положения выше чего-либо без касания.</explanation>
+  </exercise>
+  <exercise id="PREP_052" category="place" level="A2">
+    <sentence>We walked ___ the bridge to get to the other side.</sentence>
+    <answer>across</answer>
+    <options>
+      <option isCorrect="true">across</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Используем 'across' для пересечения плоской поверхности или моста.</explanation>
+  </exercise>
+  <exercise id="PREP_053" category="place" level="A2">
+    <sentence>The train went ___ a long dark tunnel.</sentence>
+    <answer>through</answer>
+    <options>
+      <option isCorrect="false">across</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">over</option>
+      <option isCorrect="true">through</option>
+    </options>
+    <explanation lang="ru">Используем 'through' для движения сквозь трёхмерное пространство.</explanation>
+  </exercise>
+  <exercise id="PREP_054" category="place" level="A2">
+    <sentence>She got ___ the car and drove away.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">onto</option>
+    </options>
+    <explanation lang="ru">Используем 'into' для движения внутрь легкового автомобиля.</explanation>
+  </exercise>
+  <exercise id="PREP_055" category="place" level="A2">
+    <sentence>We got ___ the bus at the central station.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">into</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Для общественного транспорта (автобус, поезд, самолёт) используем 'on'.</explanation>
+  </exercise>
+  <exercise id="PREP_056" category="place" level="A2">
+    <sentence>The library is ___ the street from our school.</sentence>
+    <answer>across</answer>
+    <options>
+      <option isCorrect="true">across</option>
+      <option isCorrect="false">between</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: across the street (через дорогу / напротив).</explanation>
+  </exercise>
+  <exercise id="PREP_057" category="place" level="A2">
+    <sentence>I found my old diary ___ a pile of books.</sentence>
+    <answer>among</answer>
+    <options>
+      <option isCorrect="true">among</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">between</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'among' для положения среди множества предметов.</explanation>
+  </exercise>
+  <exercise id="PREP_058" category="place" level="A2">
+    <sentence>He jumped ___ the swimming pool.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'into' для обозначения движения внутрь.</explanation>
+  </exercise>
+  <exercise id="PREP_059" category="place" level="A2">
+    <sentence>They strolled ___ the river bank.</sentence>
+    <answer>along</answer>
+    <options>
+      <option isCorrect="false">across</option>
+      <option isCorrect="true">along</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Используем 'along' для движения вдоль линии или берега.</explanation>
+  </exercise>
+  <exercise id="PREP_060" category="place" level="A2">
+    <sentence>Is there a pharmacy ___ here?</sentence>
+    <answer>near</answer>
+    <options>
+      <option isCorrect="false">between</option>
+      <option isCorrect="false">close</option>
+      <option isCorrect="true">near</option>
+      <option isCorrect="false">next</option>
+    </options>
+    <explanation lang="ru">Используем 'near' в значении 'рядом, поблизости'.</explanation>
+  </exercise>
+  <exercise id="PREP_061" category="place" level="B1">
+    <sentence>Write your name ___ the top of the page.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at the top of (вверху страницы).</explanation>
+  </exercise>
+  <exercise id="PREP_062" category="place" level="B1">
+    <sentence>You can find the footnotes ___ the bottom of the page.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at the bottom of (внизу страницы).</explanation>
+  </exercise>
+  <exercise id="PREP_063" category="place" level="B1">
+    <sentence>They arrived ___ Madrid late last night.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">С большими городами и странами после глагола 'arrive' используем 'in'.</explanation>
+  </exercise>
+  <exercise id="PREP_064" category="place" level="B1">
+    <sentence>What time did you arrive ___ the airport?</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Со зданиями, вокзалами и аэропортами после 'arrive' используем 'at'.</explanation>
+  </exercise>
+  <exercise id="PREP_065" category="place" level="B1">
+    <sentence>The helicopter hovered ___ the building.</sentence>
+    <answer>over</answer>
+    <options>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">over</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Используем 'over' для положения непосредственно над объектом.</explanation>
+  </exercise>
+  <exercise id="PREP_066" category="place" level="B1">
+    <sentence>The ball rolled ___ the hill.</sentence>
+    <answer>down</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">between</option>
+      <option isCorrect="true">down</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Используем 'down' для движения вниз по склону.</explanation>
+  </exercise>
+  <exercise id="PREP_067" category="place" level="B1">
+    <sentence>She leaned her bicycle ___ the wall.</sentence>
+    <answer>against</answer>
+    <options>
+      <option isCorrect="true">against</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Используем 'against' в значении 'прислонив к'.</explanation>
+  </exercise>
+  <exercise id="PREP_068" category="place" level="B1">
+    <sentence>The village lies ___ the foot of the mountains.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at the foot of the mountains (у подножия гор).</explanation>
+  </exercise>
+  <exercise id="PREP_069" category="place" level="B1">
+    <sentence>He sat ___ me during the entire flight.</sentence>
+    <answer>beside</answer>
+    <options>
+      <option isCorrect="false">among</option>
+      <option isCorrect="true">beside</option>
+      <option isCorrect="false">besides</option>
+      <option isCorrect="false">between</option>
+    </options>
+    <explanation lang="ru">'Beside' означает 'рядом, сбоку' (не путать с 'besides' — кроме того).</explanation>
+  </exercise>
+  <exercise id="PREP_070" category="place" level="B1">
+    <sentence>We drove ___ the coast for hours.</sentence>
+    <answer>along</answer>
+    <options>
+      <option isCorrect="true">along</option>
+      <option isCorrect="false">between</option>
+      <option isCorrect="false">into</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Используем 'along' для движения вдоль побережья.</explanation>
+  </exercise>
+  <exercise id="PREP_071" category="place" level="B2">
+    <sentence>The hiker disappeared ___ the dense fog.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">over</option>
+    </options>
+    <explanation lang="ru">Используем 'into' при исчезновении/погружении в среду.</explanation>
+  </exercise>
+  <exercise id="PREP_072" category="place" level="B2">
+    <sentence>The temperature dropped to ten degrees ___ zero.</sentence>
+    <answer>below</answer>
+    <options>
+      <option isCorrect="true">below</option>
+      <option isCorrect="false">beneath</option>
+      <option isCorrect="false">down</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Для шкал и температуры используется 'below'.</explanation>
+  </exercise>
+  <exercise id="PREP_073" category="place" level="B2">
+    <sentence>A narrow path winds ___ the forest.</sentence>
+    <answer>through</answer>
+    <options>
+      <option isCorrect="false">across</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">over</option>
+      <option isCorrect="true">through</option>
+    </options>
+    <explanation lang="ru">Используем 'through' для движения сквозь лес.</explanation>
+  </exercise>
+  <exercise id="PREP_074" category="place" level="B2">
+    <sentence>The castle is perched high ___ a rocky cliff.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">into</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Используем 'on' для расположения на вершине скалы/обрыва.</explanation>
+  </exercise>
+  <exercise id="PREP_075" category="place" level="B2">
+    <sentence>Submarines operate deep ___ the surface of the ocean.</sentence>
+    <answer>beneath</answer>
+    <options>
+      <option isCorrect="false">above</option>
+      <option isCorrect="false">across</option>
+      <option isCorrect="true">beneath</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'Beneath' (или 'below') используется для положения глубоко под поверхностью.</explanation>
+  </exercise>
+  <exercise id="PREP_076" category="place" level="C1">
+    <sentence>The embassy is situated ___ the outskirts of the capital.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on the outskirts (на окраине).</explanation>
+  </exercise>
+  <exercise id="PREP_077" category="place" level="C1">
+    <sentence>The expedition ventured ___ uncharted territory.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">Глагол 'venture into' означает 'отважиться войти/отправиться в'.</explanation>
+  </exercise>
+  <exercise id="PREP_078" category="place" level="C1">
+    <sentence>Hidden ___ the floorboards was a small wooden box.</sentence>
+    <answer>beneath</answer>
+    <options>
+      <option isCorrect="true">beneath</option>
+      <option isCorrect="false">between</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">over</option>
+    </options>
+    <explanation lang="ru">'Beneath' означает 'прямо под' (часто с оттенком сокрытия).</explanation>
+  </exercise>
+  <exercise id="PREP_079" category="place" level="C1">
+    <sentence>The ship sailed ___ the horizon.</sentence>
+    <answer>toward</answer>
+    <options>
+      <option isCorrect="false">among</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">into</option>
+      <option isCorrect="true">toward</option>
+    </options>
+    <explanation lang="ru">Используем 'toward' (или 'towards') для движения по направлению к горизонту.</explanation>
+  </exercise>
+  <exercise id="PREP_080" category="place" level="C1">
+    <sentence>The refugees sought shelter ___ the border.</sentence>
+    <answer>beyond</answer>
+    <options>
+      <option isCorrect="false">among</option>
+      <option isCorrect="true">beyond</option>
+      <option isCorrect="false">into</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">'Beyond' означает 'по ту сторону, за пределами'.</explanation>
+  </exercise>
+  <exercise id="PREP_081" category="verbs" level="A1">
+    <sentence>Please listen ___ the teacher carefully.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">Глагол 'listen' всегда требует предлога 'to' перед объектом.</explanation>
+  </exercise>
+  <exercise id="PREP_082" category="verbs" level="A1">
+    <sentence>Look ___ that cute puppy!</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Look at' означает 'смотреть на'.</explanation>
+  </exercise>
+  <exercise id="PREP_083" category="verbs" level="A1">
+    <sentence>I am waiting ___ my friend outside.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Wait for' означает 'ждать кого-то/чего-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_084" category="verbs" level="A1">
+    <sentence>Do you believe ___ ghosts?</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Believe in' означает 'верить в существование чего-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_085" category="verbs" level="A1">
+    <sentence>She always smiles ___ everyone she meets.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Smile at' означает 'улыбаться кому-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_086" category="verbs" level="A2">
+    <sentence>This book belongs ___ my older sister.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Belong to' означает 'принадлежать кому-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_087" category="verbs" level="A2">
+    <sentence>What are you talking ___?</sentence>
+    <answer>about</answer>
+    <options>
+      <option isCorrect="true">about</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Talk about' означает 'говорить о чём-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_088" category="verbs" level="A2">
+    <sentence>It depends ___ the weather tomorrow.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Глагол 'depend' всегда сочетается с 'on' (или 'upon').</explanation>
+  </exercise>
+  <exercise id="PREP_089" category="verbs" level="A2">
+    <sentence>He apologized ___ being late to the meeting.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Apologize for' означает 'извиняться за что-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_090" category="verbs" level="A2">
+    <sentence>Can I pay ___ credit card here?</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое сочетание: pay by card (но: pay in cash).</explanation>
+  </exercise>
+  <exercise id="PREP_091" category="verbs" level="A2">
+    <sentence>She applied ___ a job at a tech company.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Apply for' означает 'подавать заявку/резюме на'.</explanation>
+  </exercise>
+  <exercise id="PREP_092" category="verbs" level="A2">
+    <sentence>I completely agree ___ your opinion.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Agree with' используется с человеком или его мнением.</explanation>
+  </exercise>
+  <exercise id="PREP_093" category="verbs" level="A2">
+    <sentence>Don't laugh ___ other people's mistakes.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Laugh at' означает 'смеяться над'.</explanation>
+  </exercise>
+  <exercise id="PREP_094" category="verbs" level="A2">
+    <sentence>He spent all his money ___ video games.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">'Spend money/time on' означает 'тратить деньги/время на'.</explanation>
+  </exercise>
+  <exercise id="PREP_095" category="verbs" level="A2">
+    <sentence>I need to focus ___ my studies this semester.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">'Focus on' означает 'сосредоточиться на'.</explanation>
+  </exercise>
+  <exercise id="PREP_096" category="verbs" level="B1">
+    <sentence>The medicine prevented him ___ catching a cold.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Конструкция: prevent someone from doing something.</explanation>
+  </exercise>
+  <exercise id="PREP_097" category="verbs" level="B1">
+    <sentence>She succeeded ___ passing the driving test on her first try.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Глагол 'succeed' требует предлога 'in' + герундий.</explanation>
+  </exercise>
+  <exercise id="PREP_098" category="verbs" level="B1">
+    <sentence>He insisted ___ paying for dinner.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Insist on' означает 'настаивать на чём-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_099" category="verbs" level="B1">
+    <sentence>The police accused him ___ stealing the car.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Конструкция: accuse someone of something.</explanation>
+  </exercise>
+  <exercise id="PREP_100" category="verbs" level="B1">
+    <sentence>You should congratulate her ___ winning the award.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Конструкция: congratulate someone on something.</explanation>
+  </exercise>
+  <exercise id="PREP_101" category="verbs" level="B1">
+    <sentence>This dish reminds me ___ my grandmother's cooking.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Remind someone of' означает 'напоминать кому-то о чём-то (вызывать воспоминания)'.</explanation>
+  </exercise>
+  <exercise id="PREP_102" category="verbs" level="B1">
+    <sentence>They complained ___ the noise from the construction site.</sentence>
+    <answer>about</answer>
+    <options>
+      <option isCorrect="true">about</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'Complain about' означает 'жаловаться на что-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_103" category="verbs" level="B1">
+    <sentence>The diet consists mainly ___ fresh vegetables and fish.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Consist of' означает 'состоять из'.</explanation>
+  </exercise>
+  <exercise id="PREP_104" category="verbs" level="B1">
+    <sentence>She suffers ___ severe migraines.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Suffer from' означает 'страдать от (болезни/недуга)'.</explanation>
+  </exercise>
+  <exercise id="PREP_105" category="verbs" level="B1">
+    <sentence>We need to deal ___ this issue immediately.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Deal with' означает 'разбираться с / иметь дело с'.</explanation>
+  </exercise>
+  <exercise id="PREP_106" category="verbs" level="B2">
+    <sentence>The company specializes ___ renewable energy solutions.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'Specialize in' означает 'специализироваться на'.</explanation>
+  </exercise>
+  <exercise id="PREP_107" category="verbs" level="B2">
+    <sentence>His lack of experience resulted ___ several costly errors.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Result in' означает 'привести к (результату)'.</explanation>
+  </exercise>
+  <exercise id="PREP_108" category="verbs" level="B2">
+    <sentence>The flood resulted ___ three days of heavy rain.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+    </options>
+    <explanation lang="ru">'Result from' означает 'произойти вследствие / быть вызванным'.</explanation>
+  </exercise>
+  <exercise id="PREP_109" category="verbs" level="B2">
+    <sentence>I object ___ being treated like a child.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">'Object to' означает 'возражать против' (после 'to' здесь идёт герундий).</explanation>
+  </exercise>
+  <exercise id="PREP_110" category="verbs" level="B2">
+    <sentence>She blamed her coworker ___ the missed deadline.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Конструкция: blame someone for something.</explanation>
+  </exercise>
+  <exercise id="PREP_111" category="verbs" level="B2">
+    <sentence>The organization relies heavily ___ private donations.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">'Rely on' означает 'полагаться на'.</explanation>
+  </exercise>
+  <exercise id="PREP_112" category="verbs" level="B2">
+    <sentence>How do you cope ___ high levels of stress?</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Cope with' означает 'справляться с'.</explanation>
+  </exercise>
+  <exercise id="PREP_113" category="verbs" level="B2">
+    <sentence>The novel was translated ___ twenty different languages.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Translate into' означает 'перевести на (другой язык)'.</explanation>
+  </exercise>
+  <exercise id="PREP_114" category="verbs" level="B2">
+    <sentence>They discouraged us ___ investing in that startup.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Конструкция: discourage someone from doing something.</explanation>
+  </exercise>
+  <exercise id="PREP_115" category="verbs" level="B2">
+    <sentence>He recovered ___ the surgery faster than expected.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">after</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Recover from' означает 'оправиться от / выздороветь после'.</explanation>
+  </exercise>
+  <exercise id="PREP_116" category="verbs" level="B2">
+    <sentence>The committee approved ___ the proposed budget.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Approve of' означает 'одобрять что-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_117" category="verbs" level="B2">
+    <sentence>Please refrain ___ using your phone during the performance.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Refrain from' означает 'воздерживаться от'.</explanation>
+  </exercise>
+  <exercise id="PREP_118" category="verbs" level="C1">
+    <sentence>The author alludes ___ several historical events in the first chapter.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">'Allude to' означает 'намекать на / ссылаться на'.</explanation>
+  </exercise>
+  <exercise id="PREP_119" category="verbs" level="C1">
+    <sentence>Nothing can compensate ___ the loss of trust.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Compensate for' означает 'компенсировать что-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_120" category="verbs" level="C1">
+    <sentence>She attributes her success ___ hard work and persistence.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Конструкция: attribute something to something (приписывать успех чему-то).</explanation>
+  </exercise>
+  <exercise id="PREP_121" category="verbs" level="C1">
+    <sentence>The witness corroborated the testimony ___ the facts.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Corroborate with' означает 'подтверждать фактами'.</explanation>
+  </exercise>
+  <exercise id="PREP_122" category="verbs" level="C1">
+    <sentence>He was acquitted ___ all charges due to lack of evidence.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Юридический термин: acquit someone of charges (оправдать по обвинениям).</explanation>
+  </exercise>
+  <exercise id="PREP_123" category="verbs" level="C1">
+    <sentence>The policy aims to deter drivers ___ speeding.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Конструкция: deter someone from doing something (удерживать/отпугивать от).</explanation>
+  </exercise>
+  <exercise id="PREP_124" category="verbs" level="C1">
+    <sentence>We must conform ___ the international safety standards.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Conform to' означает 'соответствовать правилам/стандартам'.</explanation>
+  </exercise>
+  <exercise id="PREP_125" category="verbs" level="C1">
+    <sentence>Her speech resonated ___ the audience on a deeply personal level.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Resonate with' означает 'находить отклик у'.</explanation>
+  </exercise>
+  <exercise id="PREP_126" category="verbs" level="C1">
+    <sentence>The journalist delved ___ the archives to uncover the truth.</sentence>
+    <answer>into</answer>
+    <options>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">into</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">through</option>
+    </options>
+    <explanation lang="ru">'Delve into' означает 'углубиться в изучение / покопаться в'.</explanation>
+  </exercise>
+  <exercise id="PREP_127" category="verbs" level="C1">
+    <sentence>He prides himself ___ his attention to detail.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивый глагол: pride oneself on (гордиться чем-либо).</explanation>
+  </exercise>
+  <exercise id="PREP_128" category="verbs" level="C1">
+    <sentence>The new law impinges ___ citizens' right to privacy.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Impinge on' означает 'ущемлять / посягать на'.</explanation>
+  </exercise>
+  <exercise id="PREP_129" category="verbs" level="C1">
+    <sentence>They embarked ___ a dangerous journey across the Arctic.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Embark on' означает 'отправиться в путешествие / приступить к делу'.</explanation>
+  </exercise>
+  <exercise id="PREP_130" category="verbs" level="C1">
+    <sentence>The findings stem ___ years of meticulous research.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+    </options>
+    <explanation lang="ru">'Stem from' означает 'проистекать из / брать начало в'.</explanation>
+  </exercise>
+  <exercise id="PREP_131" category="adj_noun" level="A1">
+    <sentence>I am very interested ___ modern art.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">'Interested in' означает 'заинтересованный в'.</explanation>
+  </exercise>
+  <exercise id="PREP_132" category="adj_noun" level="A1">
+    <sentence>She is afraid ___ spiders.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Afraid of' означает 'бояться чего-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_133" category="adj_noun" level="A1">
+    <sentence>He is really good ___ playing chess.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Good at' используется для обозначения способностей/навыков.</explanation>
+  </exercise>
+  <exercise id="PREP_134" category="adj_noun" level="A2">
+    <sentence>We are proud ___ our daughter's achievements.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Proud of' означает 'гордиться кем-то/чем-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_135" category="adj_noun" level="A2">
+    <sentence>This town is famous ___ its ancient castle.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Famous for' означает 'знаменит чем-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_136" category="adj_noun" level="A2">
+    <sentence>Are you ready ___ the exam tomorrow?</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Ready for' означает 'готов к чему-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_137" category="adj_noun" level="A2">
+    <sentence>I'm tired ___ eating the same food every day.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Tired of' означает 'устать от / пресытиться чем-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_138" category="adj_noun" level="A2">
+    <sentence>Your jacket is very similar ___ mine.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">as</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Similar to' означает 'похожий на'.</explanation>
+  </exercise>
+  <exercise id="PREP_139" category="adj_noun" level="A2">
+    <sentence>He is married ___ a famous actress.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Married to' означает 'женат на / замужем за'.</explanation>
+  </exercise>
+  <exercise id="PREP_140" category="adj_noun" level="A2">
+    <sentence>Thank you for being so kind ___ me.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Kind to' означает 'добр по отношению к кому-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_141" category="adj_noun" level="B1">
+    <sentence>The street was crowded ___ tourists.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Crowded with' означает 'переполненный кем-то/чем-то'.</explanation>
+  </exercise>
+  <exercise id="PREP_142" category="adj_noun" level="B1">
+    <sentence>She is responsible ___ managing the marketing team.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Responsible for' означает 'ответственный за'.</explanation>
+  </exercise>
+  <exercise id="PREP_143" category="adj_noun" level="B1">
+    <sentence>Many people are addicted ___ social media.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Addicted to' означает 'зависимый от'.</explanation>
+  </exercise>
+  <exercise id="PREP_144" category="adj_noun" level="B1">
+    <sentence>I was surprised ___ how quickly they finished the work.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Surprised at' (или 'by') означает 'удивлён чем-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_145" category="adj_noun" level="B1">
+    <sentence>Regular exercise is beneficial ___ your health.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Beneficial to' (или 'for') означает 'полезный для'.</explanation>
+  </exercise>
+  <exercise id="PREP_146" category="adj_noun" level="B1">
+    <sentence>He is capable ___ solving very complex equations.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Capable of' означает 'способный на что-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_147" category="adj_noun" level="B1">
+    <sentence>Are you aware ___ the changes in the schedule?</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Aware of' означает 'осведомлённый о'.</explanation>
+  </exercise>
+  <exercise id="PREP_148" category="adj_noun" level="B1">
+    <sentence>There has been a sharp increase ___ fuel prices.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">С существительными роста/падения (increase, decrease, rise, fall) используем 'in'.</explanation>
+  </exercise>
+  <exercise id="PREP_149" category="adj_noun" level="B1">
+    <sentence>What is the main reason ___ the delay?</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Устойчивое сочетание: reason for (причина чего-либо).</explanation>
+  </exercise>
+  <exercise id="PREP_150" category="adj_noun" level="B1">
+    <sentence>She has a great talent ___ learning languages.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+    </options>
+    <explanation lang="ru">'Talent for' означает 'талант к чему-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_151" category="adj_noun" level="B2">
+    <sentence>The manager was furious ___ the team for missing the target.</sentence>
+    <answer>with</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="true">with</option>
+    </options>
+    <explanation lang="ru">'Furious with' используется по отношению к людям (но 'furious about' — о ситуации).</explanation>
+  </exercise>
+  <exercise id="PREP_152" category="adj_noun" level="B2">
+    <sentence>We need to find a solution ___ this problem soon.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое сочетание: solution to a problem (решение проблемы).</explanation>
+  </exercise>
+  <exercise id="PREP_153" category="adj_noun" level="B2">
+    <sentence>He is completely indifferent ___ the outcome of the game.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Indifferent to' означает 'безразличный к'.</explanation>
+  </exercise>
+  <exercise id="PREP_154" category="adj_noun" level="B2">
+    <sentence>The athlete was disqualified ___ the tournament.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">out</option>
+    </options>
+    <explanation lang="ru">'Disqualified from' означает 'дисквалифицирован с'.</explanation>
+  </exercise>
+  <exercise id="PREP_155" category="adj_noun" level="B2">
+    <sentence>She is eligible ___ a full scholarship.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Eligible for' означает 'имеющий право на (льготу/стипендию)'.</explanation>
+  </exercise>
+  <exercise id="PREP_156" category="adj_noun" level="B2">
+    <sentence>His attitude ___ work has improved dramatically.</sentence>
+    <answer>toward</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">toward</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Attitude toward' (или 'to') означает 'отношение к'.</explanation>
+  </exercise>
+  <exercise id="PREP_157" category="adj_noun" level="B2">
+    <sentence>There is a huge demand ___ skilled software engineers.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Demand for' означает 'спрос на'.</explanation>
+  </exercise>
+  <exercise id="PREP_158" category="adj_noun" level="B2">
+    <sentence>They are anxious ___ the upcoming medical test results.</sentence>
+    <answer>about</answer>
+    <options>
+      <option isCorrect="true">about</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Anxious about' означает 'тревожиться по поводу'.</explanation>
+  </exercise>
+  <exercise id="PREP_159" category="adj_noun" level="B2">
+    <sentence>The region is rich ___ natural resources.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Rich in' означает 'богатый чем-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_160" category="adj_noun" level="B2">
+    <sentence>His actions were contrary ___ company policy.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Contrary to' означает 'вопреки / противоречащий'.</explanation>
+  </exercise>
+  <exercise id="PREP_161" category="adj_noun" level="C1">
+    <sentence>The witness was immune ___ prosecution.</sentence>
+    <answer>from</answer>
+    <options>
+      <option isCorrect="false">against</option>
+      <option isCorrect="true">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Immune from' (или 'to') в юридическом контексте означает 'неприкосновенный / защищённый от преследования'.</explanation>
+  </exercise>
+  <exercise id="PREP_162" category="adj_noun" level="C1">
+    <sentence>She has an uncanny knack ___ predicting market trends.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+    </options>
+    <explanation lang="ru">'Knack for' означает 'особое чутьё / сноровка в чём-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_163" category="adj_noun" level="C1">
+    <sentence>The new evidence is crucial ___ the defense's case.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Crucial to' означает 'критически важный для'.</explanation>
+  </exercise>
+  <exercise id="PREP_164" category="adj_noun" level="C1">
+    <sentence>He was oblivious ___ the commotion happening behind him.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="false">from</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">'Oblivious to' означает 'не замечающий чего-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_165" category="adj_noun" level="C1">
+    <sentence>The treaty is contingent ___ approval by both parliaments.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Contingent on' означает 'зависящий от (условия)'.</explanation>
+  </exercise>
+  <exercise id="PREP_166" category="adj_noun" level="C1">
+    <sentence>Her writing style is reminiscent ___ classic 19th-century authors.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Reminiscent of' означает 'напоминающий / вызывающий ассоциации с'.</explanation>
+  </exercise>
+  <exercise id="PREP_167" category="adj_noun" level="C1">
+    <sentence>The company has a monopoly ___ telecommunications in the region.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">'Monopoly on' означает 'монополия на'.</explanation>
+  </exercise>
+  <exercise id="PREP_168" category="adj_noun" level="C1">
+    <sentence>They showed utter disregard ___ the safety regulations.</sentence>
+    <answer>for</answer>
+    <options>
+      <option isCorrect="false">about</option>
+      <option isCorrect="true">for</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">'Disregard for' означает 'пренебрежение к'.</explanation>
+  </exercise>
+  <exercise id="PREP_169" category="adj_noun" level="C1">
+    <sentence>The two theories are mutually exclusive ___ one another.</sentence>
+    <answer>of</answer>
+    <options>
+      <option isCorrect="false">from</option>
+      <option isCorrect="true">of</option>
+      <option isCorrect="false">to</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">'Exclusive of' означает 'исключающий друг друга'.</explanation>
+  </exercise>
+  <exercise id="PREP_170" category="adj_noun" level="C1">
+    <sentence>He is notoriously reluctant ___ admit when he is wrong.</sentence>
+    <answer>to</answer>
+    <options>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">of</option>
+      <option isCorrect="true">to</option>
+    </options>
+    <explanation lang="ru">'Reluctant to' + инфинитив означает 'неохотно делающий что-либо'.</explanation>
+  </exercise>
+  <exercise id="PREP_171" category="phrases" level="A1">
+    <sentence>I usually go to work ___ foot.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on foot (пешком), но: by car/bus/train.</explanation>
+  </exercise>
+  <exercise id="PREP_172" category="phrases" level="A1">
+    <sentence>We traveled to Rome ___ plane.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Для видов транспорта без артикля используем 'by'.</explanation>
+  </exercise>
+  <exercise id="PREP_173" category="phrases" level="A2">
+    <sentence>I broke your favorite mug ___ accident. I'm so sorry!</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: by accident (случайно).</explanation>
+  </exercise>
+  <exercise id="PREP_174" category="phrases" level="A2">
+    <sentence>Did you spill the water ___ purpose?</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on purpose (нарочно, специально).</explanation>
+  </exercise>
+  <exercise id="PREP_175" category="phrases" level="A2">
+    <sentence>The house is ___ fire! Call the fire department!</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on fire (в огне / горит).</explanation>
+  </exercise>
+  <exercise id="PREP_176" category="phrases" level="A2">
+    <sentence>___ general, I prefer tea to coffee.</sentence>
+    <answer>In</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="false">By</option>
+      <option isCorrect="true">In</option>
+      <option isCorrect="false">On</option>
+    </options>
+    <explanation lang="ru">Устойчивая вводная фраза: In general (в целом).</explanation>
+  </exercise>
+  <exercise id="PREP_177" category="phrases" level="B1">
+    <sentence>The workers went ___ strike for better wages.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+      <option isCorrect="false">to</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: go on strike (бастовать).</explanation>
+  </exercise>
+  <exercise id="PREP_178" category="phrases" level="B1">
+    <sentence>Please keep ___ touch while you are studying abroad.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: keep in touch (оставаться на связи).</explanation>
+  </exercise>
+  <exercise id="PREP_179" category="phrases" level="B1">
+    <sentence>The rare painting is ___ display at the national museum.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">for</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on display (на выставке / выставлен на обозрение).</explanation>
+  </exercise>
+  <exercise id="PREP_180" category="phrases" level="B1">
+    <sentence>I recognized her ___ first sight.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: at first sight (с первого взгляда).</explanation>
+  </exercise>
+  <exercise id="PREP_181" category="phrases" level="B1">
+    <sentence>___ average, people spend three hours a day on their phones.</sentence>
+    <answer>On</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="false">By</option>
+      <option isCorrect="false">In</option>
+      <option isCorrect="true">On</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: on average (в среднем).</explanation>
+  </exercise>
+  <exercise id="PREP_182" category="phrases" level="B1">
+    <sentence>The elevator is ___ of order, so we have to take the stairs.</sentence>
+    <answer>out</answer>
+    <options>
+      <option isCorrect="false">away</option>
+      <option isCorrect="false">off</option>
+      <option isCorrect="true">out</option>
+      <option isCorrect="false">without</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: out of order (не работает / сломан).</explanation>
+  </exercise>
+  <exercise id="PREP_183" category="phrases" level="B1">
+    <sentence>He learned the entire poem ___ heart.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: by heart (наизусть).</explanation>
+  </exercise>
+  <exercise id="PREP_184" category="phrases" level="B2">
+    <sentence>The project is currently ___ construction and will open next year.</sentence>
+    <answer>under</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: under construction (на стадии строительства).</explanation>
+  </exercise>
+  <exercise id="PREP_185" category="phrases" level="B2">
+    <sentence>She accepted the job offer ___ second thoughts.</sentence>
+    <answer>without</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">without</option>
+    </options>
+    <explanation lang="ru">Идиома: without second thoughts (без колебаний).</explanation>
+  </exercise>
+  <exercise id="PREP_186" category="phrases" level="B2">
+    <sentence>___ no circumstances should you share your password with anyone.</sentence>
+    <answer>Under</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="false">In</option>
+      <option isCorrect="false">On</option>
+      <option isCorrect="true">Under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: under no circumstances (ни при каких обстоятельствах).</explanation>
+  </exercise>
+  <exercise id="PREP_187" category="phrases" level="B2">
+    <sentence>The suspect is now ___ arrest.</sentence>
+    <answer>under</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: under arrest (под арестом).</explanation>
+  </exercise>
+  <exercise id="PREP_188" category="phrases" level="B2">
+    <sentence>I'm afraid that model is currently ___ of stock.</sentence>
+    <answer>out</answer>
+    <options>
+      <option isCorrect="false">away</option>
+      <option isCorrect="false">off</option>
+      <option isCorrect="true">out</option>
+      <option isCorrect="false">outside</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: out of stock (нет в наличии).</explanation>
+  </exercise>
+  <exercise id="PREP_189" category="phrases" level="B2">
+    <sentence>We arrived at the decision ___ mutual agreement.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: by mutual agreement (по обоюдному согласию).</explanation>
+  </exercise>
+  <exercise id="PREP_190" category="phrases" level="B2">
+    <sentence>He took the criticism ___ stride and kept working.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Идиома: take something in stride (воспринимать спокойно / не выбиваться из колеи).</explanation>
+  </exercise>
+  <exercise id="PREP_191" category="phrases" level="B2">
+    <sentence>The negotiations are still ___ progress.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">under</option>
+    </options>
+    <explanation lang="ru">Устойчивое выражение: in progress (в процессе выполнения).</explanation>
+  </exercise>
+  <exercise id="PREP_192" category="phrases" level="C1">
+    <sentence>The CEO resigned ___ the wake of the financial scandal.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Идиома: in the wake of (вслед за / в результате чего-либо).</explanation>
+  </exercise>
+  <exercise id="PREP_193" category="phrases" level="C1">
+    <sentence>Her remarks were completely ___ of line.</sentence>
+    <answer>out</answer>
+    <options>
+      <option isCorrect="false">away</option>
+      <option isCorrect="false">off</option>
+      <option isCorrect="true">out</option>
+      <option isCorrect="false">outside</option>
+    </options>
+    <explanation lang="ru">Идиома: out of line (неуместно / за рамками дозволенного).</explanation>
+  </exercise>
+  <exercise id="PREP_194" category="phrases" level="C1">
+    <sentence>The two departments are constantly ___ odds with each other.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Идиома: at odds with (в разногласиях / не в ладах с).</explanation>
+  </exercise>
+  <exercise id="PREP_195" category="phrases" level="C1">
+    <sentence>He acted ___ accordance with the company's ethical guidelines.</sentence>
+    <answer>in</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="true">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="false">with</option>
+    </options>
+    <explanation lang="ru">Формальный оборот: in accordance with (в соответствии с).</explanation>
+  </exercise>
+  <exercise id="PREP_196" category="phrases" level="C1">
+    <sentence>The witness gave a detailed account ___ oath.</sentence>
+    <answer>under</answer>
+    <options>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+      <option isCorrect="true">under</option>
+    </options>
+    <explanation lang="ru">Юридический оборот: under oath (под присягой).</explanation>
+  </exercise>
+  <exercise id="PREP_197" category="phrases" level="C1">
+    <sentence>___ retrospect, we should have invested in that technology earlier.</sentence>
+    <answer>In</answer>
+    <options>
+      <option isCorrect="false">At</option>
+      <option isCorrect="false">By</option>
+      <option isCorrect="true">In</option>
+      <option isCorrect="false">On</option>
+    </options>
+    <explanation lang="ru">Устойчивый оборот: in retrospect (оглядываясь назад / ретроспективно).</explanation>
+  </exercise>
+  <exercise id="PREP_198" category="phrases" level="C1">
+    <sentence>The new software is ___ par with the best tools on the market.</sentence>
+    <answer>on</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="true">on</option>
+    </options>
+    <explanation lang="ru">Идиома: on par with (на одном уровне с).</explanation>
+  </exercise>
+  <exercise id="PREP_199" category="phrases" level="C1">
+    <sentence>The entire plan is hanging ___ a thread.</sentence>
+    <answer>by</answer>
+    <options>
+      <option isCorrect="false">at</option>
+      <option isCorrect="true">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Идиома: hang by a thread (висеть на волоске).</explanation>
+  </exercise>
+  <exercise id="PREP_200" category="phrases" level="C1">
+    <sentence>They reached an agreement ___ the eleventh hour.</sentence>
+    <answer>at</answer>
+    <options>
+      <option isCorrect="true">at</option>
+      <option isCorrect="false">by</option>
+      <option isCorrect="false">in</option>
+      <option isCorrect="false">on</option>
+    </options>
+    <explanation lang="ru">Идиома: at the eleventh hour (в последний момент).</explanation>
+  </exercise>
+</prepositionExercises>
