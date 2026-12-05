@@ -30,22 +30,28 @@ namespace LexiDrill
             foreach (var word in Words)
             {
                 List<string> toCheck = new List<string>();
+                string wordLabel = word.Name;
+                if (word.Synonyms.Any())
+                {
+                    wordLabel += " (" + string.Join(", ", word.Synonyms) + ")";
+                }
                 if (comboBox1.SelectedIndex == 0)
-                    toCheck.Add(word.Name.ToLower());
+                    toCheck.Add(wordLabel.ToLower());
 
                 if (comboBox1.SelectedIndex == 1)
                     toCheck.Add(word.Translates[0].ToLower());
 
                 if (comboBox1.SelectedIndex == 2)
                 {
-                    toCheck.Add(word.Name.ToLower());
+                    toCheck.Add(wordLabel.ToLower());
                     toCheck.Add(word.Translates[0].ToLower());
                 }
 
                 if (toCheck.Any() && !toCheck.Any(z => z.Contains(filter.ToLower())))
                     continue;
+                               
 
-                listView1.Items.Add(new ListViewItem([word.Name, string.Join(", ", word.Translates)]) { Tag = word });
+                listView1.Items.Add(new ListViewItem([wordLabel, string.Join(", ", word.Translates)]) { Tag = word });
             }
         }
 

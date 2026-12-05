@@ -14,7 +14,11 @@
   <item id="11" category="fruit"><ru>нектарин</ru><en>nectarine</en></item>
   <item id="12" category="fruit"><ru>абрикос</ru><en>apricot</en></item>
   <item id="13" category="fruit"><ru>слива</ru><en>plum</en></item>
-  <item id="14" category="fruit"><ru>вишня</ru><en>sour cherry</en></item>
+  <item id="14" category="fruit"><ru>вишня</ru>
+	  <en>sour cherry</en>
+	  <en>tart cherry</en>
+	  <en>acid cherry</en>
+  </item>
   <item id="15" category="fruit"><ru>черешня</ru><en>sweet cherry</en></item>
   <item id="16" category="fruit"><ru>виноград</ru><en>grape</en></item>
   <item id="17" category="fruit"><ru>киви</ru><en>kiwi</en></item>

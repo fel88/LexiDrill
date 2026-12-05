@@ -56,10 +56,12 @@
             columnHeader2 = new ColumnHeader();
             columnHeader3 = new ColumnHeader();
             columnHeader4 = new ColumnHeader();
+            columnHeader5 = new ColumnHeader();
             tableLayoutPanel1 = new TableLayoutPanel();
             panel1 = new Panel();
             richTextBox1 = new RichTextBox();
             label3 = new Label();
+            toolStripButton8 = new ToolStripButton();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
@@ -68,10 +70,10 @@
             // 
             // toolStrip1
             // 
-            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4, toolStripButton5, toolStripButton6, toolStripButton7 });
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripDropDownButton1, toolStripButton1, toolStripButton2, toolStripButton3, toolStripButton4, toolStripButton5, toolStripButton6, toolStripButton7, toolStripButton8 });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
-            toolStrip1.Size = new Size(788, 25);
+            toolStrip1.Size = new Size(838, 25);
             toolStrip1.TabIndex = 1;
             toolStrip1.Text = "toolStrip1";
             // 
@@ -204,7 +206,7 @@
             statusStrip1.Items.AddRange(new ToolStripItem[] { toolStripStatusLabel1, toolStripStatusLabel2, toolStripStatusLabel4, toolStripStatusLabel3 });
             statusStrip1.Location = new Point(0, 285);
             statusStrip1.Name = "statusStrip1";
-            statusStrip1.Size = new Size(788, 22);
+            statusStrip1.Size = new Size(838, 22);
             statusStrip1.TabIndex = 3;
             statusStrip1.Text = "statusStrip1";
             // 
@@ -216,7 +218,7 @@
             // toolStripStatusLabel2
             // 
             toolStripStatusLabel2.Name = "toolStripStatusLabel2";
-            toolStripStatusLabel2.Size = new Size(631, 17);
+            toolStripStatusLabel2.Size = new Size(681, 17);
             toolStripStatusLabel2.Spring = true;
             // 
             // toolStripStatusLabel4
@@ -239,13 +241,13 @@
             // 
             // listView1
             // 
-            listView1.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3, columnHeader4 });
+            listView1.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3, columnHeader4, columnHeader5 });
             listView1.Dock = DockStyle.Fill;
             listView1.FullRowSelect = true;
             listView1.GridLines = true;
             listView1.Location = new Point(3, 89);
             listView1.Name = "listView1";
-            listView1.Size = new Size(782, 168);
+            listView1.Size = new Size(832, 168);
             listView1.TabIndex = 4;
             listView1.UseCompatibleStateImageBehavior = false;
             listView1.View = View.Details;
@@ -270,6 +272,11 @@
             columnHeader4.Text = "Time, ms";
             columnHeader4.Width = 120;
             // 
+            // columnHeader5
+            // 
+            columnHeader5.Text = "Statistic";
+            columnHeader5.Width = 120;
+            // 
             // tableLayoutPanel1
             // 
             tableLayoutPanel1.ColumnCount = 1;
@@ -282,7 +289,7 @@
             tableLayoutPanel1.RowCount = 2;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 33.3333321F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 66.6666641F));
-            tableLayoutPanel1.Size = new Size(788, 260);
+            tableLayoutPanel1.Size = new Size(838, 260);
             tableLayoutPanel1.TabIndex = 5;
             // 
             // panel1
@@ -293,7 +300,7 @@
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(3, 3);
             panel1.Name = "panel1";
-            panel1.Size = new Size(782, 80);
+            panel1.Size = new Size(832, 80);
             panel1.TabIndex = 0;
             // 
             // richTextBox1
@@ -305,7 +312,7 @@
             richTextBox1.Location = new Point(9, 28);
             richTextBox1.Name = "richTextBox1";
             richTextBox1.ReadOnly = true;
-            richTextBox1.Size = new Size(764, 52);
+            richTextBox1.Size = new Size(814, 52);
             richTextBox1.TabIndex = 4;
             richTextBox1.TabStop = false;
             richTextBox1.Text = "";
@@ -319,11 +326,20 @@
             label3.TabIndex = 3;
             label3.Text = "Median reaction:";
             // 
+            // toolStripButton8
+            // 
+            toolStripButton8.Image = Properties.Resources.disk;
+            toolStripButton8.ImageTransparentColor = Color.Magenta;
+            toolStripButton8.Name = "toolStripButton8";
+            toolStripButton8.Size = new Size(91, 22);
+            toolStripButton8.Text = "save dataset";
+            toolStripButton8.Click += toolStripButton8_Click;
+            // 
             // SingleWordDrill
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(788, 307);
+            ClientSize = new Size(838, 307);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(statusStrip1);
             Controls.Add(toolStrip1);
@@ -372,5 +388,7 @@
         private RichTextBox richTextBox1;
         private ToolStripButton toolStripButton6;
         private ToolStripButton toolStripButton7;
+        private ColumnHeader columnHeader5;
+        private ToolStripButton toolStripButton8;
     }
 }
